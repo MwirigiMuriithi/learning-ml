@@ -1,0 +1,4 @@
+# MILESTONE 3 - write your CI workflow (GitHub Actions). See Lesson 5, section 5 and Exercise 8.
+# Requirements: run on push AND pull_request; check out the code; set up Python; `pip install` the dev requirements;
+# run `pytest`; and (in a job that needs the tests to pass) build the Docker image with `docker build`.
+# Remember the image needs ./artifacts, so the docker job must TRAIN a model first.

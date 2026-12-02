@@ -1,0 +1,17 @@
+.git
+.gitignore
+.github
+__pycache__
+*.pyc
+*.log
+.venv
+venv
+.env
+.env.*
+.ipynb_checkpoints
+.pytest_cache
+mlruns
+mlflow.db
+tests
+data
+scripts

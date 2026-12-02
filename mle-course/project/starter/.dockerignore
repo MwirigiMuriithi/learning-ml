@@ -1,0 +1,3 @@
+# MILESTONE 4 - keep secrets, history and clutter OUT of the image (one pattern per line).
+# Must ignore: git history, python caches/bytecode, virtualenvs, .env files, mlruns / mlflow.db / notebook checkpoints.
+# Must NOT ignore: src, artifacts, requirements.txt  (the image needs them!)
