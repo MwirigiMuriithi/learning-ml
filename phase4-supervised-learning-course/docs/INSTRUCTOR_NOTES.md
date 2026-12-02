@@ -1,4 +1,4 @@
-# 🧑‍🏫 Instructor Notes
+# Instructor Notes
 
 ## Philosophy
 Each lesson follows a *lecture arc* (hook → concept → math → build → use → experiment → consolidate → practise). The tone is deliberately conversational; the rigour is in the **code and checks**, not the prose. Two principles run throughout:

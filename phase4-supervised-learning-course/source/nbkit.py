@@ -41,20 +41,20 @@ class Lesson:
         icon = "📘" if self.kind == "Lesson" else "🏗️"
         tag = f"{self.kind} {self.number}" if self.number is not None else self.kind
         lines = [
-            f"# {icon} {tag}: {self.title}",
+            f"# {tag}: {self.title}",
             f"*{self.subtitle}*",
             "",
-            f"| ⏱️ Time | 🎚️ Level | 🧰 Prerequisites |",
+            f"| Time | Level | Prerequisites |",
             f"|---|---|---|",
             f"| ~{self.minutes} min | {self.level} | {prereqs} |",
             "",
         ]
         if hook:
-            lines += ["---", "## 🎬 The Hook", hook, ""]
-        lines += ["---", "## 🎯 Learning Objectives", "By the end of this notebook you will be able to:", ""]
+            lines += ["---", "## The Hook", hook, ""]
+        lines += ["---", "## Learning Objectives", "By the end of this notebook you will be able to:", ""]
         lines += [f"{i}. {o}" for i, o in enumerate(objectives, 1)]
         if roadmap:
-            lines += ["", "## 🗺️ Roadmap", ""] + [f"- {r}" for r in roadmap]
+            lines += ["", "## Roadmap", ""] + [f"- {r}" for r in roadmap]
         lines += ["", "> 💡 **How to use this notebook:** run cells top to bottom. Read the text *before* you "
                   "run the code. When you reach a 🧩 **Problem**, try it yourself first, open the hints one at "
                   "a time, and only then peek at the solutions notebook."]
@@ -89,9 +89,9 @@ class Lesson:
             solution=solution, check=check_code, explain=explain, level=level)))
 
     def footer(self, recap, next_title=None, next_file=None):
-        lines = ["---", "## 🔁 Recap", ""] + [f"- {r}" for r in recap]
+        lines = ["---", "## Recap", ""] + [f"- {r}" for r in recap]
         if next_title:
-            lines += ["", f"### ➡️ Up next: **{next_title}**"]
+            lines += ["", f"### Up next: **{next_title}**"]
             if next_file:
                 lines += [f"Open `{next_file}` when you're ready."]
         lines += ["", "*You did the hard part: you thought about it, not just ran it. See you in the next one!* 🚀"]

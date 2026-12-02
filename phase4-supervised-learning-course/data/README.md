@@ -1,4 +1,4 @@
-# 🗂️ Datasets
+# Datasets
 
 All files are **synthetic** (seeded NumPy generators in `generate_datasets.py`) with realistic mess. Regenerate with `python generate_datasets.py`.
 

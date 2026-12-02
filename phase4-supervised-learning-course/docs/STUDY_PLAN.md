@@ -1,9 +1,9 @@
-# 🗓️ Study Plan
+# Study Plan
 
 Two schedules: the **2-week intensive** (matches Phase 4's Weeks 8–9) and a **4-week relaxed** version.
 Time estimates are for *doing* the work (typing, experimenting, attempting problems), not just reading.
 
-## ⚡ Option A: 2-week intensive (≈ 26 h/week)
+## Option A: 2-week intensive (≈ 26 h/week)
 
 ### Week 8: Regression
 | Day | Do | Hours | Checkpoint: you can… |
@@ -28,7 +28,7 @@ Time estimates are for *doing* the work (typing, experimenting, attempting probl
 
 > Core projects: **P1 (regression)** and **P3 (classification)**. Extended: **P2** (fairness & what-ifs) and **P4** (time series). Do all four for a complete portfolio.
 
-## 🌿 Option B: 4-week relaxed (≈ 13 h/week)
+## Option B: 4-week relaxed (≈ 13 h/week)
 | Week | Content |
 |---|---|
 | 1 | 00, 01, 02, 03 + review quizzes |
@@ -36,18 +36,18 @@ Time estimates are for *doing* the work (typing, experimenting, attempting probl
 | 3 | 09, 10, 11, 12, 13 |
 | 4 | 14, 15, 16, 17 + Projects 2–4 (one per sitting) |
 
-## 🔁 How to study each lesson (the 5-step loop)
+## How to study each lesson (the 5-step loop)
 1. **Skim** the objectives and roadmap (3 min).
 2. **Read + run** top to bottom; *predict outputs before running*.
 3. **Break it**: change a parameter in at least two experiments and write one sentence on what changed.
 4. **Solve** the problems (hints one at a time): then compare with `solutions/`.
 5. **Teach it back**: explain the algorithm out loud in 2 minutes without notes (or write 5 lines). If you can't, re-read the math section.
 
-## 🧪 Self-test after each week
+## Self-test after each week
 **Week 8**: Without looking: (a) write the normal equation; (b) sketch bias–variance vs model complexity; (c) list when a forest beats a linear model *and* when it doesn't; (d) name the two scaling-sensitive algorithms from this week.
 **Week 9**: Without looking: (a) write the log-loss and its gradient; (b) given costs 5:1, state the threshold; (c) list three metrics for imbalanced data; (d) explain the "naive" assumption; (e) explain what a support vector is.
 
-## 🏁 Mastery checklist
+## Mastery checklist
 - [ ] I can implement OLS, a decision tree, a random forest, KNN, Naive Bayes, logistic regression and a linear SVM from scratch.
 - [ ] I never evaluate on data used for training or tuning.
 - [ ] I can spot target leakage and time leakage.

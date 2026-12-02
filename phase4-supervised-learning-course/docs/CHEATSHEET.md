@@ -1,4 +1,4 @@
-# 📄 Supervised Learning Cheat-Sheet
+# Supervised Learning Cheat-Sheet
 
 ## 1. The workflow
 Frame (metric + costs) → Explore → Prepare (in a **Pipeline**) → Split (lock the test set) → Train → Evaluate (CV) → Deliver (test once, error analysis, model card).

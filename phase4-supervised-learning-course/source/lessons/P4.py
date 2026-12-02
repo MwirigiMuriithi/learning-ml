@@ -46,16 +46,16 @@ warnings.filterwarnings("ignore")""")
 | `supply_tons` | volume reaching the market that month (driven by rainfall ~2 months earlier) |
 | **`price_kes_per_kg`** | **TARGET**: wholesale price |
 
-## 🧭 The forecasting setup (important!)
+## The forecasting setup (important!)
 We forecast the price of month *t* **at the start of month *t***. So we may use only information known *before* month *t*: past prices, past rainfall/supply/fuel, and the calendar month. 
 **Same-month** supply, rainfall or fuel are *not* known yet: using them would be "peeking at the future".
 
-## 🎯 Deliverables
+## Deliverables
 1. This notebook, fully run, with your reasoning in added markdown cells.
 2. `price_model.joblib`: the final model pipeline.
 3. A short outlook note for Mr. Otieno (Milestone 8).
 
-## 🧮 Rubric (100 points)
+## Rubric (100 points)
 | Area | Pts | Excellent looks like |
 |---|---|---|
 | Exploration | 10 | Trend, seasonality, market differences quantified and plotted |
@@ -66,7 +66,7 @@ We forecast the price of month *t* **at the start of month *t***. So we may use 
 | Error analysis & backtest | 15 | By crop; rolling-origin results and what they say about stability |
 | Communication | 10 | Honest outlook note, error ranges in KES/kg and % |
 
-## 🗺️ Milestones
+## Milestones
 1. Explore · 2. Build lag features · 3. Time split & baselines · 4. Validation schemes · 5. Tournament · 6. Final test & skill · 7. Error analysis · 8. Rolling backtest · 9. Package & outlook note""")
 
     nb.section("📥", "Milestone 0: Shared helper code (given)",
@@ -307,7 +307,7 @@ test_mape = mape(test[TARGET], final_model.predict(test[FEATS])); mape_persisten
 - **Prediction intervals:** use the backtest residuals to attach an 80 % interval to each forecast; check coverage in the test year.
 - **Direction accuracy:** how often does the model correctly predict that the price will *rise* vs *fall*? For farmers this may matter more than MAPE.
 
-## ✅ Self-assessment
+## Self-assessment
 - [ ] Is every feature known at the start of the forecast month?  - [ ] Did I verify a lag by eye on one series?
 - [ ] Did I compare with persistence **and** seasonal-naive?  - [ ] Did I use time-ordered validation everywhere?
 - [ ] Does my note state typical error, weak spots and what the model cannot know?""")

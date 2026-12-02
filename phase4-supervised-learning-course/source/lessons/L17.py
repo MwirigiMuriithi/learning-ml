@@ -317,7 +317,7 @@ for nm, X_, y_, task in [("A", XA, yA, "regression"), ("B", XB, yB, "regression"
     ])
 
     nb.md("""---
-## 🪞 Final reflection (not graded: but the most valuable part)
+## Final reflection (not graded: but the most valuable part)
 
 Write a short paragraph for each question *in your own words*, as if explaining to a colleague:
 

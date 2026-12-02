@@ -47,12 +47,12 @@ warnings.filterwarnings("ignore")""")
 | `interest_rate_offered` | ⚠️ **look at this one carefully** |
 | **`approved`** | **TARGET**: 1 = approved, 0 = declined (≈ 60 % approved) |
 
-## 🎯 Deliverables
+## Deliverables
 1. This notebook, fully run, with your reasoning in added markdown cells.
 2. `loan_model.joblib` (pipeline + threshold) and a working `decide()` function returning a decision with probability and reasons.
 3. A model card.
 
-## 🧮 Rubric (100 points)
+## Rubric (100 points)
 | Area | Pts | Excellent looks like |
 |---|---|---|
 | Leakage detection | 15 | Finds the leaky column, explains the mechanism, quantifies the fake gain |
@@ -63,7 +63,7 @@ warnings.filterwarnings("ignore")""")
 | Reason codes | 10 | Correct, readable top-3 reasons for a decline |
 | Packaging & model card | 15 | Reloadable, honest limitations |
 
-## 🗺️ Milestones
+## Milestones
 1. Profile · 2. **Leakage hunt** · 3. Features & split · 4. Tournament · 5. Tune · 6. Cost-based threshold · 7. Fairness audit (a, b) · 8. Reason codes · 9. Package & model card""")
 
     nb.section("📥", "Milestone 0: Shared helper code (given)")
@@ -316,7 +316,7 @@ def reason_codes(pipeline, x_row, k=3):
 - **Monitoring plan:** which three quantities would you track monthly to detect drift (score distribution, approval rate by group, realised default rate)?
 - **Counterfactual advice:** for a declined applicant, find the smallest change in `loan_amount_kes` that would flip the decision (a simple 'what would it take?' search).
 
-## ✅ Self-assessment
+## Self-assessment
 - [ ] Did I catch and *explain* the leaky column?  - [ ] Is every threshold decision based on out-of-fold training data?
 - [ ] Did I report fairness with uncertainty, and say what the audit cannot show?  - [ ] Could a declined customer understand my reason codes?""")
 

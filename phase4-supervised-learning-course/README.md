@@ -1,4 +1,4 @@
-# 🎓 Supervised Learning Algorithms: The Complete Course
+# Supervised Learning Algorithms: The Complete Course
 ### Phase 4 · Weeks 8–9 · 18 lessons · 134 problems with hints · 4 portfolio projects
 
 > *"Tell me and I forget. Show me and I remember. Let me build it, break it, and fix it, and I understand."*
@@ -7,7 +7,7 @@ Welcome! This course takes you from "I can run `model.fit()`" to **"I can choose
 
 ---
 
-## 🧭 What you will be able to do
+## What you will be able to do
 After this course you can look at a new dataset and say *why* you'd reach for Lasso, a random forest, an RBF-SVM or logistic regression: then **prove it** with a fair, leakage-free cross-validated experiment, pick a decision threshold from business costs, check the model for fairness, and package it with a model card.
 
 ### Phase 4 requirements → where they are covered
@@ -29,7 +29,7 @@ After this course you can look at a new dataset and say *why* you'd reach for La
 
 ---
 
-## 📁 What's in the box
+## What's in the box
 ```
 supervised_learning_course/
 ├── README.md                  ← you are here
@@ -50,7 +50,7 @@ supervised_learning_course/
 └── source/                    ← the generator that wrote every notebook (edit & rebuild if you wish)
 ```
 
-## 🚀 Quick start (5 minutes)
+## Quick start (5 minutes)
 ```bash
 # 1. create an environment (Python 3.10+)
 python -m venv .venv && source .venv/bin/activate        # Windows: .venv\Scripts\activate
@@ -64,7 +64,7 @@ jupyter lab            # or: jupyter notebook
 > ⚠️ **Open each notebook from inside its own folder** (Jupyter does this by default). The first cell of every notebook finds `course_utils.py` and `data/` one level up; keep the folder structure intact.
 > ☁️ **Google Colab / other cloud:** upload the *whole* folder (or the zip, then unzip), keep `notebooks/` and `data/` side by side, and `pip install -r requirements.txt` in a cell. Requires **scikit-learn ≥ 1.8** (the L1-penalty code uses the newer API).
 
-## 🎒 How to learn with this course
+## How to learn with this course
 Each lesson notebook has the same rhythm: treat it like a lecture + lab:
 
 1. **🎬 The hook**: a story that tells you *why* the algorithm exists.
@@ -82,7 +82,7 @@ Each lesson notebook has the same rhythm: treat it like a lecture + lab:
 - *Break things on purpose.* Change `k`, `C`, `max_depth`, remove scaling: observe.
 - *Never touch the test set until the end*: the single most important habit in applied ML.
 
-## 🗓️ Suggested schedule (details in `docs/STUDY_PLAN.md`)
+## Suggested schedule (details in `docs/STUDY_PLAN.md`)
 | Week 8 (Regression | Week 9) Classification & Choosing |
 |---|---|
 | Day 1: 00 Foundations · 01 Simple LR | Day 1: 09 Metrics · 10 Logistic Regression |
@@ -94,7 +94,7 @@ Each lesson notebook has the same rhythm: treat it like a lecture + lab:
 
 Total ≈ 35 hours of lessons + ≈ 17 hours of projects. A relaxed 4-week plan is also provided.
 
-## 📚 Lesson catalogue
+## Lesson catalogue
 | # | Notebook | Core ideas | ⏱️ |
 |---|---|---|---|
 | 00 | Welcome & Foundations | supervised learning, workflow, sklearn API, metrics, bias–variance, CV, pipelines | 75 |
@@ -120,18 +120,18 @@ Total ≈ 35 hours of lessons + ≈ 17 hours of projects. A relaxed 4-week plan 
 | P3 | Loan Approval | **leakage hunt**, costs, fairness + proxy test, reason codes, `decide()` | 270 |
 | P4 | Agricultural Prices | **time-series** validation, lags, baselines, rolling backtest | 270 |
 
-## 🗂️ The datasets (all synthetic, fixed seed, regenerable)
+## The datasets (all synthetic, fixed seed, regenerable)
 `advertising` · `position_salaries` · `house_prices` (Nairobi-flavoured, KES) · `student_performance` · `loan_approval` (with a leakage trap!) · `agri_prices` (96 months × 6 crops × 5 markets) · `sms_spam_mini` · `mystery_A/B/C`. See `data/README.md`. We also use scikit-learn's built-in breast-cancer, iris and digits data. Synthetic data lets us hide *known* structure (so you can check whether your model finds it) while keeping the messiness of real data: missing values, typos, imbalance, leakage, seasonality.
 
-## ✅ Quality guarantees (how this course was built)
+## Quality guarantees (how this course was built)
 Every notebook was **executed end-to-end**; every problem's reference solution passes its own self-checks; every student notebook runs top-to-bottom without errors before you solve anything; and every number quoted in the narrative was compared against the actual output. Where a result surprised the author (e.g. *Naive Bayes was **not** the worst-calibrated model on loans*; *the degree-2 polynomial led until the SVR was tuned*), the lesson says so: real data doesn't read the textbook.
 
-## 🆘 Troubleshooting
+## Troubleshooting
 - **`ModuleNotFoundError: course_utils`** → you opened the notebook from the wrong folder; keep `notebooks/` next to `course_utils.py`.
 - **`FileNotFoundError` for a CSV** → keep `data/` next to `notebooks/`; or run `python data/generate_datasets.py`.
 - **LogisticRegression L1 error / warnings about `penalty`** → upgrade scikit-learn (`pip install -U scikit-learn`, need ≥ 1.8).
 - **Slow cells** (SVM, forests in the showdowns) → reduce `n_estimators` / grid sizes, or run on a machine with several cores (`n_jobs=-1`).
 - **Plots not showing** → run `%matplotlib inline` in a cell.
 
-## 🙏 A final word from your professor
+## A final word from your professor
 Machine learning is not about finding the fanciest algorithm. It's about **asking the right question, measuring honestly, and telling the truth about what your model can and cannot do.** If you finish this course able to say *"this problem looks linear and wide, so I'd start with Lasso; here's the experiment that proves it; and here is where it will fail"*: then you've learned the real thing. Now go build something useful. 🚀

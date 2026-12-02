@@ -50,12 +50,12 @@ warnings.filterwarnings("ignore")""")
 | `distance_to_cbd_km` | distance to the city centre |
 | **`price_million_kes`** | **TARGET**: sale price in millions of KES |
 
-## 🎯 Deliverables
+## Deliverables
 1. This notebook, fully run, with your reasoning in the markdown cells you add.
 2. A saved model: `house_model.joblib` (a single sklearn pipeline that takes a raw listing DataFrame and returns a price).
 3. A filled-in **model card** (Milestone 9).
 
-## 🧮 Rubric (100 points)
+## Rubric (100 points)
 | Area | Points | What "excellent" looks like |
 |---|---|---|
 | Data audit & cleaning | 15 | Finds every problem, justifies each treatment |
@@ -67,7 +67,7 @@ warnings.filterwarnings("ignore")""")
 | Interpretation | 10 | Permutation importance; plain-language findings |
 | Communication & packaging | 10 | Model card, saved pipeline, honest limitations |
 
-## 🗺️ Milestones
+## Milestones
 1. Explore & clean · 2. Feature engineering & leakage · 3. Split & preprocessing · 4. Model tournament · 5. Tune the champion · 6. Final test audit · 7. Error analysis · 8. Interpretation · 9. Package & document.
 
 > 💡 Every milestone starts with a **🔄 Checkpoint** cell that rebuilds the state you need from earlier milestones, so you can always continue even if you got stuck earlier. Use hints sparingly!""")
@@ -307,7 +307,7 @@ train_counts = df.loc[Xtr.index, "neighborhood"].value_counts()''')
 - **Gradient boosting:** try `HistGradientBoostingRegressor` and discuss whether the extra complexity is worthwhile.
 - **Monotonic sanity checks:** verify that prediction increases with `sqft` and decreases with `age_years` for a fixed listing: a cheap way to catch strange behaviour.
 
-## ✅ Self-assessment before you finish
+## Self-assessment before you finish
 - [ ] Did I touch the test set only once?  - [ ] Did any feature use the target?  - [ ] Did every model share preprocessing and folds?
 - [ ] Do I report errors in units the client understands?  - [ ] Have I said where the model should *not* be trusted?""")
 

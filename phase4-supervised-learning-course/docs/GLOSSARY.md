@@ -1,4 +1,4 @@
-# 📖 Glossary (plain English)
+# Glossary (plain English)
 
 **Accuracy**: share of predictions that are right. Misleading when classes are imbalanced.
 **Accuracy paradox**: a model that always predicts the majority class can score high accuracy while being useless.

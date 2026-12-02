@@ -47,12 +47,12 @@ warnings.filterwarnings("ignore")""")
 | **`final_score`** | **TARGET 1 (regression)**: final exam mark 0–100 |
 | **`passed`** | final_score ≥ 50. We define **`at_risk = 1 − passed`** as **TARGET 2 (classification)** |
 
-## 🎯 Deliverables
+## Deliverables
 1. This notebook, fully run, with your reasoning in added markdown cells.
 2. A saved regression pipeline `student_score_model.joblib`.
 3. A one-page summary for the Deputy Principal (Milestone 7).
 
-## 🧮 Rubric (100 points)
+## Rubric (100 points)
 | Area | Pts | Excellent looks like |
 |---|---|---|
 | Exploration & data handling | 10 | Missing values handled in a pipeline; sensible encodings |
@@ -63,7 +63,7 @@ warnings.filterwarnings("ignore")""")
 | What-if analysis | 10 | Sensible simulations + causal caveats |
 | Communication | 15 | Honest, clear, actionable summary |
 
-## 🗺️ Milestones
+## Milestones
 1. Explore · 2. Regression tournament · 3. Feature engineering · 4. At-risk classifier & costs · 5. Fairness audit · 6. What-if interventions · 7. Summary & packaging""")
 
     nb.section("📥", "Milestone 0: Shared helper code (given)",
@@ -274,7 +274,7 @@ print("test R² of the model used for what-if analysis:", round(lin_final.score(
 - **Capacity-constrained policy:** with exactly 40 places in a cohort of 240, rank students by risk and offer tutoring to the top 40; compute the recall you achieve and compare to the cost-optimal policy.
 - **Bias mitigation:** retrain without `gender` and `school_type`; do accuracy and group metrics change? Which *proxy* variables might still carry the information?
 
-## ✅ Self-assessment
+## Self-assessment
 - [ ] Did the threshold come from out-of-fold training predictions (not the test set)?  - [ ] Did I report uncertainty for group comparisons?
 - [ ] Did I separate prediction from causation in the what-if section?  - [ ] Would Mrs. Achieng understand my summary without a statistics degree?""")
 
