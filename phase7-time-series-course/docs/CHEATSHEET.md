@@ -1,4 +1,4 @@
-# 🧾 Forecasting Cheat Sheet
+# Forecasting Cheat Sheet
 
 ## The golden rules
 1. **Chronological order only**: train < validation < test. Never shuffle.

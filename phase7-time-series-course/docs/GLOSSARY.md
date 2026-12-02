@@ -1,4 +1,4 @@
-# 📖 Glossary
+# Glossary
 
 **ACF (autocorrelation function)**: correlation of a series with its own lag *k*, plotted for k = 0, 1, 2…
 **ADF test**: Augmented Dickey–Fuller; H₀: unit root (non-stationary). Small p ⇒ stationary.

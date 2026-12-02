@@ -1,4 +1,4 @@
-# 🗃️ Data dictionary (lesson datasets)
+# Data dictionary (lesson datasets)
 
 All files live in `data/`. Rebuild everything with `python generate_data.py`.
 

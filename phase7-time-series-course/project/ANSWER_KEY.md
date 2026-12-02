@@ -1,4 +1,4 @@
-# 🔐 ANSWER KEY: open only after you have submitted your project
+# ANSWER KEY: open only after you have submitted your project
 
 The capstone data were simulated (`generate_data.py → make_project_data`) with the following hidden structure:
 

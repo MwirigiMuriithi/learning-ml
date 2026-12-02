@@ -1,4 +1,4 @@
-# 📈 Time-Series Analysis & Forecasting
+# Time-Series Analysis & Forecasting
 ### Phase 7 · Weeks 13–15 · From "what is a time series?" to an honest forecasting system for agricultural market prices
 
 > *"Prediction is very difficult, especially if it's about the future."* by Niels Bohr (probably)
@@ -9,7 +9,7 @@ with a hidden-structure dataset and a locked hold-out year. Every notebook ships
 
 ---
 
-## 🧭 What you will learn
+## What you will learn
 
 | # | Notebook | Core ideas |
 |---|---|---|
@@ -24,7 +24,7 @@ with a hidden-structure dataset and a locked hold-out year. Every notebook ships
 | 8 | `08_Practical_Assignment` | The guided 8-step experiment: visualise → decompose → MA baseline → ARIMA/SARIMAX → lag regression → Random Forest → XGBoost → compare |
 | 🏆 | `project/` | Capstone: a new market (beans & potato) with a hidden lag structure, a non-linear effect, a structural break, messy data, and a **locked 2024 hold-out** |
 
-## 🗂️ Folder map
+## Folder map
 
 ```
 ts_course/
@@ -41,7 +41,7 @@ ts_course/
 └── build/                     ← (optional) the Python sources the notebooks were generated from
 ```
 
-## 🚀 Quick start
+## Quick start
 
 ```bash
 # 1. create an environment (recommended)
@@ -57,7 +57,7 @@ Open `notebooks/00_Welcome_and_Setup.ipynb` and follow the course map.
 
 **Google Colab:** upload the whole folder to Drive, mount it, then run `%cd /content/drive/MyDrive/ts_course/notebooks` in the first cell (and `!pip install xgboost statsmodels` if needed; Colab already has the rest, including PyTorch).
 
-## 🧑‍🏫 How to learn from this course
+## How to learn from this course
 
 1. **Predict, then run.** Before each cell, guess what it will print. Prediction before execution builds intuition faster than anything else.
 2. **Struggle productively.** Each problem has progressive hints (open one at a time). Solutions are in `solutions/`: read them *after* an honest attempt, and read the *"Why this works"* explanation even if you were right.
@@ -68,7 +68,7 @@ Open `notebooks/00_Welcome_and_Setup.ipynb` and follow the course map.
 ### 🎚️ Problem difficulty
 🟢 Easy (warm-up) · 🟡 Medium (the core skill) · 🔴 Challenge (requires combining ideas). Problems with `check(...)` cells give instant ✅/❌ feedback.
 
-## ⏱️ Suggested pacing (≈ 45–50 hours total)
+## Suggested pacing (≈ 45–50 hours total)
 
 | Week | Lessons | Study time |
 |---|---|---|
@@ -77,13 +77,13 @@ Open `notebooks/00_Welcome_and_Setup.ipynb` and follow the course map.
 | 15 | 6, 7, 8 + start the capstone | ≈ 14 h + capstone |
 | after | Capstone project | ≈ 8–12 h |
 
-## 🧪 About the data
+## About the data
 
 - **Agricultural market data are SIMULATED** from a transparent recipe in `generate_data.py` (trend + harvest seasonality + lagged rainfall + fuel/exchange-rate pass-through + AR noise + droughts). Because *we know the truth*, you can check whether a model recovers it: a luxury real data never offers. Prices are in "currency units per kg"; regions and crops are illustrative.
 - **Classic datasets are REAL:** Box & Jenkins airline passengers (monthly 1949–60), Mauna Loa CO₂ (weekly, from `statsmodels`), and annual sunspot numbers (from `statsmodels`).
 - After the course, **repeat your best workflow on real market-price data** (national market information systems, FAO GIEWS/FPMA, FEWS NET, USDA AMS and similar open portals publish weekly/monthly series). Check licences, and expect messier data than ours.
 
-## 🛠️ Troubleshooting
+## Troubleshooting
 
 | Symptom | Fix |
 |---|---|
@@ -94,5 +94,5 @@ Open `notebooks/00_Welcome_and_Setup.ipynb` and follow the course map.
 | Slightly different numbers than the ones in the text | Library versions (statsmodels optimiser, XGBoost) can shift third decimals. Conclusions should hold; if they don't, that is interesting: investigate |
 | Re-generate datasets | `python generate_data.py` (deterministic seeds) |
 
-## 📜 Credits & licence
+## Credits & licence
 Course materials © the course author: free for personal and educational use. The airline-passengers series is from Box, Jenkins & Reinsel; CO₂ and sunspot data ship with `statsmodels` (BSD-3). Pedagogical inspirations: Hyndman & Athanasopoulos' *Forecasting: Principles and Practice*, Box–Jenkins methodology, and the teaching style of David Malan (CS50) and Charles Severance (Dr. Chuck): *explain it like they're curious, never like they're slow.*

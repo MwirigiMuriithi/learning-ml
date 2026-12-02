@@ -1,4 +1,4 @@
-# 🏆 Capstone Project: Forecasting Agricultural Market Prices for Region B
+# Capstone Project: Forecasting Agricultural Market Prices for Region B
 
 **Time:** 8–12 hours over Week 15 and beyond · **Work:** individual (or pairs, if your instructor allows) · **Deliverables:** completed notebook + 1–2 page model card
 

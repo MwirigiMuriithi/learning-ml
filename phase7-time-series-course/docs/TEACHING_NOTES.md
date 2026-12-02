@@ -1,4 +1,4 @@
-# 🧑‍🏫 Teaching notes (for instructors and self-learners who like a map)
+# Teaching notes (for instructors and self-learners who like a map)
 
 ## Lesson design pattern
 Every lesson: **objectives → story/analogy → worked example → graded problems with progressive hints → recap, common mistakes, preview.**
