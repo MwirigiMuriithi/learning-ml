@@ -1,4 +1,4 @@
-# 🎓 Phase 6: Ensemble Learning & Model Optimization
+# Phase 6: Ensemble Learning & Model Optimization
 ### A two-week, notebook-based course (Weeks 11–12) with worked examples, auto-graded problems, hints, datasets, a practical assignment and a capstone project
 
 > **Core idea of the whole course:** *a committee of average models can beat one brilliant model, and the skill is knowing how to build the committee, tune it, compare it honestly, and explain what it decided.*
@@ -7,7 +7,7 @@
 
 ---
 
-## 🚀 Quick start (10 minutes)
+## Quick start (10 minutes)
 
 ```bash
 # 1. (recommended) create an isolated environment
@@ -30,7 +30,7 @@ Run notebooks **top to bottom**, from inside the `notebooks/` folder (that's whe
 
 ---
 
-## 🗂️ What's inside
+## What's inside
 
 ```
 phase6-ensemble-learning/
@@ -65,7 +65,7 @@ phase6-ensemble-learning/
 
 ---
 
-## 🧭 How each lesson is built (the "CS50 / Dr. Chuck" format)
+## How each lesson is built (the "CS50 / Dr. Chuck" format)
 
 Every notebook follows the same rhythm so you always know where you are:
 
@@ -89,7 +89,7 @@ Every notebook follows the same rhythm so you always know where you are:
 
 ---
 
-## 📅 Suggested pace (2 weeks, ~12–14 hours/week)
+## Suggested pace (2 weeks, ~12–14 hours/week)
 
 | | Mon | Tue | Wed | Thu | Fri | Weekend |
 |---|---|---|---|---|---|---|
@@ -100,7 +100,7 @@ Details, objectives and a topic-coverage checklist are in **SYLLABUS.md**.
 
 ---
 
-## 🧪 The datasets (all synthetic, deterministic, intentionally messy)
+## The datasets (all synthetic, deterministic, intentionally messy)
 
 | file | rows | task | used in |
 |---|---|---|---|
@@ -125,7 +125,7 @@ Synthetic data lets us ask a question real data never allows: **"did the model d
 
 ---
 
-## ✅ Self-test: are you done?
+## Self-test: are you done?
 
 You've completed Phase 6 when you can, **without looking anything up**:
 - explain, with the formula, why correlation limits what averaging can achieve (L01);

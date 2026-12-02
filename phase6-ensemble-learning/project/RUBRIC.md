@@ -1,4 +1,4 @@
-# 📏 Capstone Rubric (100 points + 5 bonus)
+# Capstone Rubric (100 points + 5 bonus)
 
 Score each criterion 0–4 (0 = missing, 1 = weak, 2 = adequate, 3 = strong, 4 = excellent) and multiply by the weight.
 

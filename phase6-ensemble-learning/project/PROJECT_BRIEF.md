@@ -1,4 +1,4 @@
-# 🌾 Capstone Project Brief: Crop-Yield Forecasting
+# Capstone Project Brief: Crop-Yield Forecasting
 
 ## Client
 A farm-advisory service that visits thousands of smallholder fields each season. Advisers have limited time, seed and fertiliser; they want a **field-level yield forecast** to decide where to go first and what to recommend.

@@ -1,4 +1,4 @@
-# 📚 Syllabus: Phase 6: Ensemble Learning & Model Optimization
+# Syllabus: Phase 6: Ensemble Learning & Model Optimization
 **Duration:** Weeks 11–12 · **Format:** 10 notebooks + 1 capstone · **Effort:** ≈ 12–14 h/week
 
 ## Objective

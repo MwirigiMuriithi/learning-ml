@@ -1,4 +1,4 @@
-# 📖 Glossary (plain English)
+# Glossary (plain English)
 
 **Acquisition function**: in Bayesian optimisation, the score that decides which hyperparameters to try next (e.g. *expected improvement*); balances exploitation and exploration.
 **AdaBoost**: boosting by *re-weighting examples*: mistakes get heavier, and each weak learner gets a "say" α = ½ ln((1−ε)/ε).

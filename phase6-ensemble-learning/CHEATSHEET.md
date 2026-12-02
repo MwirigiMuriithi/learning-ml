@@ -1,4 +1,4 @@
-# 🧾 Phase 6 Cheat Sheet: Ensembles & Model Optimization
+# Phase 6 Cheat Sheet: Ensembles & Model Optimization
 
 ## 1 · The big formulas
 | idea | formula |
