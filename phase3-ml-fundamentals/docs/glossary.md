@@ -1,4 +1,4 @@
-# 📖 Glossary (A–Z)
+# Glossary (A–Z)
 
 Terms are followed by the lesson where they're first taught.
 

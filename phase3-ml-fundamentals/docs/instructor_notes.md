@@ -1,4 +1,4 @@
-# 🧑‍🏫 Instructor Notes
+# Instructor Notes
 
 For anyone *teaching* this course (in a classroom, a bootcamp, or as a study-group leader). Self-learners may find the "misconceptions" and "discussion" sections useful too.
 

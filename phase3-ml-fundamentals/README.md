@@ -1,4 +1,4 @@
-# 🎓 Phase 3: Machine Learning Fundamentals
+# Phase 3: Machine Learning Fundamentals
 ### A hands-on, notebook-based course · Weeks 5–7
 
 > *Instead of telling a computer **how** to solve a problem, show it **examples** and let it figure out the how.*
@@ -9,7 +9,7 @@ Every lesson is a Jupyter notebook written like a lecture: analogies first, then
 
 ---
 
-## 🚀 Quick start (5 minutes)
+## Quick start (5 minutes)
 
 ```bash
 # 1. (recommended) create an isolated environment
@@ -29,13 +29,14 @@ Then open **`notebooks/00_welcome_and_setup.ipynb`** and run the first cell. You
 
 ---
 
-## 🗺️ The course at a glance
+## The course at a glance
 
 | Week | Notebook | Topics | Time |
 |---|---|---|---|
 | - | `00_welcome_and_setup` | environment check, how the course works | 20 min |
 | **5** | `01_introduction_to_machine_learning` | what ML is · types · workflow · features & target · training vs inference · parameters vs hyperparameters | 90 min |
 | | `02_supervised_learning` | regression · classification · labelled data · prediction · KNN from scratch | 100 min |
+| | `02b_loss_functions_and_optimization` | loss functions · residuals · MSE · RMSE · OLS closed-form · gradient descent intuition · parameter optimization | 90 min |
 | | `03_unsupervised_learning` | clustering (K-Means, DBSCAN) · pattern discovery · PCA · market-basket rules | 100 min |
 | **6** | `04_model_training` | train/validation/test · stratified splits · data leakage · training loops · model selection | 100 min |
 | | `05_model_generalization` | overfitting · underfitting · bias–variance · Ridge/Lasso · cross-validation · learning curves | 120 min |
@@ -49,7 +50,7 @@ Total: ≈ 20–25 hours of focused work. A suggested day-by-day plan is in [`do
 
 ---
 
-## 📁 What's in the box
+## What's in the box
 
 ```
 ml-fundamentals-phase3/
@@ -81,7 +82,7 @@ Synthetic datasets are generated from fixed seeds (`datasets/generate_datasets.p
 
 ---
 
-## 🧭 How to work through a lesson
+## How to work through a lesson
 
 1. **Read the learning objectives**: they tell you what you'll be able to do afterwards.
 2. **Run every cell, and change things.** Notebooks are meant to be scribbled on.
@@ -98,7 +99,7 @@ Synthetic datasets are generated from fixed seeds (`datasets/generate_datasets.p
 
 ---
 
-## ✅ Learning outcomes
+## Learning outcomes
 
 After completing Phase 3 you will be able to:
 
@@ -114,7 +115,7 @@ After completing Phase 3 you will be able to:
 
 ---
 
-## 🛠️ Troubleshooting
+## Troubleshooting
 
 | Problem | Fix |
 |---|---|
@@ -129,7 +130,7 @@ To re-create all the datasets: `cd datasets && python generate_datasets.py`.
 
 ---
 
-## 📚 Beyond this course
+## Beyond this course
 
 * *Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow* by Aurélien Géron
 * *An Introduction to Statistical Learning* by James, Witten, Hastie, Tibshirani (free PDF)

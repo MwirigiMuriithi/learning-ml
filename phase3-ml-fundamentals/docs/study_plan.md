@@ -1,4 +1,4 @@
-# 📅 Three-Week Study Plan
+# Three-Week Study Plan
 
 **Pace:** 5 sessions per week, ~1.5–2.5 hours each. Adjust freely: the plan is a guide, not a prison. If you fall behind, **protect Week 6** (generalization & evaluation): it contains the ideas that matter most in practice.
 
@@ -6,7 +6,7 @@ Legend: 📖 lecture reading · 🧩 problems · 🎟️ exit ticket · 🔁 rev
 
 ---
 
-## 🗓️ Week 5: *What is machine learning, and what can it learn?*
+## Week 5: *What is machine learning, and what can it learn?*
 
 | Session | Do this | Done when you can… |
 |---|---|---|
@@ -21,7 +21,7 @@ Legend: 📖 lecture reading · 🧩 problems · 🎟️ exit ticket · 🔁 rev
 
 ---
 
-## 🗓️ Week 6: *Learning honestly: training, generalization and evaluation*
+## Week 6: *Learning honestly: training, generalization and evaluation*
 
 | Session | Do this | Done when you can… |
 |---|---|---|
@@ -36,7 +36,7 @@ Legend: 📖 lecture reading · 🧩 problems · 🎟️ exit ticket · 🔁 rev
 
 ---
 
-## 🗓️ Week 7: *Under the hood, then put it all together*
+## Week 7: *Under the hood, then put it all together*
 
 | Session | Do this | Done when you can… |
 |---|---|---|
@@ -50,13 +50,13 @@ Legend: 📖 lecture reading · 🧩 problems · 🎟️ exit ticket · 🔁 rev
 
 ---
 
-## ⏱️ If you only have…
+## If you only have…
 
 * **One week:** Lessons 1 (skim) → 4 → 5 → 6 → 9. Skip 3, 7 (Parts 5–6), 8 (Parts 5–7).
 * **Two weeks:** everything except the Capstone; do the Capstone's M1–M4 and M7.
 * **A classroom with 90-minute sessions:** one lesson per session; assign the exit ticket as homework; use sessions for the Pause & Predict questions as class polls. See `instructor_notes.md`.
 
-## 🔁 Spaced review (10 minutes each)
+## Spaced review (10 minutes each)
 * **Day +1:** re-read the 📌 Recap of yesterday's lesson without looking at code.
 * **Day +3:** redo one ⭐⭐ problem from scratch in a blank notebook.
 * **Day +7:** answer the exit-ticket questions *aloud*.

@@ -1,4 +1,4 @@
-# 📚 Data Dictionary
+# Data Dictionary
 
 All files are plain CSVs with a header row. Synthetic files are created by `generate_datasets.py` from fixed random seeds, so they are identical for every learner. Load any of them in a notebook with `load("filename.csv")`.
 

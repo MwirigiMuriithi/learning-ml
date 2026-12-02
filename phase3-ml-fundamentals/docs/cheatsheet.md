@@ -1,4 +1,4 @@
-# 🧾 Machine Learning Fundamentals: Cheat Sheet
+# Machine Learning Fundamentals: Cheat Sheet
 
 ## 1. Vocabulary in one breath
 **Sample** = row · **Feature** (`X`, matrix) = input column · **Target** (`y`, vector) = what we predict · **Training** = `fit` · **Inference** = `predict` · **Parameters** are *learned* (`coef_`, `intercept_`) · **Hyperparameters** are *chosen* (`alpha`, `n_neighbors`, `max_depth`, learning rate).
