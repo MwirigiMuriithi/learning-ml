@@ -1,4 +1,4 @@
-# 🧾 Deep-Learning Cheat Sheet
+# Deep-Learning Cheat Sheet
 
 ## The five-step training loop (PyTorch)
 ```python

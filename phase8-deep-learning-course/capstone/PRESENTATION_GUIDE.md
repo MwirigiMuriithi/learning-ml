@@ -1,4 +1,4 @@
-# 🎤 5-Minute Presentation Guide
+# 5-Minute Presentation Guide
 
 **Audience:** a cooperative board and an extension officer: smart, busy, not ML experts. **Goal:** convince them you built something *useful and honest*.
 

@@ -1,4 +1,4 @@
-# 🏆 Capstone Brief: FieldAdvisor
+# Capstone Brief: FieldAdvisor
 
 **Context.** Smallholder maize farmers must decide *what is wrong with my crop?* and *when should I sell?*: often with a basic phone and little connectivity.
 **Mission.** Build the intelligence behind a prototype decision-support app, evaluate it honestly, and document its limits.

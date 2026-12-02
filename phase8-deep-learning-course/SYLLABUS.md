@@ -1,4 +1,4 @@
-# 📅 Syllabus: Phase 8: Deep Learning & Neural Networks (Weeks 16–17)
+# Syllabus: Phase 8: Deep Learning & Neural Networks (Weeks 16–17)
 
 **Goal.** Understand how neural networks work and be able to train and evaluate basic deep-learning models.
 

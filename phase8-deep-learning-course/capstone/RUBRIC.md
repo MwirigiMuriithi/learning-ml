@@ -1,4 +1,4 @@
-# 📊 Capstone Rubric (100 points)
+# Capstone Rubric (100 points)
 
 | Category | Pts | Excellent (full marks) | Developing (partial) | Missing (0) |
 |:--|:-:|:--|:--|:--|

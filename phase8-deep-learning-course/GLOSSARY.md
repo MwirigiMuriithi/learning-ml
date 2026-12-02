@@ -1,4 +1,4 @@
-# 📖 Glossary (plain-English definitions)
+# Glossary (plain-English definitions)
 
 **Activation function**: a non-linear function applied to a neuron's weighted sum (ReLU, sigmoid, tanh, GELU, softmax). Without it, many layers collapse into one linear map.
 **Adam / AdamW**: optimiser combining momentum with per-parameter adaptive step sizes; AdamW applies weight decay separately.

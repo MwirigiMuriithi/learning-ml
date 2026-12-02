@@ -1,4 +1,4 @@
-# ⚖️ Responsible-AI Checklist for an Agricultural Advisory Model
+# Responsible-AI Checklist for an Agricultural Advisory Model
 
 Answer each in 3–5 sentences in your notes. Weak answers are vague; strong answers name *who* is affected and *what you would do*.
 

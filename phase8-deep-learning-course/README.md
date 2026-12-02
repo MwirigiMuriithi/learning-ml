@@ -13,7 +13,7 @@ You will learn how neural networks work by **building them from scratch in NumPy
 
 ---
 
-## 🚀 Quick start (5 minutes)
+## Quick start (5 minutes)
 
 ```bash
 # 1. unzip, then from inside the course folder:
@@ -28,7 +28,7 @@ Each notebook starts with `sys.path.append("..")` so it can find `utils/dlcourse
 
 ---
 
-## 🗂 What's inside
+## What's inside
 
 ```
 dl_course/
@@ -44,7 +44,7 @@ dl_course/
 └── capstone/              ← brief, rubric, model-card template, ethics checklist, presentation guide
 ```
 
-## 🗺 Course map
+## Course map
 
 | # | Notebook | You will… | ~Time |
 |:-:|:--|:--|:-:|
@@ -72,7 +72,7 @@ early stopping ✔ regularisation ✔ LR scheduling ✔ PyTorch ✔ TensorFlow/K
 
 ---
 
-## 🎓 How to get the most out of it
+## How to get the most out of it
 
 1. **Type, don't paste.** After each cell ask *"what if I changed this?"*: then change it.
 2. **Work the problems.** Each has a self-check (✅/❌) and up to three hints. Struggle ~10 minutes before opening Hint 1; look at `solutions/` last.
@@ -80,7 +80,7 @@ early stopping ✔ regularisation ✔ LR scheduling ✔ PyTorch ✔ TensorFlow/K
 4. **Keep an experiment log** in the projects (what changed → result). It is the habit that separates practitioners from tinkerers.
 5. **Explain it aloud**: each lesson ends with key takeaways and a quiz. If you can teach it, you own it.
 
-## 🧪 About the data: please read
+## About the data: please read
 
 | Dataset | Real or synthetic? |
 |:--|:--|
@@ -93,7 +93,7 @@ The agricultural datasets are simulations so the course works offline with known
 not agronomy or real market behaviour.** Lesson 10 and the capstone show how to swap in real photos (PlantVillage etc.) and real prices;
 see `data/DATA_CARDS.md` for details and limitations.
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 | Problem | Fix |
 |:--|:--|

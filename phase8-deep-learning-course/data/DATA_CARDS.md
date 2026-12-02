@@ -1,4 +1,4 @@
-# 📇 Data cards
+# Data cards
 
 ## `mnist_subset.npz`: real
 Handwritten digits 0–9, 28×28 grayscale (uint8). **20,000 train + 5,000 test**, randomly subsampled (seed 0) from the original 60k/10k.
