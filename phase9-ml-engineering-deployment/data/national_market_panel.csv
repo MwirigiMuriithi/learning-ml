@@ -1,0 +1,3641 @@
+date,commodity,market,wholesale_price,retail_price,supply_volume_tons
+2018-01-07,Dry White Maize,Nairobi,36.42,43.7,612.4
+2018-01-07,Dry White Maize,Mombasa,43.21,55.25,519.3
+2018-01-07,Dry White Maize,Kisumu,38.88,49.65,553.3
+2018-01-07,Dry White Maize,Nakuru,38.85,48.98,648.9
+2018-01-07,Dry White Maize,Eldoret,32.49,41.41,709.9
+2018-01-07,Rosecoco Beans,Nairobi,72.55,84.42,1117.0
+2018-01-07,Rosecoco Beans,Mombasa,80.24,97.8,1110.8
+2018-01-07,Rosecoco Beans,Kisumu,70.11,84.96,1173.8
+2018-01-07,Rosecoco Beans,Nakuru,66.75,78.12,1172.9
+2018-01-07,Rosecoco Beans,Eldoret,61.89,77.09,1230.3
+2018-01-07,Irish Potatoes,Nairobi,32.34,40.28,437.1
+2018-01-07,Irish Potatoes,Mombasa,29.15,34.92,365.1
+2018-01-07,Irish Potatoes,Kisumu,30.11,36.04,443.1
+2018-01-07,Irish Potatoes,Nakuru,25.93,30.49,497.1
+2018-01-07,Irish Potatoes,Eldoret,27.79,34.09,530.2
+2018-01-07,Tomatoes,Nairobi,48.09,57.83,689.5
+2018-01-07,Tomatoes,Mombasa,57.22,68.6,665.2
+2018-01-07,Tomatoes,Kisumu,44.79,54.04,722.3
+2018-01-07,Tomatoes,Nakuru,52.29,66.34,798.7
+2018-01-07,Tomatoes,Eldoret,47.93,56.57,794.7
+2018-01-21,Dry White Maize,Nairobi,40.77,48.77,582.6
+2018-01-21,Dry White Maize,Mombasa,43.54,52.78,536.2
+2018-01-21,Dry White Maize,Kisumu,38.1,44.55,604.7
+2018-01-21,Dry White Maize,Nakuru,37.56,46.39,660.9
+2018-01-21,Dry White Maize,Eldoret,34.69,40.69,655.7
+2018-01-21,Rosecoco Beans,Nairobi,75.68,90.81,1154.6
+2018-01-21,Rosecoco Beans,Mombasa,79.33,95.16,980.7
+2018-01-21,Rosecoco Beans,Kisumu,73.19,92.45,1165.2
+2018-01-21,Rosecoco Beans,Nakuru,71.61,85.82,1210.1
+2018-01-21,Rosecoco Beans,Eldoret,69.0,82.64,1260.1
+2018-01-21,Irish Potatoes,Nairobi,40.65,48.58,411.1
+2018-01-21,Irish Potatoes,Mombasa,33.02,40.59,369.0
+2018-01-21,Irish Potatoes,Kisumu,31.59,39.74,470.3
+2018-01-21,Irish Potatoes,Nakuru,27.91,34.26,487.9
+2018-01-21,Irish Potatoes,Eldoret,24.6,30.55,479.4
+2018-01-21,Tomatoes,Nairobi,40.61,49.36,662.7
+2018-01-21,Tomatoes,Mombasa,53.14,63.5,611.7
+2018-01-21,Tomatoes,Kisumu,46.89,58.87,654.0
+2018-01-21,Tomatoes,Nakuru,41.7,51.54,785.0
+2018-01-21,Tomatoes,Eldoret,44.66,55.64,843.9
+2018-02-04,Dry White Maize,Nairobi,43.18,55.22,560.0
+2018-02-04,Dry White Maize,Mombasa,43.11,52.63,539.7
+2018-02-04,Dry White Maize,Kisumu,45.16,55.33,566.2
+2018-02-04,Dry White Maize,Nakuru,39.34,49.86,610.9
+2018-02-04,Dry White Maize,Eldoret,33.74,39.48,656.8
+2018-02-04,Rosecoco Beans,Nairobi,79.97,96.17,1042.1
+2018-02-04,Rosecoco Beans,Mombasa,84.02,107.38,1010.7
+2018-02-04,Rosecoco Beans,Kisumu,76.01,95.04,1090.4
+2018-02-04,Rosecoco Beans,Nakuru,74.46,86.47,1206.0
+2018-02-04,Rosecoco Beans,Eldoret,68.39,83.59,1302.5
+2018-02-04,Irish Potatoes,Nairobi,30.04,36.45,409.5
+2018-02-04,Irish Potatoes,Mombasa,31.44,38.69,434.4
+2018-02-04,Irish Potatoes,Kisumu,29.91,34.78,441.1
+2018-02-04,Irish Potatoes,Nakuru,33.28,42.45,497.7
+2018-02-04,Irish Potatoes,Eldoret,35.23,41.47,547.5
+2018-02-04,Tomatoes,Nairobi,51.35,60.84,716.3
+2018-02-04,Tomatoes,Mombasa,51.35,62.27,646.5
+2018-02-04,Tomatoes,Kisumu,50.56,60.47,681.0
+2018-02-04,Tomatoes,Nakuru,49.01,61.85,752.2
+2018-02-04,Tomatoes,Eldoret,42.31,49.91,763.8
+2018-02-18,Dry White Maize,Nairobi,45.81,54.1,569.2
+2018-02-18,Dry White Maize,Mombasa,48.34,61.63,568.2
+2018-02-18,Dry White Maize,Kisumu,43.09,50.94,618.6
+2018-02-18,Dry White Maize,Nakuru,38.05,44.27,613.6
+2018-02-18,Dry White Maize,Eldoret,36.95,45.49,653.6
+2018-02-18,Rosecoco Beans,Nairobi,77.26,91.53,1115.8
+2018-02-18,Rosecoco Beans,Mombasa,85.87,100.25,963.3
+2018-02-18,Rosecoco Beans,Kisumu,83.2,98.38,1153.9
+2018-02-18,Rosecoco Beans,Nakuru,71.24,84.88,1242.2
+2018-02-18,Rosecoco Beans,Eldoret,72.08,89.14,1238.7
+2018-02-18,Irish Potatoes,Nairobi,31.35,38.57,405.0
+2018-02-18,Irish Potatoes,Mombasa,33.4,41.22,449.1
+2018-02-18,Irish Potatoes,Kisumu,36.13,43.2,397.9
+2018-02-18,Irish Potatoes,Nakuru,30.83,36.26,470.4
+2018-02-18,Irish Potatoes,Eldoret,32.75,38.71,517.3
+2018-02-18,Tomatoes,Nairobi,53.1,64.26,652.1
+2018-02-18,Tomatoes,Mombasa,61.06,72.19,665.3
+2018-02-18,Tomatoes,Kisumu,49.04,60.68,671.2
+2018-02-18,Tomatoes,Nakuru,55.65,67.82,765.9
+2018-02-18,Tomatoes,Eldoret,50.57,61.4,820.1
+2018-03-04,Dry White Maize,Nairobi,46.96,54.53,580.8
+2018-03-04,Dry White Maize,Mombasa,50.43,64.33,577.4
+2018-03-04,Dry White Maize,Kisumu,40.67,50.52,587.0
+2018-03-04,Dry White Maize,Nakuru,36.39,44.35,667.3
+2018-03-04,Dry White Maize,Eldoret,39.52,49.45,670.4
+2018-03-04,Rosecoco Beans,Nairobi,81.09,99.3,1108.9
+2018-03-04,Rosecoco Beans,Mombasa,88.36,110.37,1046.7
+2018-03-04,Rosecoco Beans,Kisumu,79.86,93.72,1079.9
+2018-03-04,Rosecoco Beans,Nakuru,77.41,97.44,1246.8
+2018-03-04,Rosecoco Beans,Eldoret,67.16,78.24,1308.1
+2018-03-04,Irish Potatoes,Nairobi,35.19,45.0,391.6
+2018-03-04,Irish Potatoes,Mombasa,42.9,53.63,435.7
+2018-03-04,Irish Potatoes,Kisumu,31.46,38.19,550.6
+2018-03-04,Irish Potatoes,Nakuru,29.34,35.58,523.7
+2018-03-04,Irish Potatoes,Eldoret,37.28,44.3,498.0
+2018-03-04,Tomatoes,Nairobi,58.57,70.41,648.6
+2018-03-04,Tomatoes,Mombasa,58.01,68.45,601.7
+2018-03-04,Tomatoes,Kisumu,56.92,67.44,721.5
+2018-03-04,Tomatoes,Nakuru,55.16,65.85,776.1
+2018-03-04,Tomatoes,Eldoret,45.56,56.7,793.6
+2018-03-18,Dry White Maize,Nairobi,44.79,56.57,594.4
+2018-03-18,Dry White Maize,Mombasa,51.72,60.59,531.6
+2018-03-18,Dry White Maize,Kisumu,48.39,61.47,576.0
+2018-03-18,Dry White Maize,Nakuru,46.06,54.13,635.5
+2018-03-18,Dry White Maize,Eldoret,40.76,50.76,649.7
+2018-03-18,Rosecoco Beans,Nairobi,84.69,105.11,1041.0
+2018-03-18,Rosecoco Beans,Mombasa,83.74,99.84,1020.5
+2018-03-18,Rosecoco Beans,Kisumu,77.48,95.77,1134.5
+2018-03-18,Rosecoco Beans,Nakuru,75.26,91.96,1203.7
+2018-03-18,Rosecoco Beans,Eldoret,70.22,84.57,1336.0
+2018-03-18,Irish Potatoes,Nairobi,39.38,45.69,420.4
+2018-03-18,Irish Potatoes,Mombasa,39.44,49.21,353.6
+2018-03-18,Irish Potatoes,Kisumu,31.12,37.44,452.6
+2018-03-18,Irish Potatoes,Nakuru,37.15,44.07,493.1
+2018-03-18,Irish Potatoes,Eldoret,30.26,36.08,508.9
+2018-03-18,Tomatoes,Nairobi,59.17,72.74,661.7
+2018-03-18,Tomatoes,Mombasa,55.73,66.95,628.9
+2018-03-18,Tomatoes,Kisumu,55.27,64.77,697.3
+2018-03-18,Tomatoes,Nakuru,53.21,62.52,733.4
+2018-03-18,Tomatoes,Eldoret,53.35,61.89,774.8
+2018-04-01,Dry White Maize,Nairobi,47.15,58.59,566.2
+2018-04-01,Dry White Maize,Mombasa,50.68,59.76,567.8
+2018-04-01,Dry White Maize,Kisumu,46.2,57.22,578.4
+2018-04-01,Dry White Maize,Nakuru,41.28,52.36,667.2
+2018-04-01,Dry White Maize,Eldoret,41.01,49.08,692.7
+2018-04-01,Rosecoco Beans,Nairobi,82.1,101.69,1064.9
+2018-04-01,Rosecoco Beans,Mombasa,87.85,106.93,1016.5
+2018-04-01,Rosecoco Beans,Kisumu,81.94,101.74,1133.6
+2018-04-01,Rosecoco Beans,Nakuru,79.12,99.54,1215.5
+2018-04-01,Rosecoco Beans,Eldoret,74.76,87.91,1264.3
+2018-04-01,Irish Potatoes,Nairobi,39.78,49.63,441.3
+2018-04-01,Irish Potatoes,Mombasa,41.18,52.12,417.4
+2018-04-01,Irish Potatoes,Kisumu,39.68,49.62,480.4
+2018-04-01,Irish Potatoes,Nakuru,40.57,47.76,548.8
+2018-04-01,Irish Potatoes,Eldoret,32.14,39.79,499.3
+2018-04-01,Tomatoes,Nairobi,50.94,62.93,703.4
+2018-04-01,Tomatoes,Mombasa,63.57,78.98,668.0
+2018-04-01,Tomatoes,Kisumu,57.47,67.36,696.0
+2018-04-01,Tomatoes,Nakuru,52.63,63.48,725.9
+2018-04-01,Tomatoes,Eldoret,54.49,64.12,794.0
+2018-04-15,Dry White Maize,Nairobi,45.32,55.58,583.8
+2018-04-15,Dry White Maize,Mombasa,45.44,56.96,511.6
+2018-04-15,Dry White Maize,Kisumu,42.56,52.73,534.0
+2018-04-15,Dry White Maize,Nakuru,40.28,49.19,672.6
+2018-04-15,Dry White Maize,Eldoret,39.66,46.27,641.6
+2018-04-15,Rosecoco Beans,Nairobi,88.53,107.95,1041.1
+2018-04-15,Rosecoco Beans,Mombasa,90.51,111.44,1040.8
+2018-04-15,Rosecoco Beans,Kisumu,72.79,93.06,1103.0
+2018-04-15,Rosecoco Beans,Nakuru,76.11,96.15,1206.3
+2018-04-15,Rosecoco Beans,Eldoret,69.28,86.04,1254.7
+2018-04-15,Irish Potatoes,Nairobi,37.44,46.89,354.2
+2018-04-15,Irish Potatoes,Mombasa,40.04,47.71,403.0
+2018-04-15,Irish Potatoes,Kisumu,37.04,46.47,443.8
+2018-04-15,Irish Potatoes,Nakuru,29.03,35.42,477.0
+2018-04-15,Irish Potatoes,Eldoret,28.08,32.85,523.6
+2018-04-15,Tomatoes,Nairobi,51.45,61.4,676.3
+2018-04-15,Tomatoes,Mombasa,58.79,69.63,676.2
+2018-04-15,Tomatoes,Kisumu,58.11,70.13,671.1
+2018-04-15,Tomatoes,Nakuru,46.73,58.03,723.4
+2018-04-15,Tomatoes,Eldoret,56.92,71.01,818.8
+2018-04-29,Dry White Maize,Nairobi,45.68,53.46,562.9
+2018-04-29,Dry White Maize,Mombasa,45.38,55.96,548.9
+2018-04-29,Dry White Maize,Kisumu,42.52,53.1,634.2
+2018-04-29,Dry White Maize,Nakuru,43.78,54.47,670.4
+2018-04-29,Dry White Maize,Eldoret,42.55,52.03,730.2
+2018-04-29,Rosecoco Beans,Nairobi,83.46,98.49,1038.8
+2018-04-29,Rosecoco Beans,Mombasa,91.18,108.71,1055.3
+2018-04-29,Rosecoco Beans,Kisumu,84.04,97.78,1083.9
+2018-04-29,Rosecoco Beans,Nakuru,75.21,87.82,1190.4
+2018-04-29,Rosecoco Beans,Eldoret,70.57,82.51,1228.4
+2018-04-29,Irish Potatoes,Nairobi,33.38,40.72,436.4
+2018-04-29,Irish Potatoes,Mombasa,35.53,42.3,390.1
+2018-04-29,Irish Potatoes,Kisumu,38.85,48.44,464.8
+2018-04-29,Irish Potatoes,Nakuru,33.65,39.21,514.2
+2018-04-29,Irish Potatoes,Eldoret,33.55,40.82,483.0
+2018-04-29,Tomatoes,Nairobi,54.98,69.92,697.2
+2018-04-29,Tomatoes,Mombasa,63.71,80.89,613.1
+2018-04-29,Tomatoes,Kisumu,55.21,66.18,674.7
+2018-04-29,Tomatoes,Nakuru,45.55,54.32,790.0
+2018-04-29,Tomatoes,Eldoret,53.74,65.58,813.6
+2018-05-13,Dry White Maize,Nairobi,45.9,57.67,560.5
+2018-05-13,Dry White Maize,Mombasa,53.5,62.5,527.0
+2018-05-13,Dry White Maize,Kisumu,41.46,52.3,593.6
+2018-05-13,Dry White Maize,Nakuru,38.85,45.1,672.0
+2018-05-13,Dry White Maize,Eldoret,39.76,47.57,703.5
+2018-05-13,Rosecoco Beans,Nairobi,79.64,98.04,1062.4
+2018-05-13,Rosecoco Beans,Mombasa,82.17,97.24,1020.0
+2018-05-13,Rosecoco Beans,Kisumu,83.66,99.51,1087.9
+2018-05-13,Rosecoco Beans,Nakuru,76.76,91.19,1214.0
+2018-05-13,Rosecoco Beans,Eldoret,67.72,85.68,1313.8
+2018-05-13,Irish Potatoes,Nairobi,35.7,44.23,428.1
+2018-05-13,Irish Potatoes,Mombasa,40.63,47.64,362.5
+2018-05-13,Irish Potatoes,Kisumu,32.3,39.38,437.1
+2018-05-13,Irish Potatoes,Nakuru,42.61,53.07,516.3
+2018-05-13,Irish Potatoes,Eldoret,37.27,47.25,537.3
+2018-05-13,Tomatoes,Nairobi,48.86,58.86,679.9
+2018-05-13,Tomatoes,Mombasa,60.94,71.39,640.8
+2018-05-13,Tomatoes,Kisumu,59.97,70.1,747.2
+2018-05-13,Tomatoes,Nakuru,46.28,59.04,752.7
+2018-05-13,Tomatoes,Eldoret,49.09,58.8,823.3
+2018-05-27,Dry White Maize,Nairobi,45.04,56.22,527.2
+2018-05-27,Dry White Maize,Mombasa,45.73,53.46,557.5
+2018-05-27,Dry White Maize,Kisumu,43.93,54.04,638.1
+2018-05-27,Dry White Maize,Nakuru,40.37,49.09,653.2
+2018-05-27,Dry White Maize,Eldoret,35.4,45.16,687.3
+2018-05-27,Rosecoco Beans,Nairobi,81.76,97.44,1110.6
+2018-05-27,Rosecoco Beans,Mombasa,87.53,108.74,1029.9
+2018-05-27,Rosecoco Beans,Kisumu,80.94,94.28,1076.5
+2018-05-27,Rosecoco Beans,Nakuru,74.28,86.98,1189.8
+2018-05-27,Rosecoco Beans,Eldoret,70.03,85.55,1294.8
+2018-05-27,Irish Potatoes,Nairobi,33.34,42.64,407.7
+2018-05-27,Irish Potatoes,Mombasa,39.74,48.25,407.7
+2018-05-27,Irish Potatoes,Kisumu,33.54,40.77,418.4
+2018-05-27,Irish Potatoes,Nakuru,31.83,36.97,463.2
+2018-05-27,Irish Potatoes,Eldoret,34.54,40.61,425.3
+2018-05-27,Tomatoes,Nairobi,56.26,69.52,659.8
+2018-05-27,Tomatoes,Mombasa,53.94,64.25,611.6
+2018-05-27,Tomatoes,Kisumu,53.28,62.22,700.1
+2018-05-27,Tomatoes,Nakuru,53.15,62.48,747.3
+2018-05-27,Tomatoes,Eldoret,54.3,65.15,768.3
+2018-06-10,Dry White Maize,Nairobi,45.55,53.76,580.3
+2018-06-10,Dry White Maize,Mombasa,41.46,50.06,510.8
+2018-06-10,Dry White Maize,Kisumu,45.43,53.64,596.6
+2018-06-10,Dry White Maize,Nakuru,38.93,46.47,657.1
+2018-06-10,Dry White Maize,Eldoret,37.5,46.29,661.3
+2018-06-10,Rosecoco Beans,Nairobi,80.16,96.95,1110.8
+2018-06-10,Rosecoco Beans,Mombasa,84.33,100.65,1014.5
+2018-06-10,Rosecoco Beans,Kisumu,79.11,100.17,1132.8
+2018-06-10,Rosecoco Beans,Nakuru,67.92,85.33,1205.9
+2018-06-10,Rosecoco Beans,Eldoret,71.36,89.47,1179.8
+2018-06-10,Irish Potatoes,Nairobi,30.57,37.24,457.7
+2018-06-10,Irish Potatoes,Mombasa,38.48,46.43,383.3
+2018-06-10,Irish Potatoes,Kisumu,33.49,39.73,465.0
+2018-06-10,Irish Potatoes,Nakuru,34.4,40.15,447.0
+2018-06-10,Irish Potatoes,Eldoret,32.74,40.99,498.0
+2018-06-10,Tomatoes,Nairobi,64.69,75.82,685.5
+2018-06-10,Tomatoes,Mombasa,53.86,67.75,623.2
+2018-06-10,Tomatoes,Kisumu,52.45,67.11,700.8
+2018-06-10,Tomatoes,Nakuru,49.04,61.58,823.0
+2018-06-10,Tomatoes,Eldoret,40.23,50.75,845.4
+2018-06-24,Dry White Maize,Nairobi,43.31,54.43,607.4
+2018-06-24,Dry White Maize,Mombasa,42.77,49.76,472.8
+2018-06-24,Dry White Maize,Kisumu,38.78,47.61,518.9
+2018-06-24,Dry White Maize,Nakuru,36.01,46.04,630.8
+2018-06-24,Dry White Maize,Eldoret,38.08,45.59,643.0
+2018-06-24,Rosecoco Beans,Nairobi,77.71,92.31,1086.5
+2018-06-24,Rosecoco Beans,Mombasa,84.85,98.43,1053.8
+2018-06-24,Rosecoco Beans,Kisumu,78.4,92.17,1107.7
+2018-06-24,Rosecoco Beans,Nakuru,69.43,87.57,1147.0
+2018-06-24,Rosecoco Beans,Eldoret,67.51,83.06,1272.3
+2018-06-24,Irish Potatoes,Nairobi,36.59,46.16,402.8
+2018-06-24,Irish Potatoes,Mombasa,39.07,47.07,343.2
+2018-06-24,Irish Potatoes,Kisumu,33.88,39.71,430.4
+2018-06-24,Irish Potatoes,Nakuru,27.92,32.91,494.1
+2018-06-24,Irish Potatoes,Eldoret,32.77,41.79,483.2
+2018-06-24,Tomatoes,Nairobi,48.92,62.43,670.8
+2018-06-24,Tomatoes,Mombasa,50.27,63.06,578.2
+2018-06-24,Tomatoes,Kisumu,50.16,59.24,745.3
+2018-06-24,Tomatoes,Nakuru,42.99,50.53,808.9
+2018-06-24,Tomatoes,Eldoret,42.06,53.58,727.5
+2018-07-08,Dry White Maize,Nairobi,34.48,43.99,632.1
+2018-07-08,Dry White Maize,Mombasa,46.79,59.45,543.9
+2018-07-08,Dry White Maize,Kisumu,41.27,50.67,583.9
+2018-07-08,Dry White Maize,Nakuru,37.66,47.05,631.9
+2018-07-08,Dry White Maize,Eldoret,35.36,41.73,751.7
+2018-07-08,Rosecoco Beans,Nairobi,78.71,98.0,1077.2
+2018-07-08,Rosecoco Beans,Mombasa,79.15,96.06,969.8
+2018-07-08,Rosecoco Beans,Kisumu,75.33,88.0,1140.3
+2018-07-08,Rosecoco Beans,Nakuru,69.5,80.63,1227.1
+2018-07-08,Rosecoco Beans,Eldoret,63.05,80.47,1298.7
+2018-07-08,Irish Potatoes,Nairobi,33.07,39.86,405.4
+2018-07-08,Irish Potatoes,Mombasa,30.86,37.57,397.8
+2018-07-08,Irish Potatoes,Kisumu,32.45,40.32,408.4
+2018-07-08,Irish Potatoes,Nakuru,27.66,34.89,488.7
+2018-07-08,Irish Potatoes,Eldoret,25.02,31.88,525.2
+2018-07-08,Tomatoes,Nairobi,50.99,61.45,693.9
+2018-07-08,Tomatoes,Mombasa,51.19,64.9,605.3
+2018-07-08,Tomatoes,Kisumu,52.16,64.35,728.1
+2018-07-08,Tomatoes,Nakuru,42.22,53.75,766.8
+2018-07-08,Tomatoes,Eldoret,46.27,54.55,854.2
+2018-07-22,Dry White Maize,Nairobi,41.02,48.52,583.5
+2018-07-22,Dry White Maize,Mombasa,41.11,51.29,490.3
+2018-07-22,Dry White Maize,Kisumu,38.28,45.5,612.5
+2018-07-22,Dry White Maize,Nakuru,38.42,48.44,650.3
+2018-07-22,Dry White Maize,Eldoret,35.09,42.5,690.0
+2018-07-22,Rosecoco Beans,Nairobi,75.46,92.97,1128.2
+2018-07-22,Rosecoco Beans,Mombasa,82.07,96.88,1024.4
+2018-07-22,Rosecoco Beans,Kisumu,74.07,93.42,1129.6
+2018-07-22,Rosecoco Beans,Nakuru,67.36,82.09,1241.0
+2018-07-22,Rosecoco Beans,Eldoret,64.73,79.31,1255.5
+2018-07-22,Irish Potatoes,Nairobi,31.49,37.92,485.9
+2018-07-22,Irish Potatoes,Mombasa,28.47,34.61,409.6
+2018-07-22,Irish Potatoes,Kisumu,28.29,33.03,464.6
+2018-07-22,Irish Potatoes,Nakuru,25.61,29.97,434.2
+2018-07-22,Irish Potatoes,Eldoret,22.11,28.22,531.1
+2018-07-22,Tomatoes,Nairobi,41.72,52.6,665.4
+2018-07-22,Tomatoes,Mombasa,51.82,63.44,614.5
+2018-07-22,Tomatoes,Kisumu,48.56,61.47,680.6
+2018-07-22,Tomatoes,Nakuru,39.55,50.16,767.8
+2018-07-22,Tomatoes,Eldoret,38.28,48.54,765.5
+2018-08-05,Dry White Maize,Nairobi,39.86,49.2,528.5
+2018-08-05,Dry White Maize,Mombasa,44.51,52.55,570.3
+2018-08-05,Dry White Maize,Kisumu,44.16,55.51,580.4
+2018-08-05,Dry White Maize,Nakuru,36.18,46.26,660.7
+2018-08-05,Dry White Maize,Eldoret,24.87,30.72,707.4
+2018-08-05,Rosecoco Beans,Nairobi,76.72,97.38,1065.7
+2018-08-05,Rosecoco Beans,Mombasa,81.77,98.66,1012.1
+2018-08-05,Rosecoco Beans,Kisumu,71.3,85.07,1133.7
+2018-08-05,Rosecoco Beans,Nakuru,61.7,77.4,1228.6
+2018-08-05,Rosecoco Beans,Eldoret,61.84,74.85,1241.2
+2018-08-05,Irish Potatoes,Nairobi,25.9,31.87,437.3
+2018-08-05,Irish Potatoes,Mombasa,29.96,38.08,330.8
+2018-08-05,Irish Potatoes,Kisumu,25.21,30.11,435.9
+2018-08-05,Irish Potatoes,Nakuru,21.31,25.77,472.6
+2018-08-05,Irish Potatoes,Eldoret,20.26,24.98,523.2
+2018-08-05,Tomatoes,Nairobi,48.27,56.83,691.3
+2018-08-05,Tomatoes,Mombasa,42.7,49.73,613.7
+2018-08-05,Tomatoes,Kisumu,46.44,55.19,688.7
+2018-08-05,Tomatoes,Nakuru,39.27,49.78,698.4
+2018-08-05,Tomatoes,Eldoret,45.87,54.88,807.0
+2018-08-19,Dry White Maize,Nairobi,37.33,46.42,605.7
+2018-08-19,Dry White Maize,Mombasa,44.77,52.66,570.7
+2018-08-19,Dry White Maize,Kisumu,39.36,49.56,583.0
+2018-08-19,Dry White Maize,Nakuru,33.21,41.1,669.2
+2018-08-19,Dry White Maize,Eldoret,32.6,41.04,685.8
+2018-08-19,Rosecoco Beans,Nairobi,74.47,94.13,1035.2
+2018-08-19,Rosecoco Beans,Mombasa,81.51,96.11,985.3
+2018-08-19,Rosecoco Beans,Kisumu,71.21,83.76,1150.7
+2018-08-19,Rosecoco Beans,Nakuru,69.99,81.43,1163.1
+2018-08-19,Rosecoco Beans,Eldoret,65.38,82.41,1319.8
+2018-08-19,Irish Potatoes,Nairobi,26.39,33.52,461.7
+2018-08-19,Irish Potatoes,Mombasa,27.73,34.91,378.7
+2018-08-19,Irish Potatoes,Kisumu,20.87,24.52,439.8
+2018-08-19,Irish Potatoes,Nakuru,26.19,32.25,484.3
+2018-08-19,Irish Potatoes,Eldoret,24.81,30.53,554.5
+2018-08-19,Tomatoes,Nairobi,41.66,52.8,700.2
+2018-08-19,Tomatoes,Mombasa,46.52,55.55,597.0
+2018-08-19,Tomatoes,Kisumu,39.79,48.89,717.6
+2018-08-19,Tomatoes,Nakuru,46.68,57.78,753.0
+2018-08-19,Tomatoes,Eldoret,34.55,41.78,778.7
+2018-09-02,Dry White Maize,Nairobi,41.61,52.1,578.0
+2018-09-02,Dry White Maize,Mombasa,45.57,56.4,539.4
+2018-09-02,Dry White Maize,Kisumu,35.84,42.66,585.9
+2018-09-02,Dry White Maize,Nakuru,33.65,42.94,614.2
+2018-09-02,Dry White Maize,Eldoret,29.7,35.79,642.1
+2018-09-02,Rosecoco Beans,Nairobi,72.88,88.62,1104.3
+2018-09-02,Rosecoco Beans,Mombasa,77.06,93.06,967.7
+2018-09-02,Rosecoco Beans,Kisumu,74.64,92.51,1139.2
+2018-09-02,Rosecoco Beans,Nakuru,67.39,83.41,1188.6
+2018-09-02,Rosecoco Beans,Eldoret,60.96,71.5,1250.7
+2018-09-02,Irish Potatoes,Nairobi,34.48,42.65,463.5
+2018-09-02,Irish Potatoes,Mombasa,29.27,36.45,383.9
+2018-09-02,Irish Potatoes,Kisumu,26.8,31.57,425.4
+2018-09-02,Irish Potatoes,Nakuru,22.95,28.84,414.7
+2018-09-02,Irish Potatoes,Eldoret,22.51,27.9,461.6
+2018-09-02,Tomatoes,Nairobi,39.08,48.41,642.2
+2018-09-02,Tomatoes,Mombasa,48.94,59.23,642.5
+2018-09-02,Tomatoes,Kisumu,39.76,49.5,711.1
+2018-09-02,Tomatoes,Nakuru,34.25,42.72,757.4
+2018-09-02,Tomatoes,Eldoret,35.93,45.06,836.5
+2018-09-16,Dry White Maize,Nairobi,40.06,48.91,546.6
+2018-09-16,Dry White Maize,Mombasa,42.44,53.69,488.2
+2018-09-16,Dry White Maize,Kisumu,36.24,42.59,600.6
+2018-09-16,Dry White Maize,Nakuru,32.33,40.46,692.7
+2018-09-16,Dry White Maize,Eldoret,32.52,39.03,708.0
+2018-09-16,Rosecoco Beans,Nairobi,76.12,95.1,1100.7
+2018-09-16,Rosecoco Beans,Mombasa,77.36,92.81,1067.3
+2018-09-16,Rosecoco Beans,Kisumu,71.41,90.13,1142.6
+2018-09-16,Rosecoco Beans,Nakuru,59.85,73.62,1223.8
+2018-09-16,Rosecoco Beans,Eldoret,63.53,80.48,1262.7
+2018-09-16,Irish Potatoes,Nairobi,20.0,24.12,428.4
+2018-09-16,Irish Potatoes,Mombasa,26.82,33.86,411.3
+2018-09-16,Irish Potatoes,Kisumu,25.57,30.92,456.4
+2018-09-16,Irish Potatoes,Nakuru,20.0,24.3,451.1
+2018-09-16,Irish Potatoes,Eldoret,20.0,25.07,543.5
+2018-09-16,Tomatoes,Nairobi,35.11,41.47,689.0
+2018-09-16,Tomatoes,Mombasa,44.5,53.08,640.7
+2018-09-16,Tomatoes,Kisumu,40.2,50.32,687.7
+2018-09-16,Tomatoes,Nakuru,28.56,33.43,769.3
+2018-09-16,Tomatoes,Eldoret,29.48,35.62,772.0
+2018-09-30,Dry White Maize,Nairobi,39.3,45.77,565.1
+2018-09-30,Dry White Maize,Mombasa,40.44,46.98,563.3
+2018-09-30,Dry White Maize,Kisumu,33.62,39.77,639.3
+2018-09-30,Dry White Maize,Nakuru,30.95,36.83,600.6
+2018-09-30,Dry White Maize,Eldoret,30.11,35.39,640.8
+2018-09-30,Rosecoco Beans,Nairobi,71.0,83.78,1112.4
+2018-09-30,Rosecoco Beans,Mombasa,80.24,95.88,995.3
+2018-09-30,Rosecoco Beans,Kisumu,71.04,85.29,1077.6
+2018-09-30,Rosecoco Beans,Nakuru,72.71,87.33,1149.0
+2018-09-30,Rosecoco Beans,Eldoret,64.69,76.5,1250.2
+2018-09-30,Irish Potatoes,Nairobi,31.81,38.44,407.1
+2018-09-30,Irish Potatoes,Mombasa,27.72,32.59,449.7
+2018-09-30,Irish Potatoes,Kisumu,23.59,27.84,401.3
+2018-09-30,Irish Potatoes,Nakuru,20.0,23.29,511.1
+2018-09-30,Irish Potatoes,Eldoret,22.22,27.2,483.9
+2018-09-30,Tomatoes,Nairobi,55.16,68.37,714.9
+2018-09-30,Tomatoes,Mombasa,44.12,54.83,637.9
+2018-09-30,Tomatoes,Kisumu,36.03,44.16,720.5
+2018-09-30,Tomatoes,Nakuru,33.45,41.59,768.7
+2018-09-30,Tomatoes,Eldoret,31.49,39.03,781.5
+2018-10-14,Dry White Maize,Nairobi,36.09,44.49,551.1
+2018-10-14,Dry White Maize,Mombasa,42.99,50.41,578.6
+2018-10-14,Dry White Maize,Kisumu,35.68,41.88,573.5
+2018-10-14,Dry White Maize,Nakuru,34.03,40.29,650.7
+2018-10-14,Dry White Maize,Eldoret,30.88,36.57,703.1
+2018-10-14,Rosecoco Beans,Nairobi,73.5,85.61,1061.7
+2018-10-14,Rosecoco Beans,Mombasa,77.55,98.64,1018.3
+2018-10-14,Rosecoco Beans,Kisumu,71.81,89.09,1119.6
+2018-10-14,Rosecoco Beans,Nakuru,70.39,87.3,1181.3
+2018-10-14,Rosecoco Beans,Eldoret,63.53,77.6,1277.2
+2018-10-14,Irish Potatoes,Nairobi,24.92,29.67,414.9
+2018-10-14,Irish Potatoes,Mombasa,28.41,33.96,491.0
+2018-10-14,Irish Potatoes,Kisumu,22.81,26.94,444.2
+2018-10-14,Irish Potatoes,Nakuru,24.47,30.74,484.8
+2018-10-14,Irish Potatoes,Eldoret,20.0,23.43,545.4
+2018-10-14,Tomatoes,Nairobi,41.7,52.64,676.5
+2018-10-14,Tomatoes,Mombasa,43.56,52.4,627.2
+2018-10-14,Tomatoes,Kisumu,34.39,43.52,721.8
+2018-10-14,Tomatoes,Nakuru,43.24,51.11,796.3
+2018-10-14,Tomatoes,Eldoret,25.07,29.9,844.8
+2018-10-28,Dry White Maize,Nairobi,33.97,42.67,609.9
+2018-10-28,Dry White Maize,Mombasa,37.79,44.35,492.6
+2018-10-28,Dry White Maize,Kisumu,36.15,46.02,578.4
+2018-10-28,Dry White Maize,Nakuru,34.62,42.61,664.5
+2018-10-28,Dry White Maize,Eldoret,32.84,38.81,623.9
+2018-10-28,Rosecoco Beans,Nairobi,72.89,84.8,1105.1
+2018-10-28,Rosecoco Beans,Mombasa,78.0,99.59,965.4
+2018-10-28,Rosecoco Beans,Kisumu,76.98,90.34,1167.0
+2018-10-28,Rosecoco Beans,Nakuru,65.73,78.31,1217.6
+2018-10-28,Rosecoco Beans,Eldoret,61.67,76.55,1309.8
+2018-10-28,Irish Potatoes,Nairobi,26.24,32.22,389.5
+2018-10-28,Irish Potatoes,Mombasa,32.67,39.22,395.6
+2018-10-28,Irish Potatoes,Kisumu,20.0,23.43,434.4
+2018-10-28,Irish Potatoes,Nakuru,21.17,25.44,459.4
+2018-10-28,Irish Potatoes,Eldoret,20.0,25.21,473.5
+2018-10-28,Tomatoes,Nairobi,30.01,35.01,653.8
+2018-10-28,Tomatoes,Mombasa,44.22,55.8,629.1
+2018-10-28,Tomatoes,Kisumu,46.46,54.31,657.3
+2018-10-28,Tomatoes,Nakuru,33.85,43.21,767.1
+2018-10-28,Tomatoes,Eldoret,38.3,47.38,806.6
+2018-11-11,Dry White Maize,Nairobi,36.9,44.84,584.0
+2018-11-11,Dry White Maize,Mombasa,42.08,53.14,504.7
+2018-11-11,Dry White Maize,Kisumu,36.01,43.92,593.2
+2018-11-11,Dry White Maize,Nakuru,33.32,40.3,626.8
+2018-11-11,Dry White Maize,Eldoret,32.33,37.86,666.5
+2018-11-11,Rosecoco Beans,Nairobi,72.66,86.94,1060.3
+2018-11-11,Rosecoco Beans,Mombasa,79.22,98.28,1016.8
+2018-11-11,Rosecoco Beans,Kisumu,76.13,88.81,1108.9
+2018-11-11,Rosecoco Beans,Nakuru,67.96,83.4,1245.3
+2018-11-11,Rosecoco Beans,Eldoret,61.99,76.8,1243.5
+2018-11-11,Irish Potatoes,Nairobi,26.37,32.99,414.1
+2018-11-11,Irish Potatoes,Mombasa,29.35,36.97,428.8
+2018-11-11,Irish Potatoes,Kisumu,28.44,34.77,435.7
+2018-11-11,Irish Potatoes,Nakuru,23.1,27.25,470.0
+2018-11-11,Irish Potatoes,Eldoret,25.47,31.75,536.8
+2018-11-11,Tomatoes,Nairobi,48.64,57.52,711.4
+2018-11-11,Tomatoes,Mombasa,51.25,62.26,630.1
+2018-11-11,Tomatoes,Kisumu,43.76,51.33,659.2
+2018-11-11,Tomatoes,Nakuru,29.66,37.39,801.1
+2018-11-11,Tomatoes,Eldoret,30.0,36.42,772.7
+2018-11-25,Dry White Maize,Nairobi,35.99,42.33,508.5
+2018-11-25,Dry White Maize,Mombasa,39.14,45.63,536.0
+2018-11-25,Dry White Maize,Kisumu,42.57,51.85,565.6
+2018-11-25,Dry White Maize,Nakuru,29.33,34.65,634.8
+2018-11-25,Dry White Maize,Eldoret,29.79,35.02,643.7
+2018-11-25,Rosecoco Beans,Nairobi,74.08,93.78,1112.1
+2018-11-25,Rosecoco Beans,Mombasa,79.57,101.65,1017.1
+2018-11-25,Rosecoco Beans,Kisumu,78.95,94.17,1092.0
+2018-11-25,Rosecoco Beans,Nakuru,76.05,92.35,1194.7
+2018-11-25,Rosecoco Beans,Eldoret,67.54,84.02,1289.7
+2018-11-25,Irish Potatoes,Nairobi,27.91,34.73,403.3
+2018-11-25,Irish Potatoes,Mombasa,33.34,42.42,365.5
+2018-11-25,Irish Potatoes,Kisumu,25.57,31.58,426.3
+2018-11-25,Irish Potatoes,Nakuru,23.86,29.6,505.4
+2018-11-25,Irish Potatoes,Eldoret,28.08,35.8,494.9
+2018-11-25,Tomatoes,Nairobi,38.6,46.27,684.6
+2018-11-25,Tomatoes,Mombasa,52.05,63.38,661.4
+2018-11-25,Tomatoes,Kisumu,38.04,46.03,686.8
+2018-11-25,Tomatoes,Nakuru,40.09,47.88,708.4
+2018-11-25,Tomatoes,Eldoret,42.96,52.53,755.3
+2018-12-09,Dry White Maize,Nairobi,41.94,52.02,574.1
+2018-12-09,Dry White Maize,Mombasa,44.67,52.68,583.2
+2018-12-09,Dry White Maize,Kisumu,38.91,49.05,610.4
+2018-12-09,Dry White Maize,Nakuru,35.35,44.2,614.9
+2018-12-09,Dry White Maize,Eldoret,38.98,45.7,677.8
+2018-12-09,Rosecoco Beans,Nairobi,81.64,103.18,1049.4
+2018-12-09,Rosecoco Beans,Mombasa,83.65,99.42,979.4
+2018-12-09,Rosecoco Beans,Kisumu,77.25,92.28,1065.2
+2018-12-09,Rosecoco Beans,Nakuru,66.65,80.41,1153.9
+2018-12-09,Rosecoco Beans,Eldoret,74.49,89.2,1244.7
+2018-12-09,Irish Potatoes,Nairobi,28.89,34.38,427.0
+2018-12-09,Irish Potatoes,Mombasa,27.39,34.63,365.9
+2018-12-09,Irish Potatoes,Kisumu,31.93,39.74,383.3
+2018-12-09,Irish Potatoes,Nakuru,22.78,27.92,438.5
+2018-12-09,Irish Potatoes,Eldoret,20.36,25.97,468.6
+2018-12-09,Tomatoes,Nairobi,46.77,58.08,703.7
+2018-12-09,Tomatoes,Mombasa,52.01,63.54,660.0
+2018-12-09,Tomatoes,Kisumu,42.68,52.36,728.0
+2018-12-09,Tomatoes,Nakuru,46.29,55.11,794.9
+2018-12-09,Tomatoes,Eldoret,36.84,43.42,841.3
+2018-12-23,Dry White Maize,Nairobi,43.07,50.22,593.2
+2018-12-23,Dry White Maize,Mombasa,47.8,59.24,518.6
+2018-12-23,Dry White Maize,Kisumu,37.35,44.93,590.6
+2018-12-23,Dry White Maize,Nakuru,37.83,44.88,612.7
+2018-12-23,Dry White Maize,Eldoret,36.12,44.09,677.0
+2018-12-23,Rosecoco Beans,Nairobi,76.9,90.05,1104.5
+2018-12-23,Rosecoco Beans,Mombasa,85.73,102.86,1038.3
+2018-12-23,Rosecoco Beans,Kisumu,76.38,95.5,1133.8
+2018-12-23,Rosecoco Beans,Nakuru,62.0,78.05,1193.5
+2018-12-23,Rosecoco Beans,Eldoret,68.82,85.36,1266.2
+2018-12-23,Irish Potatoes,Nairobi,24.34,30.03,450.3
+2018-12-23,Irish Potatoes,Mombasa,27.16,33.73,349.5
+2018-12-23,Irish Potatoes,Kisumu,26.95,34.32,501.4
+2018-12-23,Irish Potatoes,Nakuru,24.58,29.35,503.3
+2018-12-23,Irish Potatoes,Eldoret,31.54,38.01,470.5
+2018-12-23,Tomatoes,Nairobi,51.35,59.84,654.9
+2018-12-23,Tomatoes,Mombasa,55.52,67.83,631.2
+2018-12-23,Tomatoes,Kisumu,50.88,64.86,700.1
+2018-12-23,Tomatoes,Nakuru,43.88,51.25,765.1
+2018-12-23,Tomatoes,Eldoret,38.74,48.96,754.6
+2019-01-06,Dry White Maize,Nairobi,42.1,51.55,577.9
+2019-01-06,Dry White Maize,Mombasa,43.99,55.12,457.3
+2019-01-06,Dry White Maize,Kisumu,38.34,47.91,531.6
+2019-01-06,Dry White Maize,Nakuru,40.26,48.3,665.7
+2019-01-06,Dry White Maize,Eldoret,37.77,47.41,671.9
+2019-01-06,Rosecoco Beans,Nairobi,78.08,92.71,1071.7
+2019-01-06,Rosecoco Beans,Mombasa,86.83,107.29,1047.5
+2019-01-06,Rosecoco Beans,Kisumu,78.79,97.76,1119.9
+2019-01-06,Rosecoco Beans,Nakuru,69.08,85.26,1203.4
+2019-01-06,Rosecoco Beans,Eldoret,70.16,87.29,1226.9
+2019-01-06,Irish Potatoes,Nairobi,39.34,46.14,458.9
+2019-01-06,Irish Potatoes,Mombasa,35.41,41.44,377.1
+2019-01-06,Irish Potatoes,Kisumu,32.06,38.71,409.1
+2019-01-06,Irish Potatoes,Nakuru,27.33,33.45,449.9
+2019-01-06,Irish Potatoes,Eldoret,30.19,37.91,522.6
+2019-01-06,Tomatoes,Nairobi,41.13,48.42,664.1
+2019-01-06,Tomatoes,Mombasa,51.09,64.14,583.2
+2019-01-06,Tomatoes,Kisumu,50.06,63.77,677.1
+2019-01-06,Tomatoes,Nakuru,41.32,48.54,753.4
+2019-01-06,Tomatoes,Eldoret,50.84,62.25,801.3
+2019-01-20,Dry White Maize,Nairobi,46.44,58.04,563.1
+2019-01-20,Dry White Maize,Mombasa,49.16,59.46,520.0
+2019-01-20,Dry White Maize,Kisumu,41.38,48.8,559.7
+2019-01-20,Dry White Maize,Nakuru,40.81,48.29,694.3
+2019-01-20,Dry White Maize,Eldoret,40.19,50.73,715.5
+2019-01-20,Rosecoco Beans,Nairobi,87.11,111.44,1029.7
+2019-01-20,Rosecoco Beans,Mombasa,85.02,101.59,1027.0
+2019-01-20,Rosecoco Beans,Kisumu,82.01,102.27,1123.2
+2019-01-20,Rosecoco Beans,Nakuru,72.06,84.7,1214.9
+2019-01-20,Rosecoco Beans,Eldoret,70.8,87.39,1255.3
+2019-01-20,Irish Potatoes,Nairobi,36.54,44.36,413.2
+2019-01-20,Irish Potatoes,Mombasa,34.31,42.2,384.7
+2019-01-20,Irish Potatoes,Kisumu,30.49,36.53,429.7
+2019-01-20,Irish Potatoes,Nakuru,30.6,36.4,480.0
+2019-01-20,Irish Potatoes,Eldoret,30.61,37.11,548.4
+2019-01-20,Tomatoes,Nairobi,55.61,69.4,672.1
+2019-01-20,Tomatoes,Mombasa,61.35,73.81,619.6
+2019-01-20,Tomatoes,Kisumu,50.91,60.13,741.6
+2019-01-20,Tomatoes,Nakuru,42.17,53.26,730.2
+2019-01-20,Tomatoes,Eldoret,50.56,60.25,828.8
+2019-02-03,Dry White Maize,Nairobi,46.35,54.19,563.6
+2019-02-03,Dry White Maize,Mombasa,51.41,59.83,539.9
+2019-02-03,Dry White Maize,Kisumu,42.16,51.89,573.2
+2019-02-03,Dry White Maize,Nakuru,43.75,53.6,617.2
+2019-02-03,Dry White Maize,Eldoret,42.31,53.02,666.4
+2019-02-03,Rosecoco Beans,Nairobi,83.21,104.23,1101.6
+2019-02-03,Rosecoco Beans,Mombasa,89.75,109.11,993.1
+2019-02-03,Rosecoco Beans,Kisumu,79.36,96.84,1115.7
+2019-02-03,Rosecoco Beans,Nakuru,73.13,91.91,1163.1
+2019-02-03,Rosecoco Beans,Eldoret,71.64,87.52,1254.8
+2019-02-03,Irish Potatoes,Nairobi,33.79,43.04,434.8
+2019-02-03,Irish Potatoes,Mombasa,33.27,41.53,335.6
+2019-02-03,Irish Potatoes,Kisumu,31.75,37.66,444.1
+2019-02-03,Irish Potatoes,Nakuru,31.19,37.56,479.6
+2019-02-03,Irish Potatoes,Eldoret,33.26,42.2,505.4
+2019-02-03,Tomatoes,Nairobi,53.12,64.52,711.6
+2019-02-03,Tomatoes,Mombasa,71.91,86.21,667.1
+2019-02-03,Tomatoes,Kisumu,53.34,67.18,671.0
+2019-02-03,Tomatoes,Nakuru,52.78,64.67,745.8
+2019-02-03,Tomatoes,Eldoret,52.05,62.66,838.8
+2019-02-17,Dry White Maize,Nairobi,43.91,53.66,524.6
+2019-02-17,Dry White Maize,Mombasa,45.6,55.72,581.6
+2019-02-17,Dry White Maize,Kisumu,42.36,51.61,636.4
+2019-02-17,Dry White Maize,Nakuru,38.74,47.27,642.9
+2019-02-17,Dry White Maize,Eldoret,41.45,48.47,680.5
+2019-02-17,Rosecoco Beans,Nairobi,84.59,100.02,1069.5
+2019-02-17,Rosecoco Beans,Mombasa,88.3,103.68,1054.2
+2019-02-17,Rosecoco Beans,Kisumu,84.14,104.87,1172.0
+2019-02-17,Rosecoco Beans,Nakuru,74.01,87.72,1216.7
+2019-02-17,Rosecoco Beans,Eldoret,77.05,89.59,1314.9
+2019-02-17,Irish Potatoes,Nairobi,41.07,48.44,439.1
+2019-02-17,Irish Potatoes,Mombasa,38.5,47.3,395.6
+2019-02-17,Irish Potatoes,Kisumu,38.43,45.41,449.2
+2019-02-17,Irish Potatoes,Nakuru,37.86,46.48,468.2
+2019-02-17,Irish Potatoes,Eldoret,37.53,46.52,505.6
+2019-02-17,Tomatoes,Nairobi,57.75,70.1,698.1
+2019-02-17,Tomatoes,Mombasa,70.62,83.36,640.1
+2019-02-17,Tomatoes,Kisumu,59.63,74.86,670.3
+2019-02-17,Tomatoes,Nakuru,53.97,66.88,748.8
+2019-02-17,Tomatoes,Eldoret,50.13,60.21,848.0
+2019-03-03,Dry White Maize,Nairobi,44.23,52.53,583.0
+2019-03-03,Dry White Maize,Mombasa,49.4,58.5,545.2
+2019-03-03,Dry White Maize,Kisumu,48.08,58.19,560.8
+2019-03-03,Dry White Maize,Nakuru,43.58,53.04,649.2
+2019-03-03,Dry White Maize,Eldoret,40.75,51.1,661.1
+2019-03-03,Rosecoco Beans,Nairobi,85.39,103.99,1085.4
+2019-03-03,Rosecoco Beans,Mombasa,94.95,119.57,1047.7
+2019-03-03,Rosecoco Beans,Kisumu,88.45,109.49,1086.4
+2019-03-03,Rosecoco Beans,Nakuru,75.52,88.0,1208.8
+2019-03-03,Rosecoco Beans,Eldoret,73.1,91.83,1262.6
+2019-03-03,Irish Potatoes,Nairobi,38.76,47.7,400.1
+2019-03-03,Irish Potatoes,Mombasa,39.83,49.53,351.1
+2019-03-03,Irish Potatoes,Kisumu,38.48,46.84,450.4
+2019-03-03,Irish Potatoes,Nakuru,35.3,42.15,537.8
+2019-03-03,Irish Potatoes,Eldoret,35.75,42.28,478.5
+2019-03-03,Tomatoes,Nairobi,57.52,70.71,634.5
+2019-03-03,Tomatoes,Mombasa,63.38,78.5,645.3
+2019-03-03,Tomatoes,Kisumu,56.57,68.08,681.7
+2019-03-03,Tomatoes,Nakuru,57.81,68.82,802.0
+2019-03-03,Tomatoes,Eldoret,55.05,66.27,775.1
+2019-03-17,Dry White Maize,Nairobi,47.38,59.25,616.2
+2019-03-17,Dry White Maize,Mombasa,47.12,57.39,562.9
+2019-03-17,Dry White Maize,Kisumu,44.57,53.06,616.0
+2019-03-17,Dry White Maize,Nakuru,42.66,53.1,664.1
+2019-03-17,Dry White Maize,Eldoret,41.38,51.27,607.9
+2019-03-17,Rosecoco Beans,Nairobi,87.5,108.84,1053.1
+2019-03-17,Rosecoco Beans,Mombasa,94.06,113.63,1035.6
+2019-03-17,Rosecoco Beans,Kisumu,83.29,103.58,1149.9
+2019-03-17,Rosecoco Beans,Nakuru,78.5,100.15,1195.7
+2019-03-17,Rosecoco Beans,Eldoret,77.09,90.77,1267.1
+2019-03-17,Irish Potatoes,Nairobi,41.75,48.75,414.2
+2019-03-17,Irish Potatoes,Mombasa,41.03,47.78,413.8
+2019-03-17,Irish Potatoes,Kisumu,30.71,37.89,498.7
+2019-03-17,Irish Potatoes,Nakuru,30.17,37.16,472.5
+2019-03-17,Irish Potatoes,Eldoret,39.69,49.09,481.4
+2019-03-17,Tomatoes,Nairobi,57.67,71.44,693.2
+2019-03-17,Tomatoes,Mombasa,65.16,75.85,619.6
+2019-03-17,Tomatoes,Kisumu,54.6,64.85,684.7
+2019-03-17,Tomatoes,Nakuru,55.64,66.14,773.1
+2019-03-17,Tomatoes,Eldoret,55.71,71.29,800.0
+2019-03-31,Dry White Maize,Nairobi,48.69,58.79,543.9
+2019-03-31,Dry White Maize,Mombasa,48.55,60.61,517.1
+2019-03-31,Dry White Maize,Kisumu,48.01,57.33,593.7
+2019-03-31,Dry White Maize,Nakuru,46.39,55.75,579.9
+2019-03-31,Dry White Maize,Eldoret,44.04,54.29,661.1
+2019-03-31,Rosecoco Beans,Nairobi,90.21,110.87,1150.7
+2019-03-31,Rosecoco Beans,Mombasa,93.22,109.33,1048.5
+2019-03-31,Rosecoco Beans,Kisumu,87.75,111.76,1128.6
+2019-03-31,Rosecoco Beans,Nakuru,81.68,103.34,1141.7
+2019-03-31,Rosecoco Beans,Eldoret,77.65,96.54,1230.5
+2019-03-31,Irish Potatoes,Nairobi,43.03,53.89,420.4
+2019-03-31,Irish Potatoes,Mombasa,41.5,50.43,325.4
+2019-03-31,Irish Potatoes,Kisumu,33.83,39.35,450.9
+2019-03-31,Irish Potatoes,Nakuru,36.45,45.05,486.2
+2019-03-31,Irish Potatoes,Eldoret,39.19,46.54,498.4
+2019-03-31,Tomatoes,Nairobi,56.4,68.92,754.3
+2019-03-31,Tomatoes,Mombasa,72.86,86.69,646.3
+2019-03-31,Tomatoes,Kisumu,65.04,81.85,730.7
+2019-03-31,Tomatoes,Nakuru,64.72,78.78,797.9
+2019-03-31,Tomatoes,Eldoret,47.72,56.9,850.6
+2019-04-14,Dry White Maize,Nairobi,51.83,65.78,556.6
+2019-04-14,Dry White Maize,Mombasa,49.47,61.75,535.8
+2019-04-14,Dry White Maize,Kisumu,48.19,57.07,573.6
+2019-04-14,Dry White Maize,Nakuru,43.71,51.52,680.0
+2019-04-14,Dry White Maize,Eldoret,46.46,57.66,708.6
+2019-04-14,Rosecoco Beans,Nairobi,85.95,107.58,1050.3
+2019-04-14,Rosecoco Beans,Mombasa,92.68,112.87,1015.6
+2019-04-14,Rosecoco Beans,Kisumu,83.22,106.38,1093.6
+2019-04-14,Rosecoco Beans,Nakuru,84.0,102.39,1176.3
+2019-04-14,Rosecoco Beans,Eldoret,82.61,98.61,1260.1
+2019-04-14,Irish Potatoes,Nairobi,39.61,46.2,467.3
+2019-04-14,Irish Potatoes,Mombasa,42.17,51.65,369.2
+2019-04-14,Irish Potatoes,Kisumu,34.69,43.1,440.7
+2019-04-14,Irish Potatoes,Nakuru,39.51,49.14,551.9
+2019-04-14,Irish Potatoes,Eldoret,29.41,34.16,511.4
+2019-04-14,Tomatoes,Nairobi,62.27,74.66,724.1
+2019-04-14,Tomatoes,Mombasa,61.64,75.56,627.7
+2019-04-14,Tomatoes,Kisumu,59.75,73.71,739.6
+2019-04-14,Tomatoes,Nakuru,51.85,61.46,792.3
+2019-04-14,Tomatoes,Eldoret,52.07,65.74,772.4
+2019-04-28,Dry White Maize,Nairobi,47.66,56.04,590.0
+2019-04-28,Dry White Maize,Mombasa,49.25,57.72,525.8
+2019-04-28,Dry White Maize,Kisumu,46.48,56.33,610.1
+2019-04-28,Dry White Maize,Nakuru,42.37,54.03,649.8
+2019-04-28,Dry White Maize,Eldoret,44.41,52.46,710.5
+2019-04-28,Rosecoco Beans,Nairobi,78.28,98.78,1086.0
+2019-04-28,Rosecoco Beans,Mombasa,88.69,111.24,1012.7
+2019-04-28,Rosecoco Beans,Kisumu,84.25,103.47,1154.3
+2019-04-28,Rosecoco Beans,Nakuru,75.56,88.19,1240.1
+2019-04-28,Rosecoco Beans,Eldoret,77.23,95.42,1235.2
+2019-04-28,Irish Potatoes,Nairobi,35.64,42.89,437.0
+2019-04-28,Irish Potatoes,Mombasa,33.61,40.03,376.0
+2019-04-28,Irish Potatoes,Kisumu,39.14,49.48,443.1
+2019-04-28,Irish Potatoes,Nakuru,37.12,45.62,474.1
+2019-04-28,Irish Potatoes,Eldoret,32.58,40.84,485.0
+2019-04-28,Tomatoes,Nairobi,56.1,68.36,721.1
+2019-04-28,Tomatoes,Mombasa,62.91,75.85,580.1
+2019-04-28,Tomatoes,Kisumu,57.29,67.45,747.2
+2019-04-28,Tomatoes,Nakuru,58.81,70.6,813.3
+2019-04-28,Tomatoes,Eldoret,48.8,61.58,771.3
+2019-05-12,Dry White Maize,Nairobi,48.74,57.87,579.2
+2019-05-12,Dry White Maize,Mombasa,49.46,58.96,558.4
+2019-05-12,Dry White Maize,Kisumu,44.93,54.52,569.4
+2019-05-12,Dry White Maize,Nakuru,44.38,54.61,616.7
+2019-05-12,Dry White Maize,Eldoret,43.7,51.66,660.0
+2019-05-12,Rosecoco Beans,Nairobi,91.78,113.76,1092.7
+2019-05-12,Rosecoco Beans,Mombasa,96.87,113.3,1000.8
+2019-05-12,Rosecoco Beans,Kisumu,85.49,99.82,1129.8
+2019-05-12,Rosecoco Beans,Nakuru,81.14,94.38,1186.6
+2019-05-12,Rosecoco Beans,Eldoret,71.46,83.61,1297.4
+2019-05-12,Irish Potatoes,Nairobi,37.51,46.46,445.9
+2019-05-12,Irish Potatoes,Mombasa,41.93,49.88,384.8
+2019-05-12,Irish Potatoes,Kisumu,35.75,42.03,482.3
+2019-05-12,Irish Potatoes,Nakuru,34.64,42.94,472.6
+2019-05-12,Irish Potatoes,Eldoret,34.83,42.39,479.5
+2019-05-12,Tomatoes,Nairobi,64.72,77.19,679.9
+2019-05-12,Tomatoes,Mombasa,51.48,64.03,669.8
+2019-05-12,Tomatoes,Kisumu,60.37,74.6,742.2
+2019-05-12,Tomatoes,Nakuru,49.89,61.01,736.8
+2019-05-12,Tomatoes,Eldoret,49.23,59.16,780.1
+2019-05-26,Dry White Maize,Nairobi,42.25,51.25,558.1
+2019-05-26,Dry White Maize,Mombasa,48.25,57.73,553.1
+2019-05-26,Dry White Maize,Kisumu,49.97,63.05,588.3
+2019-05-26,Dry White Maize,Nakuru,40.48,47.0,666.4
+2019-05-26,Dry White Maize,Eldoret,45.73,55.66,632.5
+2019-05-26,Rosecoco Beans,Nairobi,89.43,106.88,1087.5
+2019-05-26,Rosecoco Beans,Mombasa,91.95,110.78,1021.4
+2019-05-26,Rosecoco Beans,Kisumu,80.87,97.64,1137.9
+2019-05-26,Rosecoco Beans,Nakuru,80.12,96.69,1254.7
+2019-05-26,Rosecoco Beans,Eldoret,72.9,88.26,1282.9
+2019-05-26,Irish Potatoes,Nairobi,36.95,46.9,479.5
+2019-05-26,Irish Potatoes,Mombasa,40.52,48.39,359.2
+2019-05-26,Irish Potatoes,Kisumu,35.39,42.81,386.7
+2019-05-26,Irish Potatoes,Nakuru,34.41,41.11,463.6
+2019-05-26,Irish Potatoes,Eldoret,28.97,34.55,468.5
+2019-05-26,Tomatoes,Nairobi,55.64,64.67,672.2
+2019-05-26,Tomatoes,Mombasa,66.51,78.64,654.2
+2019-05-26,Tomatoes,Kisumu,59.07,73.59,720.1
+2019-05-26,Tomatoes,Nakuru,51.76,60.98,744.3
+2019-05-26,Tomatoes,Eldoret,46.12,55.22,801.1
+2019-06-09,Dry White Maize,Nairobi,48.37,58.8,470.9
+2019-06-09,Dry White Maize,Mombasa,49.18,62.03,509.8
+2019-06-09,Dry White Maize,Kisumu,45.24,56.69,585.2
+2019-06-09,Dry White Maize,Nakuru,43.63,51.62,653.0
+2019-06-09,Dry White Maize,Eldoret,41.93,52.81,620.3
+2019-06-09,Rosecoco Beans,Nairobi,88.92,105.8,1121.3
+2019-06-09,Rosecoco Beans,Mombasa,91.33,114.03,985.7
+2019-06-09,Rosecoco Beans,Kisumu,86.12,107.87,1124.6
+2019-06-09,Rosecoco Beans,Nakuru,68.57,83.43,1201.5
+2019-06-09,Rosecoco Beans,Eldoret,72.45,86.85,1243.1
+2019-06-09,Irish Potatoes,Nairobi,34.65,44.09,422.2
+2019-06-09,Irish Potatoes,Mombasa,35.03,43.32,398.8
+2019-06-09,Irish Potatoes,Kisumu,36.52,46.15,500.7
+2019-06-09,Irish Potatoes,Nakuru,32.18,39.77,493.1
+2019-06-09,Irish Potatoes,Eldoret,29.73,35.47,516.2
+2019-06-09,Tomatoes,Nairobi,61.76,71.71,721.9
+2019-06-09,Tomatoes,Mombasa,67.06,81.61,656.5
+2019-06-09,Tomatoes,Kisumu,50.89,59.58,689.5
+2019-06-09,Tomatoes,Nakuru,51.53,63.6,776.9
+2019-06-09,Tomatoes,Eldoret,62.35,77.0,757.0
+2019-06-23,Dry White Maize,Nairobi,47.97,59.68,587.3
+2019-06-23,Dry White Maize,Mombasa,47.89,56.89,520.7
+2019-06-23,Dry White Maize,Kisumu,47.75,59.73,582.2
+2019-06-23,Dry White Maize,Nakuru,40.95,48.45,608.0
+2019-06-23,Dry White Maize,Eldoret,37.48,44.08,640.4
+2019-06-23,Rosecoco Beans,Nairobi,86.91,105.38,1065.2
+2019-06-23,Rosecoco Beans,Mombasa,88.57,104.76,1062.4
+2019-06-23,Rosecoco Beans,Kisumu,82.89,103.44,1143.2
+2019-06-23,Rosecoco Beans,Nakuru,74.65,94.79,1268.7
+2019-06-23,Rosecoco Beans,Eldoret,71.31,84.05,1262.9
+2019-06-23,Irish Potatoes,Nairobi,33.16,39.93,451.1
+2019-06-23,Irish Potatoes,Mombasa,40.71,49.08,402.0
+2019-06-23,Irish Potatoes,Kisumu,33.19,41.91,446.5
+2019-06-23,Irish Potatoes,Nakuru,30.82,38.42,456.9
+2019-06-23,Irish Potatoes,Eldoret,26.97,32.54,468.7
+2019-06-23,Tomatoes,Nairobi,48.78,59.81,680.4
+2019-06-23,Tomatoes,Mombasa,54.5,67.41,625.6
+2019-06-23,Tomatoes,Kisumu,56.7,66.23,729.2
+2019-06-23,Tomatoes,Nakuru,49.69,62.85,752.4
+2019-06-23,Tomatoes,Eldoret,48.01,56.26,833.0
+2019-07-07,Dry White Maize,Nairobi,39.24,48.62,546.8
+2019-07-07,Dry White Maize,Mombasa,42.63,50.76,528.2
+2019-07-07,Dry White Maize,Kisumu,40.0,46.74,618.7
+2019-07-07,Dry White Maize,Nakuru,40.47,49.33,629.6
+2019-07-07,Dry White Maize,Eldoret,38.03,47.77,658.8
+2019-07-07,Rosecoco Beans,Nairobi,86.47,110.04,1100.0
+2019-07-07,Rosecoco Beans,Mombasa,86.25,107.38,1032.4
+2019-07-07,Rosecoco Beans,Kisumu,81.68,95.15,1096.5
+2019-07-07,Rosecoco Beans,Nakuru,76.51,97.42,1223.7
+2019-07-07,Rosecoco Beans,Eldoret,72.38,90.26,1263.3
+2019-07-07,Irish Potatoes,Nairobi,30.33,37.1,424.7
+2019-07-07,Irish Potatoes,Mombasa,34.63,40.91,443.8
+2019-07-07,Irish Potatoes,Kisumu,31.44,36.87,410.1
+2019-07-07,Irish Potatoes,Nakuru,26.97,32.77,457.1
+2019-07-07,Irish Potatoes,Eldoret,24.27,28.64,446.5
+2019-07-07,Tomatoes,Nairobi,53.89,64.7,713.3
+2019-07-07,Tomatoes,Mombasa,64.31,78.02,733.2
+2019-07-07,Tomatoes,Kisumu,48.11,61.53,726.8
+2019-07-07,Tomatoes,Nakuru,44.47,55.66,791.8
+2019-07-07,Tomatoes,Eldoret,37.86,46.68,820.4
+2019-07-21,Dry White Maize,Nairobi,40.86,51.15,563.4
+2019-07-21,Dry White Maize,Mombasa,47.12,60.1,525.4
+2019-07-21,Dry White Maize,Kisumu,38.83,48.43,598.0
+2019-07-21,Dry White Maize,Nakuru,41.19,50.34,634.0
+2019-07-21,Dry White Maize,Eldoret,38.28,45.78,665.6
+2019-07-21,Rosecoco Beans,Nairobi,82.9,96.38,1143.8
+2019-07-21,Rosecoco Beans,Mombasa,89.42,106.69,976.6
+2019-07-21,Rosecoco Beans,Kisumu,76.06,96.68,1105.0
+2019-07-21,Rosecoco Beans,Nakuru,73.58,88.49,1219.6
+2019-07-21,Rosecoco Beans,Eldoret,71.71,88.19,1288.6
+2019-07-21,Irish Potatoes,Nairobi,31.58,36.98,483.0
+2019-07-21,Irish Potatoes,Mombasa,27.28,34.05,441.3
+2019-07-21,Irish Potatoes,Kisumu,29.05,34.3,388.7
+2019-07-21,Irish Potatoes,Nakuru,29.76,36.58,437.9
+2019-07-21,Irish Potatoes,Eldoret,29.88,35.74,477.9
+2019-07-21,Tomatoes,Nairobi,49.27,57.62,646.7
+2019-07-21,Tomatoes,Mombasa,60.76,73.02,660.6
+2019-07-21,Tomatoes,Kisumu,50.38,63.69,677.5
+2019-07-21,Tomatoes,Nakuru,46.64,57.76,750.3
+2019-07-21,Tomatoes,Eldoret,41.87,52.48,797.3
+2019-08-04,Dry White Maize,Nairobi,39.91,46.49,588.6
+2019-08-04,Dry White Maize,Mombasa,43.06,52.55,531.5
+2019-08-04,Dry White Maize,Kisumu,40.37,50.37,597.7
+2019-08-04,Dry White Maize,Nakuru,34.74,42.78,658.6
+2019-08-04,Dry White Maize,Eldoret,33.4,39.91,666.0
+2019-08-04,Rosecoco Beans,Nairobi,79.66,93.19,1095.6
+2019-08-04,Rosecoco Beans,Mombasa,85.64,103.44,1013.7
+2019-08-04,Rosecoco Beans,Kisumu,81.39,101.97,1135.7
+2019-08-04,Rosecoco Beans,Nakuru,73.12,89.73,1224.6
+2019-08-04,Rosecoco Beans,Eldoret,64.7,76.57,1270.0
+2019-08-04,Irish Potatoes,Nairobi,25.67,30.54,396.0
+2019-08-04,Irish Potatoes,Mombasa,36.9,44.24,424.4
+2019-08-04,Irish Potatoes,Kisumu,29.93,37.13,435.2
+2019-08-04,Irish Potatoes,Nakuru,23.48,28.14,491.6
+2019-08-04,Irish Potatoes,Eldoret,24.29,29.06,496.3
+2019-08-04,Tomatoes,Nairobi,54.37,69.53,682.5
+2019-08-04,Tomatoes,Mombasa,49.33,57.49,648.8
+2019-08-04,Tomatoes,Kisumu,47.89,57.7,687.7
+2019-08-04,Tomatoes,Nakuru,43.03,50.5,707.3
+2019-08-04,Tomatoes,Eldoret,50.92,64.73,824.6
+2019-08-18,Dry White Maize,Nairobi,43.82,50.9,530.6
+2019-08-18,Dry White Maize,Mombasa,43.21,52.46,522.0
+2019-08-18,Dry White Maize,Kisumu,41.1,50.33,591.2
+2019-08-18,Dry White Maize,Nakuru,36.9,43.95,673.3
+2019-08-18,Dry White Maize,Eldoret,30.32,35.69,671.8
+2019-08-18,Rosecoco Beans,Nairobi,79.83,98.19,1080.2
+2019-08-18,Rosecoco Beans,Mombasa,85.17,100.54,1010.2
+2019-08-18,Rosecoco Beans,Kisumu,76.52,94.44,1169.4
+2019-08-18,Rosecoco Beans,Nakuru,75.15,87.25,1227.1
+2019-08-18,Rosecoco Beans,Eldoret,66.23,83.6,1282.0
+2019-08-18,Irish Potatoes,Nairobi,25.03,29.09,377.9
+2019-08-18,Irish Potatoes,Mombasa,33.88,40.24,369.6
+2019-08-18,Irish Potatoes,Kisumu,21.03,24.65,497.2
+2019-08-18,Irish Potatoes,Nakuru,22.41,27.43,533.9
+2019-08-18,Irish Potatoes,Eldoret,25.24,30.67,532.6
+2019-08-18,Tomatoes,Nairobi,47.46,56.46,682.9
+2019-08-18,Tomatoes,Mombasa,46.18,55.75,637.9
+2019-08-18,Tomatoes,Kisumu,47.39,56.97,729.0
+2019-08-18,Tomatoes,Nakuru,38.72,49.46,750.4
+2019-08-18,Tomatoes,Eldoret,30.8,38.04,799.6
+2019-09-01,Dry White Maize,Nairobi,43.87,55.18,527.9
+2019-09-01,Dry White Maize,Mombasa,46.15,55.09,542.7
+2019-09-01,Dry White Maize,Kisumu,41.88,51.88,640.4
+2019-09-01,Dry White Maize,Nakuru,37.5,47.82,653.7
+2019-09-01,Dry White Maize,Eldoret,31.05,36.87,639.4
+2019-09-01,Rosecoco Beans,Nairobi,79.49,101.47,1103.0
+2019-09-01,Rosecoco Beans,Mombasa,87.18,106.8,1003.5
+2019-09-01,Rosecoco Beans,Kisumu,77.4,94.81,1133.4
+2019-09-01,Rosecoco Beans,Nakuru,72.32,86.57,1155.9
+2019-09-01,Rosecoco Beans,Eldoret,66.36,78.05,1231.6
+2019-09-01,Irish Potatoes,Nairobi,36.52,43.0,426.4
+2019-09-01,Irish Potatoes,Mombasa,36.5,43.73,374.4
+2019-09-01,Irish Potatoes,Kisumu,20.0,23.48,415.4
+2019-09-01,Irish Potatoes,Nakuru,21.41,26.7,535.0
+2019-09-01,Irish Potatoes,Eldoret,23.54,28.48,438.5
+2019-09-01,Tomatoes,Nairobi,41.33,52.57,702.9
+2019-09-01,Tomatoes,Mombasa,57.26,68.3,599.8
+2019-09-01,Tomatoes,Kisumu,44.33,52.41,691.9
+2019-09-01,Tomatoes,Nakuru,40.37,48.12,724.8
+2019-09-01,Tomatoes,Eldoret,34.88,41.43,791.1
+2019-09-15,Dry White Maize,Nairobi,38.8,48.21,545.3
+2019-09-15,Dry White Maize,Mombasa,39.75,48.99,540.9
+2019-09-15,Dry White Maize,Kisumu,37.86,47.79,560.0
+2019-09-15,Dry White Maize,Nakuru,33.69,39.86,639.2
+2019-09-15,Dry White Maize,Eldoret,37.51,43.58,676.9
+2019-09-15,Rosecoco Beans,Nairobi,78.68,98.28,1116.4
+2019-09-15,Rosecoco Beans,Mombasa,89.52,104.55,1014.1
+2019-09-15,Rosecoco Beans,Kisumu,84.15,106.37,1079.0
+2019-09-15,Rosecoco Beans,Nakuru,67.65,82.19,1214.4
+2019-09-15,Rosecoco Beans,Eldoret,67.03,78.09,1297.2
+2019-09-15,Irish Potatoes,Nairobi,26.84,32.14,399.3
+2019-09-15,Irish Potatoes,Mombasa,25.27,31.11,369.9
+2019-09-15,Irish Potatoes,Kisumu,20.0,25.09,431.5
+2019-09-15,Irish Potatoes,Nakuru,20.1,25.31,474.5
+2019-09-15,Irish Potatoes,Eldoret,32.74,40.02,526.2
+2019-09-15,Tomatoes,Nairobi,38.95,47.79,715.5
+2019-09-15,Tomatoes,Mombasa,42.0,48.97,638.6
+2019-09-15,Tomatoes,Kisumu,42.07,50.34,735.1
+2019-09-15,Tomatoes,Nakuru,41.51,50.26,736.5
+2019-09-15,Tomatoes,Eldoret,35.99,43.98,793.4
+2019-09-29,Dry White Maize,Nairobi,42.58,51.7,615.4
+2019-09-29,Dry White Maize,Mombasa,42.39,53.13,521.2
+2019-09-29,Dry White Maize,Kisumu,41.92,49.31,570.6
+2019-09-29,Dry White Maize,Nakuru,32.61,38.53,655.3
+2019-09-29,Dry White Maize,Eldoret,29.92,35.43,641.2
+2019-09-29,Rosecoco Beans,Nairobi,76.95,95.65,1092.1
+2019-09-29,Rosecoco Beans,Mombasa,88.98,110.89,988.4
+2019-09-29,Rosecoco Beans,Kisumu,77.63,94.24,1128.0
+2019-09-29,Rosecoco Beans,Nakuru,67.88,81.87,1240.5
+2019-09-29,Rosecoco Beans,Eldoret,67.81,86.39,1231.9
+2019-09-29,Irish Potatoes,Nairobi,24.67,30.89,448.8
+2019-09-29,Irish Potatoes,Mombasa,32.78,40.62,381.5
+2019-09-29,Irish Potatoes,Kisumu,29.86,35.28,490.1
+2019-09-29,Irish Potatoes,Nakuru,22.67,27.14,448.3
+2019-09-29,Irish Potatoes,Eldoret,22.6,27.91,467.6
+2019-09-29,Tomatoes,Nairobi,46.32,54.86,696.4
+2019-09-29,Tomatoes,Mombasa,45.66,55.48,626.9
+2019-09-29,Tomatoes,Kisumu,46.49,53.96,676.3
+2019-09-29,Tomatoes,Nakuru,41.4,50.95,751.1
+2019-09-29,Tomatoes,Eldoret,32.34,37.82,804.7
+2019-10-13,Dry White Maize,Nairobi,38.32,46.97,558.2
+2019-10-13,Dry White Maize,Mombasa,40.49,50.98,509.5
+2019-10-13,Dry White Maize,Kisumu,39.91,49.42,593.4
+2019-10-13,Dry White Maize,Nakuru,39.92,49.5,651.8
+2019-10-13,Dry White Maize,Eldoret,34.55,43.89,645.2
+2019-10-13,Rosecoco Beans,Nairobi,82.21,97.12,1095.2
+2019-10-13,Rosecoco Beans,Mombasa,83.17,103.38,981.5
+2019-10-13,Rosecoco Beans,Kisumu,72.75,85.94,1088.0
+2019-10-13,Rosecoco Beans,Nakuru,66.82,84.98,1223.7
+2019-10-13,Rosecoco Beans,Eldoret,69.24,83.38,1280.6
+2019-10-13,Irish Potatoes,Nairobi,26.31,31.87,436.3
+2019-10-13,Irish Potatoes,Mombasa,26.85,31.58,394.0
+2019-10-13,Irish Potatoes,Kisumu,25.34,31.0,418.6
+2019-10-13,Irish Potatoes,Nakuru,20.0,24.67,471.6
+2019-10-13,Irish Potatoes,Eldoret,26.46,32.69,530.8
+2019-10-13,Tomatoes,Nairobi,50.03,62.17,682.9
+2019-10-13,Tomatoes,Mombasa,60.51,72.28,607.4
+2019-10-13,Tomatoes,Kisumu,40.29,49.28,689.3
+2019-10-13,Tomatoes,Nakuru,43.45,51.08,765.1
+2019-10-13,Tomatoes,Eldoret,32.17,39.76,786.1
+2019-10-27,Dry White Maize,Nairobi,38.76,47.8,572.3
+2019-10-27,Dry White Maize,Mombasa,41.53,48.18,455.0
+2019-10-27,Dry White Maize,Kisumu,42.51,49.91,594.5
+2019-10-27,Dry White Maize,Nakuru,38.22,48.92,594.4
+2019-10-27,Dry White Maize,Eldoret,31.99,39.26,680.6
+2019-10-27,Rosecoco Beans,Nairobi,79.72,94.4,1082.3
+2019-10-27,Rosecoco Beans,Mombasa,84.68,101.36,1069.8
+2019-10-27,Rosecoco Beans,Kisumu,75.03,87.09,1116.5
+2019-10-27,Rosecoco Beans,Nakuru,70.05,87.35,1187.5
+2019-10-27,Rosecoco Beans,Eldoret,67.31,79.5,1261.8
+2019-10-27,Irish Potatoes,Nairobi,26.34,32.68,452.4
+2019-10-27,Irish Potatoes,Mombasa,35.03,43.35,374.8
+2019-10-27,Irish Potatoes,Kisumu,22.27,28.22,446.1
+2019-10-27,Irish Potatoes,Nakuru,21.39,26.82,472.5
+2019-10-27,Irish Potatoes,Eldoret,20.0,25.2,525.4
+2019-10-27,Tomatoes,Nairobi,43.49,52.09,731.6
+2019-10-27,Tomatoes,Mombasa,46.28,57.49,638.3
+2019-10-27,Tomatoes,Kisumu,47.04,56.56,646.1
+2019-10-27,Tomatoes,Nakuru,43.64,50.79,761.3
+2019-10-27,Tomatoes,Eldoret,44.29,55.85,795.7
+2019-11-10,Dry White Maize,Nairobi,38.84,47.83,558.6
+2019-11-10,Dry White Maize,Mombasa,46.83,58.29,498.1
+2019-11-10,Dry White Maize,Kisumu,39.55,47.84,595.2
+2019-11-10,Dry White Maize,Nakuru,34.53,41.93,638.7
+2019-11-10,Dry White Maize,Eldoret,36.32,43.45,660.3
+2019-11-10,Rosecoco Beans,Nairobi,84.79,106.27,1119.8
+2019-11-10,Rosecoco Beans,Mombasa,89.31,103.87,1001.0
+2019-11-10,Rosecoco Beans,Kisumu,75.14,88.88,1121.5
+2019-11-10,Rosecoco Beans,Nakuru,76.15,93.12,1190.3
+2019-11-10,Rosecoco Beans,Eldoret,69.01,87.27,1250.2
+2019-11-10,Irish Potatoes,Nairobi,32.05,39.78,365.0
+2019-11-10,Irish Potatoes,Mombasa,34.44,41.85,437.5
+2019-11-10,Irish Potatoes,Kisumu,26.83,31.14,405.7
+2019-11-10,Irish Potatoes,Nakuru,29.67,36.53,459.9
+2019-11-10,Irish Potatoes,Eldoret,26.99,31.46,517.5
+2019-11-10,Tomatoes,Nairobi,40.44,48.43,680.0
+2019-11-10,Tomatoes,Mombasa,47.14,59.73,630.7
+2019-11-10,Tomatoes,Kisumu,44.17,52.7,723.6
+2019-11-10,Tomatoes,Nakuru,39.29,46.13,795.3
+2019-11-10,Tomatoes,Eldoret,41.41,48.11,819.3
+2019-11-24,Dry White Maize,Nairobi,39.91,47.28,546.3
+2019-11-24,Dry White Maize,Mombasa,43.77,51.52,556.9
+2019-11-24,Dry White Maize,Kisumu,40.19,47.8,564.8
+2019-11-24,Dry White Maize,Nakuru,40.44,48.55,656.2
+2019-11-24,Dry White Maize,Eldoret,34.38,41.82,672.2
+2019-11-24,Rosecoco Beans,Nairobi,81.54,95.11,1073.0
+2019-11-24,Rosecoco Beans,Mombasa,86.24,106.21,1026.3
+2019-11-24,Rosecoco Beans,Kisumu,75.14,93.47,1086.2
+2019-11-24,Rosecoco Beans,Nakuru,71.33,89.74,1195.4
+2019-11-24,Rosecoco Beans,Eldoret,68.93,84.37,1223.2
+2019-11-24,Irish Potatoes,Nairobi,35.28,42.9,420.3
+2019-11-24,Irish Potatoes,Mombasa,36.17,45.95,442.2
+2019-11-24,Irish Potatoes,Kisumu,25.42,31.58,447.7
+2019-11-24,Irish Potatoes,Nakuru,25.46,30.24,446.2
+2019-11-24,Irish Potatoes,Eldoret,26.13,32.25,558.8
+2019-11-24,Tomatoes,Nairobi,52.51,65.32,670.1
+2019-11-24,Tomatoes,Mombasa,48.25,61.08,597.3
+2019-11-24,Tomatoes,Kisumu,46.06,56.06,708.0
+2019-11-24,Tomatoes,Nakuru,40.03,47.26,792.8
+2019-11-24,Tomatoes,Eldoret,41.64,48.94,759.4
+2019-12-08,Dry White Maize,Nairobi,46.88,58.86,604.8
+2019-12-08,Dry White Maize,Mombasa,44.55,55.91,574.3
+2019-12-08,Dry White Maize,Kisumu,39.44,47.71,582.0
+2019-12-08,Dry White Maize,Nakuru,36.19,46.21,612.3
+2019-12-08,Dry White Maize,Eldoret,35.05,44.08,684.9
+2019-12-08,Rosecoco Beans,Nairobi,79.31,96.14,1057.3
+2019-12-08,Rosecoco Beans,Mombasa,90.11,107.08,981.3
+2019-12-08,Rosecoco Beans,Kisumu,80.49,102.36,1107.3
+2019-12-08,Rosecoco Beans,Nakuru,71.6,88.14,1197.2
+2019-12-08,Rosecoco Beans,Eldoret,67.73,85.25,1275.5
+2019-12-08,Irish Potatoes,Nairobi,34.97,40.86,495.6
+2019-12-08,Irish Potatoes,Mombasa,38.21,47.86,436.5
+2019-12-08,Irish Potatoes,Kisumu,27.62,34.23,465.3
+2019-12-08,Irish Potatoes,Nakuru,32.83,41.58,508.5
+2019-12-08,Irish Potatoes,Eldoret,30.29,35.14,475.6
+2019-12-08,Tomatoes,Nairobi,52.22,63.9,699.3
+2019-12-08,Tomatoes,Mombasa,49.74,58.87,668.0
+2019-12-08,Tomatoes,Kisumu,47.49,58.34,682.1
+2019-12-08,Tomatoes,Nakuru,48.28,61.47,752.7
+2019-12-08,Tomatoes,Eldoret,31.19,37.47,834.0
+2019-12-22,Dry White Maize,Nairobi,44.73,57.18,573.5
+2019-12-22,Dry White Maize,Mombasa,46.4,55.46,544.6
+2019-12-22,Dry White Maize,Kisumu,41.02,47.84,616.0
+2019-12-22,Dry White Maize,Nakuru,38.38,46.18,585.0
+2019-12-22,Dry White Maize,Eldoret,41.22,48.98,620.7
+2019-12-22,Rosecoco Beans,Nairobi,84.22,100.91,1057.0
+2019-12-22,Rosecoco Beans,Mombasa,88.72,108.72,1037.6
+2019-12-22,Rosecoco Beans,Kisumu,80.91,95.68,1088.6
+2019-12-22,Rosecoco Beans,Nakuru,71.18,89.74,1258.0
+2019-12-22,Rosecoco Beans,Eldoret,78.42,97.27,1352.2
+2019-12-22,Irish Potatoes,Nairobi,33.75,39.21,437.2
+2019-12-22,Irish Potatoes,Mombasa,34.5,41.83,367.7
+2019-12-22,Irish Potatoes,Kisumu,33.31,41.21,440.4
+2019-12-22,Irish Potatoes,Nakuru,26.26,32.95,495.4
+2019-12-22,Irish Potatoes,Eldoret,25.35,29.95,480.7
+2019-12-22,Tomatoes,Nairobi,47.19,57.29,683.5
+2019-12-22,Tomatoes,Mombasa,54.73,67.46,658.0
+2019-12-22,Tomatoes,Kisumu,43.64,51.86,678.5
+2019-12-22,Tomatoes,Nakuru,42.56,52.16,765.6
+2019-12-22,Tomatoes,Eldoret,36.77,45.16,861.6
+2020-01-05,Dry White Maize,Nairobi,45.45,55.35,557.3
+2020-01-05,Dry White Maize,Mombasa,48.31,60.28,520.3
+2020-01-05,Dry White Maize,Kisumu,51.63,64.72,579.4
+2020-01-05,Dry White Maize,Nakuru,40.05,50.73,640.9
+2020-01-05,Dry White Maize,Eldoret,41.71,52.1,684.6
+2020-01-05,Rosecoco Beans,Nairobi,87.8,108.52,1082.7
+2020-01-05,Rosecoco Beans,Mombasa,93.17,108.67,993.1
+2020-01-05,Rosecoco Beans,Kisumu,81.45,99.06,1161.0
+2020-01-05,Rosecoco Beans,Nakuru,74.43,92.89,1210.1
+2020-01-05,Rosecoco Beans,Eldoret,67.94,85.32,1303.0
+2020-01-05,Irish Potatoes,Nairobi,34.37,43.68,436.4
+2020-01-05,Irish Potatoes,Mombasa,36.83,45.21,353.4
+2020-01-05,Irish Potatoes,Kisumu,37.02,43.69,454.0
+2020-01-05,Irish Potatoes,Nakuru,40.4,50.79,507.9
+2020-01-05,Irish Potatoes,Eldoret,27.82,32.55,482.6
+2020-01-05,Tomatoes,Nairobi,46.42,55.39,683.7
+2020-01-05,Tomatoes,Mombasa,61.3,77.42,660.9
+2020-01-05,Tomatoes,Kisumu,55.83,65.93,707.2
+2020-01-05,Tomatoes,Nakuru,47.34,57.45,756.6
+2020-01-05,Tomatoes,Eldoret,48.68,60.56,778.2
+2020-01-19,Dry White Maize,Nairobi,42.61,53.84,576.5
+2020-01-19,Dry White Maize,Mombasa,49.52,58.31,546.2
+2020-01-19,Dry White Maize,Kisumu,47.1,57.44,581.2
+2020-01-19,Dry White Maize,Nakuru,46.59,55.37,636.2
+2020-01-19,Dry White Maize,Eldoret,37.26,44.16,682.4
+2020-01-19,Rosecoco Beans,Nairobi,87.97,108.83,1058.2
+2020-01-19,Rosecoco Beans,Mombasa,94.04,110.98,1003.0
+2020-01-19,Rosecoco Beans,Kisumu,83.81,104.72,1132.7
+2020-01-19,Rosecoco Beans,Nakuru,79.24,95.53,1175.8
+2020-01-19,Rosecoco Beans,Eldoret,74.99,88.29,1233.9
+2020-01-19,Irish Potatoes,Nairobi,36.53,46.44,425.2
+2020-01-19,Irish Potatoes,Mombasa,33.82,43.13,416.1
+2020-01-19,Irish Potatoes,Kisumu,34.83,44.24,433.3
+2020-01-19,Irish Potatoes,Nakuru,27.33,33.12,421.7
+2020-01-19,Irish Potatoes,Eldoret,36.91,44.3,470.8
+2020-01-19,Tomatoes,Nairobi,57.23,70.88,699.3
+2020-01-19,Tomatoes,Mombasa,55.08,68.84,675.5
+2020-01-19,Tomatoes,Kisumu,55.3,65.44,666.1
+2020-01-19,Tomatoes,Nakuru,48.14,56.88,805.1
+2020-01-19,Tomatoes,Eldoret,43.23,54.46,786.8
+2020-02-02,Dry White Maize,Nairobi,49.39,57.91,572.4
+2020-02-02,Dry White Maize,Mombasa,49.64,59.27,542.7
+2020-02-02,Dry White Maize,Kisumu,47.15,55.21,594.4
+2020-02-02,Dry White Maize,Nakuru,46.87,59.07,621.8
+2020-02-02,Dry White Maize,Eldoret,45.14,56.2,653.6
+2020-02-02,Rosecoco Beans,Nairobi,93.81,110.28,1126.2
+2020-02-02,Rosecoco Beans,Mombasa,92.03,113.01,964.3
+2020-02-02,Rosecoco Beans,Kisumu,93.19,115.88,1104.6
+2020-02-02,Rosecoco Beans,Nakuru,80.54,102.47,1246.4
+2020-02-02,Rosecoco Beans,Eldoret,73.12,87.24,1214.7
+2020-02-02,Irish Potatoes,Nairobi,31.37,39.29,457.3
+2020-02-02,Irish Potatoes,Mombasa,39.09,45.69,417.8
+2020-02-02,Irish Potatoes,Kisumu,37.24,44.68,412.1
+2020-02-02,Irish Potatoes,Nakuru,41.63,49.61,506.3
+2020-02-02,Irish Potatoes,Eldoret,29.27,37.21,512.7
+2020-02-02,Tomatoes,Nairobi,57.35,69.91,673.7
+2020-02-02,Tomatoes,Mombasa,67.93,80.58,683.2
+2020-02-02,Tomatoes,Kisumu,51.79,64.52,654.0
+2020-02-02,Tomatoes,Nakuru,55.19,67.8,773.0
+2020-02-02,Tomatoes,Eldoret,51.69,65.52,832.6
+2020-02-16,Dry White Maize,Nairobi,51.42,65.4,606.0
+2020-02-16,Dry White Maize,Mombasa,51.33,63.85,515.4
+2020-02-16,Dry White Maize,Kisumu,50.69,61.94,566.1
+2020-02-16,Dry White Maize,Nakuru,47.21,57.23,625.5
+2020-02-16,Dry White Maize,Eldoret,45.2,56.69,623.3
+2020-02-16,Rosecoco Beans,Nairobi,90.72,115.62,1085.1
+2020-02-16,Rosecoco Beans,Mombasa,98.1,120.47,986.5
+2020-02-16,Rosecoco Beans,Kisumu,90.95,112.94,1106.4
+2020-02-16,Rosecoco Beans,Nakuru,78.55,100.16,1237.6
+2020-02-16,Rosecoco Beans,Eldoret,81.54,103.99,1286.7
+2020-02-16,Irish Potatoes,Nairobi,42.11,52.72,444.7
+2020-02-16,Irish Potatoes,Mombasa,40.03,46.62,386.8
+2020-02-16,Irish Potatoes,Kisumu,36.4,45.26,454.2
+2020-02-16,Irish Potatoes,Nakuru,39.02,46.95,453.1
+2020-02-16,Irish Potatoes,Eldoret,38.03,47.47,521.6
+2020-02-16,Tomatoes,Nairobi,63.2,78.77,700.9
+2020-02-16,Tomatoes,Mombasa,60.62,70.78,623.7
+2020-02-16,Tomatoes,Kisumu,56.02,68.57,699.4
+2020-02-16,Tomatoes,Nakuru,58.06,74.29,737.7
+2020-02-16,Tomatoes,Eldoret,54.98,68.97,802.4
+2020-03-01,Dry White Maize,Nairobi,51.33,64.51,575.4
+2020-03-01,Dry White Maize,Mombasa,51.8,64.3,506.9
+2020-03-01,Dry White Maize,Kisumu,49.81,61.24,576.1
+2020-03-01,Dry White Maize,Nakuru,45.93,54.06,634.6
+2020-03-01,Dry White Maize,Eldoret,41.97,53.31,638.8
+2020-03-01,Rosecoco Beans,Nairobi,96.26,113.17,1099.0
+2020-03-01,Rosecoco Beans,Mombasa,98.2,117.53,1026.3
+2020-03-01,Rosecoco Beans,Kisumu,90.35,106.66,1085.8
+2020-03-01,Rosecoco Beans,Nakuru,78.4,91.94,1182.8
+2020-03-01,Rosecoco Beans,Eldoret,74.4,88.27,1267.6
+2020-03-01,Irish Potatoes,Nairobi,41.12,51.7,398.8
+2020-03-01,Irish Potatoes,Mombasa,47.13,56.5,396.7
+2020-03-01,Irish Potatoes,Kisumu,43.2,50.82,435.2
+2020-03-01,Irish Potatoes,Nakuru,39.36,49.27,433.1
+2020-03-01,Irish Potatoes,Eldoret,32.62,38.31,485.0
+2020-03-01,Tomatoes,Nairobi,65.69,81.69,709.8
+2020-03-01,Tomatoes,Mombasa,61.84,78.6,632.2
+2020-03-01,Tomatoes,Kisumu,63.17,79.7,709.4
+2020-03-01,Tomatoes,Nakuru,51.05,59.31,732.2
+2020-03-01,Tomatoes,Eldoret,54.39,64.26,800.3
+2020-03-15,Dry White Maize,Nairobi,53.77,68.1,594.6
+2020-03-15,Dry White Maize,Mombasa,49.83,62.42,563.1
+2020-03-15,Dry White Maize,Kisumu,48.78,60.33,569.2
+2020-03-15,Dry White Maize,Nakuru,43.34,55.15,633.8
+2020-03-15,Dry White Maize,Eldoret,43.61,51.53,661.3
+2020-03-15,Rosecoco Beans,Nairobi,85.67,105.82,1085.8
+2020-03-15,Rosecoco Beans,Mombasa,99.07,114.98,990.7
+2020-03-15,Rosecoco Beans,Kisumu,90.35,110.55,1132.6
+2020-03-15,Rosecoco Beans,Nakuru,85.83,107.4,1228.9
+2020-03-15,Rosecoco Beans,Eldoret,78.3,98.07,1261.5
+2020-03-15,Irish Potatoes,Nairobi,39.25,46.44,408.3
+2020-03-15,Irish Potatoes,Mombasa,44.38,56.64,358.1
+2020-03-15,Irish Potatoes,Kisumu,37.68,46.74,444.2
+2020-03-15,Irish Potatoes,Nakuru,41.56,49.63,490.3
+2020-03-15,Irish Potatoes,Eldoret,33.06,41.54,510.8
+2020-03-15,Tomatoes,Nairobi,63.78,79.65,676.8
+2020-03-15,Tomatoes,Mombasa,69.88,87.65,634.4
+2020-03-15,Tomatoes,Kisumu,59.92,75.94,707.3
+2020-03-15,Tomatoes,Nakuru,56.87,68.19,726.4
+2020-03-15,Tomatoes,Eldoret,57.99,69.53,842.8
+2020-03-29,Dry White Maize,Nairobi,51.39,60.22,545.2
+2020-03-29,Dry White Maize,Mombasa,53.67,64.68,475.3
+2020-03-29,Dry White Maize,Kisumu,50.19,61.14,621.5
+2020-03-29,Dry White Maize,Nakuru,47.25,60.07,627.6
+2020-03-29,Dry White Maize,Eldoret,42.04,49.45,675.0
+2020-03-29,Rosecoco Beans,Nairobi,92.37,117.96,1044.1
+2020-03-29,Rosecoco Beans,Mombasa,99.4,123.56,1032.8
+2020-03-29,Rosecoco Beans,Kisumu,92.09,116.24,1123.6
+2020-03-29,Rosecoco Beans,Nakuru,82.28,98.84,1217.5
+2020-03-29,Rosecoco Beans,Eldoret,83.61,104.91,1239.9
+2020-03-29,Irish Potatoes,Nairobi,38.1,44.97,397.1
+2020-03-29,Irish Potatoes,Mombasa,49.56,58.0,390.8
+2020-03-29,Irish Potatoes,Kisumu,42.35,54.19,414.0
+2020-03-29,Irish Potatoes,Nakuru,32.18,38.41,447.6
+2020-03-29,Irish Potatoes,Eldoret,35.4,42.11,451.4
+2020-03-29,Tomatoes,Nairobi,61.42,77.82,720.6
+2020-03-29,Tomatoes,Mombasa,65.72,80.76,633.6
+2020-03-29,Tomatoes,Kisumu,75.2,87.59,708.6
+2020-03-29,Tomatoes,Nakuru,50.83,59.17,775.4
+2020-03-29,Tomatoes,Eldoret,51.26,64.37,793.3
+2020-04-12,Dry White Maize,Nairobi,52.19,62.05,541.8
+2020-04-12,Dry White Maize,Mombasa,53.7,67.01,534.0
+2020-04-12,Dry White Maize,Kisumu,50.95,60.91,583.3
+2020-04-12,Dry White Maize,Nakuru,45.52,55.42,627.8
+2020-04-12,Dry White Maize,Eldoret,43.1,54.43,710.7
+2020-04-12,Rosecoco Beans,Nairobi,93.21,113.21,1079.0
+2020-04-12,Rosecoco Beans,Mombasa,99.86,120.7,957.3
+2020-04-12,Rosecoco Beans,Kisumu,91.41,111.13,1089.7
+2020-04-12,Rosecoco Beans,Nakuru,80.23,93.75,1168.5
+2020-04-12,Rosecoco Beans,Eldoret,82.74,96.3,1249.9
+2020-04-12,Irish Potatoes,Nairobi,38.64,49.21,439.3
+2020-04-12,Irish Potatoes,Mombasa,37.67,47.26,387.7
+2020-04-12,Irish Potatoes,Kisumu,45.81,57.18,471.3
+2020-04-12,Irish Potatoes,Nakuru,44.7,55.47,503.1
+2020-04-12,Irish Potatoes,Eldoret,37.21,44.8,490.6
+2020-04-12,Tomatoes,Nairobi,60.99,72.03,666.2
+2020-04-12,Tomatoes,Mombasa,66.26,82.5,638.8
+2020-04-12,Tomatoes,Kisumu,66.12,78.59,787.1
+2020-04-12,Tomatoes,Nakuru,62.23,79.2,788.4
+2020-04-12,Tomatoes,Eldoret,46.27,54.84,763.4
+2020-04-26,Dry White Maize,Nairobi,50.67,60.92,550.0
+2020-04-26,Dry White Maize,Mombasa,53.39,63.71,580.7
+2020-04-26,Dry White Maize,Kisumu,51.53,62.78,598.9
+2020-04-26,Dry White Maize,Nakuru,44.62,55.56,635.7
+2020-04-26,Dry White Maize,Eldoret,42.78,51.13,633.3
+2020-04-26,Rosecoco Beans,Nairobi,89.25,113.65,1048.6
+2020-04-26,Rosecoco Beans,Mombasa,101.31,118.32,951.3
+2020-04-26,Rosecoco Beans,Kisumu,92.95,108.72,1096.8
+2020-04-26,Rosecoco Beans,Nakuru,85.69,109.24,1198.0
+2020-04-26,Rosecoco Beans,Eldoret,82.23,102.27,1282.0
+2020-04-26,Irish Potatoes,Nairobi,33.9,41.44,430.0
+2020-04-26,Irish Potatoes,Mombasa,40.95,52.27,383.9
+2020-04-26,Irish Potatoes,Kisumu,37.87,45.5,437.1
+2020-04-26,Irish Potatoes,Nakuru,32.51,38.85,493.6
+2020-04-26,Irish Potatoes,Eldoret,41.66,49.49,523.4
+2020-04-26,Tomatoes,Nairobi,69.71,84.31,671.7
+2020-04-26,Tomatoes,Mombasa,63.71,76.4,679.0
+2020-04-26,Tomatoes,Kisumu,56.21,70.88,680.2
+2020-04-26,Tomatoes,Nakuru,54.17,63.69,774.6
+2020-04-26,Tomatoes,Eldoret,56.34,67.11,782.1
+2020-05-10,Dry White Maize,Nairobi,43.58,54.58,579.3
+2020-05-10,Dry White Maize,Mombasa,55.51,67.43,543.9
+2020-05-10,Dry White Maize,Kisumu,51.72,64.41,647.2
+2020-05-10,Dry White Maize,Nakuru,43.86,55.3,717.0
+2020-05-10,Dry White Maize,Eldoret,42.27,49.81,625.1
+2020-05-10,Rosecoco Beans,Nairobi,92.52,110.84,1094.4
+2020-05-10,Rosecoco Beans,Mombasa,99.88,118.07,1034.5
+2020-05-10,Rosecoco Beans,Kisumu,89.23,106.9,1114.6
+2020-05-10,Rosecoco Beans,Nakuru,81.69,100.05,1236.9
+2020-05-10,Rosecoco Beans,Eldoret,81.15,103.1,1288.3
+2020-05-10,Irish Potatoes,Nairobi,36.62,43.12,448.5
+2020-05-10,Irish Potatoes,Mombasa,39.34,45.65,408.7
+2020-05-10,Irish Potatoes,Kisumu,38.14,45.76,359.6
+2020-05-10,Irish Potatoes,Nakuru,35.12,41.96,446.0
+2020-05-10,Irish Potatoes,Eldoret,43.39,53.32,471.0
+2020-05-10,Tomatoes,Nairobi,66.06,83.82,716.6
+2020-05-10,Tomatoes,Mombasa,59.83,74.66,659.2
+2020-05-10,Tomatoes,Kisumu,62.96,77.2,696.2
+2020-05-10,Tomatoes,Nakuru,55.11,69.49,794.4
+2020-05-10,Tomatoes,Eldoret,52.75,61.54,804.4
+2020-05-24,Dry White Maize,Nairobi,47.34,56.18,540.6
+2020-05-24,Dry White Maize,Mombasa,54.38,63.23,526.2
+2020-05-24,Dry White Maize,Kisumu,45.47,56.41,580.4
+2020-05-24,Dry White Maize,Nakuru,47.12,55.76,657.0
+2020-05-24,Dry White Maize,Eldoret,41.39,52.7,703.9
+2020-05-24,Rosecoco Beans,Nairobi,93.94,110.64,1070.3
+2020-05-24,Rosecoco Beans,Mombasa,99.22,119.53,995.0
+2020-05-24,Rosecoco Beans,Kisumu,88.56,113.12,1144.9
+2020-05-24,Rosecoco Beans,Nakuru,83.29,103.89,1203.6
+2020-05-24,Rosecoco Beans,Eldoret,70.6,88.7,1298.9
+2020-05-24,Irish Potatoes,Nairobi,37.32,47.64,481.3
+2020-05-24,Irish Potatoes,Mombasa,34.91,41.08,431.2
+2020-05-24,Irish Potatoes,Kisumu,36.56,43.32,434.5
+2020-05-24,Irish Potatoes,Nakuru,28.63,36.6,488.3
+2020-05-24,Irish Potatoes,Eldoret,41.31,51.67,530.7
+2020-05-24,Tomatoes,Nairobi,65.05,82.6,702.0
+2020-05-24,Tomatoes,Mombasa,59.92,74.61,662.4
+2020-05-24,Tomatoes,Kisumu,59.62,70.49,689.6
+2020-05-24,Tomatoes,Nakuru,51.08,59.51,791.7
+2020-05-24,Tomatoes,Eldoret,57.11,68.33,749.5
+2020-06-07,Dry White Maize,Nairobi,45.9,53.39,559.2
+2020-06-07,Dry White Maize,Mombasa,53.55,68.26,536.1
+2020-06-07,Dry White Maize,Kisumu,48.6,60.19,558.9
+2020-06-07,Dry White Maize,Nakuru,45.66,55.66,618.8
+2020-06-07,Dry White Maize,Eldoret,41.14,48.31,645.9
+2020-06-07,Rosecoco Beans,Nairobi,89.09,104.06,1180.8
+2020-06-07,Rosecoco Beans,Mombasa,96.46,118.44,978.3
+2020-06-07,Rosecoco Beans,Kisumu,90.88,110.61,1086.6
+2020-06-07,Rosecoco Beans,Nakuru,80.91,98.83,1198.5
+2020-06-07,Rosecoco Beans,Eldoret,73.1,86.22,1240.3
+2020-06-07,Irish Potatoes,Nairobi,40.12,50.77,438.0
+2020-06-07,Irish Potatoes,Mombasa,41.07,48.99,415.3
+2020-06-07,Irish Potatoes,Kisumu,30.2,36.32,473.2
+2020-06-07,Irish Potatoes,Nakuru,32.82,41.76,514.4
+2020-06-07,Irish Potatoes,Eldoret,26.96,31.87,495.5
+2020-06-07,Tomatoes,Nairobi,65.62,80.4,713.8
+2020-06-07,Tomatoes,Mombasa,68.97,85.67,602.5
+2020-06-07,Tomatoes,Kisumu,55.63,69.13,749.2
+2020-06-07,Tomatoes,Nakuru,58.42,73.54,788.3
+2020-06-07,Tomatoes,Eldoret,56.83,68.47,802.9
+2020-06-21,Dry White Maize,Nairobi,45.18,57.35,574.0
+2020-06-21,Dry White Maize,Mombasa,51.72,61.37,546.1
+2020-06-21,Dry White Maize,Kisumu,48.13,59.37,647.5
+2020-06-21,Dry White Maize,Nakuru,44.06,53.92,606.3
+2020-06-21,Dry White Maize,Eldoret,36.81,43.2,650.8
+2020-06-21,Rosecoco Beans,Nairobi,88.43,111.27,1088.7
+2020-06-21,Rosecoco Beans,Mombasa,98.36,117.78,1002.0
+2020-06-21,Rosecoco Beans,Kisumu,83.57,105.86,1159.7
+2020-06-21,Rosecoco Beans,Nakuru,76.27,91.6,1183.4
+2020-06-21,Rosecoco Beans,Eldoret,76.71,96.48,1259.6
+2020-06-21,Irish Potatoes,Nairobi,37.15,43.73,486.8
+2020-06-21,Irish Potatoes,Mombasa,38.62,45.4,417.1
+2020-06-21,Irish Potatoes,Kisumu,39.43,49.45,463.0
+2020-06-21,Irish Potatoes,Nakuru,37.33,46.7,503.0
+2020-06-21,Irish Potatoes,Eldoret,32.55,40.86,503.8
+2020-06-21,Tomatoes,Nairobi,55.87,65.61,684.8
+2020-06-21,Tomatoes,Mombasa,61.14,75.82,654.0
+2020-06-21,Tomatoes,Kisumu,56.07,71.23,653.5
+2020-06-21,Tomatoes,Nakuru,54.25,64.13,828.0
+2020-06-21,Tomatoes,Eldoret,48.28,60.91,810.5
+2020-07-05,Dry White Maize,Nairobi,52.05,62.55,545.3
+2020-07-05,Dry White Maize,Mombasa,51.05,63.68,565.6
+2020-07-05,Dry White Maize,Kisumu,45.19,52.96,627.2
+2020-07-05,Dry White Maize,Nakuru,41.09,48.73,635.9
+2020-07-05,Dry White Maize,Eldoret,40.41,51.25,689.5
+2020-07-05,Rosecoco Beans,Nairobi,80.83,94.72,1067.0
+2020-07-05,Rosecoco Beans,Mombasa,95.05,118.33,1052.5
+2020-07-05,Rosecoco Beans,Kisumu,83.27,100.99,1147.4
+2020-07-05,Rosecoco Beans,Nakuru,80.82,97.19,1207.8
+2020-07-05,Rosecoco Beans,Eldoret,74.23,88.13,1281.0
+2020-07-05,Irish Potatoes,Nairobi,41.69,48.98,485.0
+2020-07-05,Irish Potatoes,Mombasa,38.25,47.87,412.1
+2020-07-05,Irish Potatoes,Kisumu,32.4,37.74,404.4
+2020-07-05,Irish Potatoes,Nakuru,30.13,35.98,491.8
+2020-07-05,Irish Potatoes,Eldoret,27.29,34.85,484.7
+2020-07-05,Tomatoes,Nairobi,50.04,59.79,698.9
+2020-07-05,Tomatoes,Mombasa,60.94,71.2,627.6
+2020-07-05,Tomatoes,Kisumu,56.57,70.23,677.2
+2020-07-05,Tomatoes,Nakuru,56.59,68.98,864.8
+2020-07-05,Tomatoes,Eldoret,51.21,63.45,819.8
+2020-07-19,Dry White Maize,Nairobi,46.49,56.16,579.9
+2020-07-19,Dry White Maize,Mombasa,47.44,60.3,528.2
+2020-07-19,Dry White Maize,Kisumu,44.86,57.29,586.7
+2020-07-19,Dry White Maize,Nakuru,38.61,49.38,672.5
+2020-07-19,Dry White Maize,Eldoret,42.02,52.4,706.6
+2020-07-19,Rosecoco Beans,Nairobi,86.41,106.27,1132.4
+2020-07-19,Rosecoco Beans,Mombasa,92.42,114.35,1070.3
+2020-07-19,Rosecoco Beans,Kisumu,82.03,101.09,1137.6
+2020-07-19,Rosecoco Beans,Nakuru,75.16,89.7,1232.3
+2020-07-19,Rosecoco Beans,Eldoret,74.66,88.85,1252.4
+2020-07-19,Irish Potatoes,Nairobi,28.54,33.57,429.3
+2020-07-19,Irish Potatoes,Mombasa,36.32,42.43,407.6
+2020-07-19,Irish Potatoes,Kisumu,28.31,34.14,369.0
+2020-07-19,Irish Potatoes,Nakuru,28.63,35.35,463.1
+2020-07-19,Irish Potatoes,Eldoret,29.16,36.46,506.8
+2020-07-19,Tomatoes,Nairobi,54.29,64.29,632.8
+2020-07-19,Tomatoes,Mombasa,54.42,64.84,613.2
+2020-07-19,Tomatoes,Kisumu,46.86,57.43,755.3
+2020-07-19,Tomatoes,Nakuru,48.62,58.91,763.7
+2020-07-19,Tomatoes,Eldoret,49.19,58.92,785.0
+2020-08-02,Dry White Maize,Nairobi,42.33,49.27,594.8
+2020-08-02,Dry White Maize,Mombasa,42.79,51.19,515.0
+2020-08-02,Dry White Maize,Kisumu,42.17,49.6,554.7
+2020-08-02,Dry White Maize,Nakuru,38.77,45.48,604.4
+2020-08-02,Dry White Maize,Eldoret,35.93,44.63,627.4
+2020-08-02,Rosecoco Beans,Nairobi,83.23,105.08,1070.8
+2020-08-02,Rosecoco Beans,Mombasa,89.25,108.83,1016.6
+2020-08-02,Rosecoco Beans,Kisumu,87.54,105.25,1110.1
+2020-08-02,Rosecoco Beans,Nakuru,79.33,92.29,1209.1
+2020-08-02,Rosecoco Beans,Eldoret,78.68,94.56,1282.6
+2020-08-02,Irish Potatoes,Nairobi,31.74,40.21,421.6
+2020-08-02,Irish Potatoes,Mombasa,33.33,40.04,413.2
+2020-08-02,Irish Potatoes,Kisumu,28.88,35.79,463.0
+2020-08-02,Irish Potatoes,Nakuru,28.16,34.67,522.1
+2020-08-02,Irish Potatoes,Eldoret,27.76,33.22,494.1
+2020-08-02,Tomatoes,Nairobi,51.11,61.29,690.8
+2020-08-02,Tomatoes,Mombasa,46.63,57.27,657.4
+2020-08-02,Tomatoes,Kisumu,52.86,65.73,692.2
+2020-08-02,Tomatoes,Nakuru,34.51,41.6,720.0
+2020-08-02,Tomatoes,Eldoret,39.01,49.04,824.9
+2020-08-16,Dry White Maize,Nairobi,46.51,55.83,597.9
+2020-08-16,Dry White Maize,Mombasa,42.36,50.86,534.8
+2020-08-16,Dry White Maize,Kisumu,40.35,48.92,569.4
+2020-08-16,Dry White Maize,Nakuru,33.7,42.28,639.4
+2020-08-16,Dry White Maize,Eldoret,38.42,45.89,635.3
+2020-08-16,Rosecoco Beans,Nairobi,94.48,114.15,1115.2
+2020-08-16,Rosecoco Beans,Mombasa,91.97,107.7,1066.7
+2020-08-16,Rosecoco Beans,Kisumu,83.46,100.19,1106.5
+2020-08-16,Rosecoco Beans,Nakuru,80.64,98.14,1234.9
+2020-08-16,Rosecoco Beans,Eldoret,73.81,91.39,1318.4
+2020-08-16,Irish Potatoes,Nairobi,28.76,34.86,479.9
+2020-08-16,Irish Potatoes,Mombasa,30.89,37.32,396.8
+2020-08-16,Irish Potatoes,Kisumu,27.11,33.93,417.9
+2020-08-16,Irish Potatoes,Nakuru,27.21,33.86,484.0
+2020-08-16,Irish Potatoes,Eldoret,28.37,33.63,470.1
+2020-08-16,Tomatoes,Nairobi,57.23,69.6,674.1
+2020-08-16,Tomatoes,Mombasa,58.92,72.69,628.6
+2020-08-16,Tomatoes,Kisumu,48.99,60.16,674.1
+2020-08-16,Tomatoes,Nakuru,40.29,48.5,739.9
+2020-08-16,Tomatoes,Eldoret,43.5,54.04,813.7
+2020-08-30,Dry White Maize,Nairobi,42.03,50.36,601.9
+2020-08-30,Dry White Maize,Mombasa,46.44,55.0,526.1
+2020-08-30,Dry White Maize,Kisumu,37.54,46.46,617.5
+2020-08-30,Dry White Maize,Nakuru,37.78,45.66,678.9
+2020-08-30,Dry White Maize,Eldoret,37.35,44.43,679.5
+2020-08-30,Rosecoco Beans,Nairobi,86.16,105.73,1056.1
+2020-08-30,Rosecoco Beans,Mombasa,86.82,101.1,1034.8
+2020-08-30,Rosecoco Beans,Kisumu,82.94,98.78,1131.3
+2020-08-30,Rosecoco Beans,Nakuru,76.67,90.56,1171.2
+2020-08-30,Rosecoco Beans,Eldoret,76.31,92.97,1204.9
+2020-08-30,Irish Potatoes,Nairobi,36.16,42.31,436.0
+2020-08-30,Irish Potatoes,Mombasa,26.89,34.1,365.9
+2020-08-30,Irish Potatoes,Kisumu,26.19,32.45,456.9
+2020-08-30,Irish Potatoes,Nakuru,32.63,40.69,517.3
+2020-08-30,Irish Potatoes,Eldoret,25.73,32.11,511.3
+2020-08-30,Tomatoes,Nairobi,53.83,67.8,670.8
+2020-08-30,Tomatoes,Mombasa,62.52,74.41,621.3
+2020-08-30,Tomatoes,Kisumu,49.71,58.39,691.2
+2020-08-30,Tomatoes,Nakuru,44.32,54.52,740.8
+2020-08-30,Tomatoes,Eldoret,35.0,41.59,831.8
+2020-09-13,Dry White Maize,Nairobi,41.25,48.72,579.2
+2020-09-13,Dry White Maize,Mombasa,48.28,57.48,529.7
+2020-09-13,Dry White Maize,Kisumu,38.68,46.61,569.7
+2020-09-13,Dry White Maize,Nakuru,39.6,47.95,630.0
+2020-09-13,Dry White Maize,Eldoret,33.1,41.89,596.3
+2020-09-13,Rosecoco Beans,Nairobi,86.84,108.19,1074.7
+2020-09-13,Rosecoco Beans,Mombasa,90.56,115.56,1012.3
+2020-09-13,Rosecoco Beans,Kisumu,77.41,95.95,1082.1
+2020-09-13,Rosecoco Beans,Nakuru,79.01,99.13,1196.1
+2020-09-13,Rosecoco Beans,Eldoret,71.72,85.86,1304.6
+2020-09-13,Irish Potatoes,Nairobi,32.21,40.5,421.2
+2020-09-13,Irish Potatoes,Mombasa,36.3,45.84,443.6
+2020-09-13,Irish Potatoes,Kisumu,22.77,27.49,483.6
+2020-09-13,Irish Potatoes,Nakuru,27.99,32.77,475.5
+2020-09-13,Irish Potatoes,Eldoret,25.22,29.89,480.3
+2020-09-13,Tomatoes,Nairobi,55.84,69.0,643.2
+2020-09-13,Tomatoes,Mombasa,57.47,69.47,607.7
+2020-09-13,Tomatoes,Kisumu,55.32,69.64,718.6
+2020-09-13,Tomatoes,Nakuru,46.9,56.73,753.6
+2020-09-13,Tomatoes,Eldoret,43.88,55.52,759.9
+2020-09-27,Dry White Maize,Nairobi,44.38,55.2,520.8
+2020-09-27,Dry White Maize,Mombasa,43.22,53.26,534.6
+2020-09-27,Dry White Maize,Kisumu,42.63,51.77,543.0
+2020-09-27,Dry White Maize,Nakuru,38.23,47.29,640.0
+2020-09-27,Dry White Maize,Eldoret,32.6,38.35,627.9
+2020-09-27,Rosecoco Beans,Nairobi,81.01,97.02,1110.4
+2020-09-27,Rosecoco Beans,Mombasa,91.76,112.13,1026.5
+2020-09-27,Rosecoco Beans,Kisumu,87.04,108.94,1106.9
+2020-09-27,Rosecoco Beans,Nakuru,77.36,97.1,1175.3
+2020-09-27,Rosecoco Beans,Eldoret,70.04,87.43,1297.7
+2020-09-27,Irish Potatoes,Nairobi,28.72,36.16,474.2
+2020-09-27,Irish Potatoes,Mombasa,32.08,38.81,382.8
+2020-09-27,Irish Potatoes,Kisumu,30.79,39.21,497.0
+2020-09-27,Irish Potatoes,Nakuru,27.06,34.47,464.5
+2020-09-27,Irish Potatoes,Eldoret,28.12,34.73,479.9
+2020-09-27,Tomatoes,Nairobi,58.02,68.68,640.9
+2020-09-27,Tomatoes,Mombasa,50.84,61.42,625.5
+2020-09-27,Tomatoes,Kisumu,43.1,50.46,715.9
+2020-09-27,Tomatoes,Nakuru,34.55,40.56,819.7
+2020-09-27,Tomatoes,Eldoret,38.81,49.3,768.6
+2020-10-11,Dry White Maize,Nairobi,39.0,45.79,584.3
+2020-10-11,Dry White Maize,Mombasa,45.38,57.33,516.7
+2020-10-11,Dry White Maize,Kisumu,41.64,50.77,564.0
+2020-10-11,Dry White Maize,Nakuru,40.98,50.49,681.4
+2020-10-11,Dry White Maize,Eldoret,37.84,46.97,665.9
+2020-10-11,Rosecoco Beans,Nairobi,82.03,96.59,1100.8
+2020-10-11,Rosecoco Beans,Mombasa,90.05,111.13,1040.5
+2020-10-11,Rosecoco Beans,Kisumu,84.32,104.73,1101.8
+2020-10-11,Rosecoco Beans,Nakuru,74.74,87.89,1213.9
+2020-10-11,Rosecoco Beans,Eldoret,69.74,86.65,1308.0
+2020-10-11,Irish Potatoes,Nairobi,28.07,35.04,382.7
+2020-10-11,Irish Potatoes,Mombasa,31.56,36.83,415.2
+2020-10-11,Irish Potatoes,Kisumu,27.04,34.31,460.2
+2020-10-11,Irish Potatoes,Nakuru,33.2,42.37,477.3
+2020-10-11,Irish Potatoes,Eldoret,20.0,23.31,471.2
+2020-10-11,Tomatoes,Nairobi,48.01,57.43,727.4
+2020-10-11,Tomatoes,Mombasa,48.54,61.95,660.6
+2020-10-11,Tomatoes,Kisumu,41.01,48.85,691.4
+2020-10-11,Tomatoes,Nakuru,31.8,40.24,764.3
+2020-10-11,Tomatoes,Eldoret,42.67,52.21,819.3
+2020-10-25,Dry White Maize,Nairobi,43.85,51.1,583.1
+2020-10-25,Dry White Maize,Mombasa,49.76,62.71,579.5
+2020-10-25,Dry White Maize,Kisumu,41.63,49.7,519.7
+2020-10-25,Dry White Maize,Nakuru,40.54,50.73,609.4
+2020-10-25,Dry White Maize,Eldoret,36.08,45.72,692.6
+2020-10-25,Rosecoco Beans,Nairobi,81.51,102.02,1174.5
+2020-10-25,Rosecoco Beans,Mombasa,94.53,117.11,1065.7
+2020-10-25,Rosecoco Beans,Kisumu,82.93,97.68,1108.2
+2020-10-25,Rosecoco Beans,Nakuru,75.85,90.35,1220.8
+2020-10-25,Rosecoco Beans,Eldoret,71.47,91.44,1235.8
+2020-10-25,Irish Potatoes,Nairobi,30.64,36.85,424.7
+2020-10-25,Irish Potatoes,Mombasa,31.23,38.07,368.4
+2020-10-25,Irish Potatoes,Kisumu,32.48,38.16,391.5
+2020-10-25,Irish Potatoes,Nakuru,31.5,37.22,512.2
+2020-10-25,Irish Potatoes,Eldoret,26.6,31.73,531.2
+2020-10-25,Tomatoes,Nairobi,53.58,65.9,660.5
+2020-10-25,Tomatoes,Mombasa,58.17,71.46,636.4
+2020-10-25,Tomatoes,Kisumu,45.76,57.3,711.9
+2020-10-25,Tomatoes,Nakuru,38.8,45.13,709.8
+2020-10-25,Tomatoes,Eldoret,37.95,45.82,758.8
+2020-11-08,Dry White Maize,Nairobi,38.63,48.69,531.8
+2020-11-08,Dry White Maize,Mombasa,47.57,59.92,545.9
+2020-11-08,Dry White Maize,Kisumu,40.96,52.21,560.4
+2020-11-08,Dry White Maize,Nakuru,38.58,49.24,636.5
+2020-11-08,Dry White Maize,Eldoret,33.58,40.26,605.4
+2020-11-08,Rosecoco Beans,Nairobi,85.63,109.17,1037.2
+2020-11-08,Rosecoco Beans,Mombasa,90.41,105.4,1009.2
+2020-11-08,Rosecoco Beans,Kisumu,82.0,95.67,1096.8
+2020-11-08,Rosecoco Beans,Nakuru,83.06,100.15,1244.5
+2020-11-08,Rosecoco Beans,Eldoret,71.77,91.56,1277.8
+2020-11-08,Irish Potatoes,Nairobi,31.64,39.94,418.9
+2020-11-08,Irish Potatoes,Mombasa,36.03,43.03,446.3
+2020-11-08,Irish Potatoes,Kisumu,29.76,34.95,397.5
+2020-11-08,Irish Potatoes,Nakuru,23.5,29.53,480.6
+2020-11-08,Irish Potatoes,Eldoret,23.77,27.95,542.4
+2020-11-08,Tomatoes,Nairobi,45.92,56.09,636.8
+2020-11-08,Tomatoes,Mombasa,44.69,54.4,646.9
+2020-11-08,Tomatoes,Kisumu,44.23,55.32,693.7
+2020-11-08,Tomatoes,Nakuru,46.54,56.41,727.6
+2020-11-08,Tomatoes,Eldoret,40.88,49.1,803.9
+2020-11-22,Dry White Maize,Nairobi,43.04,53.47,576.3
+2020-11-22,Dry White Maize,Mombasa,49.61,61.3,564.7
+2020-11-22,Dry White Maize,Kisumu,41.36,50.15,584.4
+2020-11-22,Dry White Maize,Nakuru,42.14,49.63,619.5
+2020-11-22,Dry White Maize,Eldoret,41.69,52.57,713.3
+2020-11-22,Rosecoco Beans,Nairobi,84.99,99.08,1082.1
+2020-11-22,Rosecoco Beans,Mombasa,94.2,110.49,1022.1
+2020-11-22,Rosecoco Beans,Kisumu,83.63,103.64,1123.7
+2020-11-22,Rosecoco Beans,Nakuru,75.85,90.31,1203.2
+2020-11-22,Rosecoco Beans,Eldoret,77.35,90.78,1284.1
+2020-11-22,Irish Potatoes,Nairobi,30.82,36.43,412.5
+2020-11-22,Irish Potatoes,Mombasa,33.23,42.04,409.6
+2020-11-22,Irish Potatoes,Kisumu,29.6,35.95,479.3
+2020-11-22,Irish Potatoes,Nakuru,25.96,30.94,441.9
+2020-11-22,Irish Potatoes,Eldoret,33.21,39.27,487.4
+2020-11-22,Tomatoes,Nairobi,54.86,67.61,731.4
+2020-11-22,Tomatoes,Mombasa,57.2,70.02,632.6
+2020-11-22,Tomatoes,Kisumu,52.5,61.98,706.4
+2020-11-22,Tomatoes,Nakuru,39.05,49.37,772.6
+2020-11-22,Tomatoes,Eldoret,49.66,60.51,791.3
+2020-12-06,Dry White Maize,Nairobi,40.96,49.29,516.5
+2020-12-06,Dry White Maize,Mombasa,47.36,57.18,494.9
+2020-12-06,Dry White Maize,Kisumu,44.13,51.26,602.9
+2020-12-06,Dry White Maize,Nakuru,41.24,52.64,641.8
+2020-12-06,Dry White Maize,Eldoret,40.16,49.71,650.7
+2020-12-06,Rosecoco Beans,Nairobi,86.96,107.41,1059.8
+2020-12-06,Rosecoco Beans,Mombasa,95.31,114.0,998.9
+2020-12-06,Rosecoco Beans,Kisumu,83.0,96.5,1125.4
+2020-12-06,Rosecoco Beans,Nakuru,80.06,99.62,1227.7
+2020-12-06,Rosecoco Beans,Eldoret,78.92,99.69,1259.0
+2020-12-06,Irish Potatoes,Nairobi,31.45,38.63,418.3
+2020-12-06,Irish Potatoes,Mombasa,36.25,42.08,393.4
+2020-12-06,Irish Potatoes,Kisumu,28.79,36.78,406.5
+2020-12-06,Irish Potatoes,Nakuru,32.65,40.21,438.8
+2020-12-06,Irish Potatoes,Eldoret,25.65,31.25,491.7
+2020-12-06,Tomatoes,Nairobi,47.9,59.08,689.2
+2020-12-06,Tomatoes,Mombasa,54.13,65.96,593.1
+2020-12-06,Tomatoes,Kisumu,51.02,61.77,670.0
+2020-12-06,Tomatoes,Nakuru,47.21,59.82,775.9
+2020-12-06,Tomatoes,Eldoret,41.25,50.3,816.9
+2020-12-20,Dry White Maize,Nairobi,49.33,61.35,561.1
+2020-12-20,Dry White Maize,Mombasa,52.44,62.04,538.9
+2020-12-20,Dry White Maize,Kisumu,44.8,53.15,606.4
+2020-12-20,Dry White Maize,Nakuru,44.07,54.31,623.5
+2020-12-20,Dry White Maize,Eldoret,42.33,49.77,630.0
+2020-12-20,Rosecoco Beans,Nairobi,89.09,113.61,1131.3
+2020-12-20,Rosecoco Beans,Mombasa,98.55,123.01,979.0
+2020-12-20,Rosecoco Beans,Kisumu,89.17,112.47,1066.1
+2020-12-20,Rosecoco Beans,Nakuru,79.06,98.82,1195.8
+2020-12-20,Rosecoco Beans,Eldoret,76.52,90.59,1253.0
+2020-12-20,Irish Potatoes,Nairobi,33.73,40.81,420.0
+2020-12-20,Irish Potatoes,Mombasa,40.07,47.49,400.8
+2020-12-20,Irish Potatoes,Kisumu,34.47,43.63,442.8
+2020-12-20,Irish Potatoes,Nakuru,29.94,37.71,492.5
+2020-12-20,Irish Potatoes,Eldoret,30.41,35.51,495.3
+2020-12-20,Tomatoes,Nairobi,50.44,59.24,703.3
+2020-12-20,Tomatoes,Mombasa,60.51,72.66,665.7
+2020-12-20,Tomatoes,Kisumu,53.6,67.82,713.2
+2020-12-20,Tomatoes,Nakuru,49.77,61.85,783.0
+2020-12-20,Tomatoes,Eldoret,41.19,51.27,795.7
+2021-01-03,Dry White Maize,Nairobi,50.84,61.76,557.1
+2021-01-03,Dry White Maize,Mombasa,52.31,61.34,523.5
+2021-01-03,Dry White Maize,Kisumu,43.71,55.67,554.7
+2021-01-03,Dry White Maize,Nakuru,43.72,51.27,630.4
+2021-01-03,Dry White Maize,Eldoret,38.09,48.35,622.4
+2021-01-03,Rosecoco Beans,Nairobi,93.16,113.0,1106.5
+2021-01-03,Rosecoco Beans,Mombasa,93.28,109.32,1016.1
+2021-01-03,Rosecoco Beans,Kisumu,87.67,103.15,1096.0
+2021-01-03,Rosecoco Beans,Nakuru,84.05,101.69,1186.5
+2021-01-03,Rosecoco Beans,Eldoret,79.02,99.34,1244.3
+2021-01-03,Irish Potatoes,Nairobi,34.38,40.23,458.5
+2021-01-03,Irish Potatoes,Mombasa,35.09,42.22,437.9
+2021-01-03,Irish Potatoes,Kisumu,34.49,43.13,426.4
+2021-01-03,Irish Potatoes,Nakuru,30.63,38.48,488.9
+2021-01-03,Irish Potatoes,Eldoret,28.46,34.58,515.9
+2021-01-03,Tomatoes,Nairobi,63.09,75.92,643.0
+2021-01-03,Tomatoes,Mombasa,64.62,75.04,646.0
+2021-01-03,Tomatoes,Kisumu,60.37,70.64,638.4
+2021-01-03,Tomatoes,Nakuru,47.18,55.66,844.0
+2021-01-03,Tomatoes,Eldoret,57.06,70.71,819.1
+2021-01-17,Dry White Maize,Nairobi,46.35,54.09,521.2
+2021-01-17,Dry White Maize,Mombasa,50.29,62.32,500.8
+2021-01-17,Dry White Maize,Kisumu,46.29,55.93,585.1
+2021-01-17,Dry White Maize,Nakuru,43.35,51.87,603.7
+2021-01-17,Dry White Maize,Eldoret,42.59,49.44,601.0
+2021-01-17,Rosecoco Beans,Nairobi,92.78,117.87,1121.8
+2021-01-17,Rosecoco Beans,Mombasa,98.59,116.79,986.8
+2021-01-17,Rosecoco Beans,Kisumu,85.94,106.41,1103.1
+2021-01-17,Rosecoco Beans,Nakuru,81.87,102.65,1153.4
+2021-01-17,Rosecoco Beans,Eldoret,78.75,94.2,1277.9
+2021-01-17,Irish Potatoes,Nairobi,40.96,51.08,434.8
+2021-01-17,Irish Potatoes,Mombasa,40.41,51.69,386.2
+2021-01-17,Irish Potatoes,Kisumu,36.76,45.08,454.1
+2021-01-17,Irish Potatoes,Nakuru,28.89,34.07,472.0
+2021-01-17,Irish Potatoes,Eldoret,38.64,47.57,509.3
+2021-01-17,Tomatoes,Nairobi,60.98,76.05,737.4
+2021-01-17,Tomatoes,Mombasa,66.59,77.72,641.7
+2021-01-17,Tomatoes,Kisumu,54.49,65.53,736.0
+2021-01-17,Tomatoes,Nakuru,60.73,71.36,778.8
+2021-01-17,Tomatoes,Eldoret,50.1,60.84,846.8
+2021-01-31,Dry White Maize,Nairobi,55.47,70.93,565.6
+2021-01-31,Dry White Maize,Mombasa,49.34,60.95,510.2
+2021-01-31,Dry White Maize,Kisumu,46.3,55.65,579.9
+2021-01-31,Dry White Maize,Nakuru,44.95,56.0,689.6
+2021-01-31,Dry White Maize,Eldoret,42.2,51.58,624.7
+2021-01-31,Rosecoco Beans,Nairobi,94.98,116.81,1112.5
+2021-01-31,Rosecoco Beans,Mombasa,102.27,119.84,992.4
+2021-01-31,Rosecoco Beans,Kisumu,91.02,106.48,1062.9
+2021-01-31,Rosecoco Beans,Nakuru,90.87,110.6,1236.7
+2021-01-31,Rosecoco Beans,Eldoret,79.19,96.86,1276.2
+2021-01-31,Irish Potatoes,Nairobi,36.28,43.8,409.5
+2021-01-31,Irish Potatoes,Mombasa,41.72,50.52,436.9
+2021-01-31,Irish Potatoes,Kisumu,31.6,38.51,466.7
+2021-01-31,Irish Potatoes,Nakuru,41.79,49.2,469.4
+2021-01-31,Irish Potatoes,Eldoret,38.01,44.68,533.9
+2021-01-31,Tomatoes,Nairobi,60.16,70.64,628.3
+2021-01-31,Tomatoes,Mombasa,67.75,84.66,675.9
+2021-01-31,Tomatoes,Kisumu,65.09,82.94,696.0
+2021-01-31,Tomatoes,Nakuru,52.9,62.13,747.6
+2021-01-31,Tomatoes,Eldoret,53.23,62.73,796.3
+2021-02-14,Dry White Maize,Nairobi,46.75,55.93,638.0
+2021-02-14,Dry White Maize,Mombasa,50.88,59.89,540.4
+2021-02-14,Dry White Maize,Kisumu,50.0,63.37,583.2
+2021-02-14,Dry White Maize,Nakuru,48.3,60.78,624.9
+2021-02-14,Dry White Maize,Eldoret,43.84,52.69,667.7
+2021-02-14,Rosecoco Beans,Nairobi,98.33,120.82,1063.0
+2021-02-14,Rosecoco Beans,Mombasa,96.77,121.33,992.0
+2021-02-14,Rosecoco Beans,Kisumu,89.11,109.84,1125.1
+2021-02-14,Rosecoco Beans,Nakuru,86.87,105.57,1177.3
+2021-02-14,Rosecoco Beans,Eldoret,80.11,101.26,1276.8
+2021-02-14,Irish Potatoes,Nairobi,38.31,47.49,476.5
+2021-02-14,Irish Potatoes,Mombasa,41.39,49.98,413.5
+2021-02-14,Irish Potatoes,Kisumu,32.0,40.54,421.9
+2021-02-14,Irish Potatoes,Nakuru,36.73,46.42,435.7
+2021-02-14,Irish Potatoes,Eldoret,34.63,43.48,462.3
+2021-02-14,Tomatoes,Nairobi,63.03,74.05,648.6
+2021-02-14,Tomatoes,Mombasa,65.7,81.09,635.7
+2021-02-14,Tomatoes,Kisumu,61.58,75.65,701.3
+2021-02-14,Tomatoes,Nakuru,60.36,76.51,797.6
+2021-02-14,Tomatoes,Eldoret,63.92,75.53,848.3
+2021-02-28,Dry White Maize,Nairobi,57.3,68.15,577.7
+2021-02-28,Dry White Maize,Mombasa,54.74,66.42,475.4
+2021-02-28,Dry White Maize,Kisumu,52.74,63.72,549.8
+2021-02-28,Dry White Maize,Nakuru,52.61,61.17,654.9
+2021-02-28,Dry White Maize,Eldoret,43.59,55.06,678.6
+2021-02-28,Rosecoco Beans,Nairobi,96.48,113.24,1106.8
+2021-02-28,Rosecoco Beans,Mombasa,104.97,123.58,1028.5
+2021-02-28,Rosecoco Beans,Kisumu,94.7,113.34,1130.6
+2021-02-28,Rosecoco Beans,Nakuru,86.24,106.4,1222.8
+2021-02-28,Rosecoco Beans,Eldoret,83.87,97.88,1272.9
+2021-02-28,Irish Potatoes,Nairobi,39.84,48.19,445.4
+2021-02-28,Irish Potatoes,Mombasa,43.05,54.21,427.8
+2021-02-28,Irish Potatoes,Kisumu,42.58,53.24,455.1
+2021-02-28,Irish Potatoes,Nakuru,34.96,43.71,460.7
+2021-02-28,Irish Potatoes,Eldoret,35.61,41.57,509.8
+2021-02-28,Tomatoes,Nairobi,61.58,75.01,692.4
+2021-02-28,Tomatoes,Mombasa,67.22,85.12,654.9
+2021-02-28,Tomatoes,Kisumu,63.01,78.2,782.5
+2021-02-28,Tomatoes,Nakuru,60.08,75.35,804.1
+2021-02-28,Tomatoes,Eldoret,56.18,65.73,828.9
+2021-03-14,Dry White Maize,Nairobi,52.47,66.96,556.2
+2021-03-14,Dry White Maize,Mombasa,51.75,64.89,598.0
+2021-03-14,Dry White Maize,Kisumu,49.63,63.0,580.9
+2021-03-14,Dry White Maize,Nakuru,48.35,58.78,638.7
+2021-03-14,Dry White Maize,Eldoret,47.59,60.76,644.9
+2021-03-14,Rosecoco Beans,Nairobi,104.92,127.78,1086.0
+2021-03-14,Rosecoco Beans,Mombasa,99.92,120.47,984.8
+2021-03-14,Rosecoco Beans,Kisumu,93.16,114.61,1151.8
+2021-03-14,Rosecoco Beans,Nakuru,87.64,109.44,1212.2
+2021-03-14,Rosecoco Beans,Eldoret,82.73,99.89,1256.9
+2021-03-14,Irish Potatoes,Nairobi,44.07,54.06,440.1
+2021-03-14,Irish Potatoes,Mombasa,44.6,55.0,433.1
+2021-03-14,Irish Potatoes,Kisumu,44.49,55.25,434.2
+2021-03-14,Irish Potatoes,Nakuru,37.57,46.97,498.2
+2021-03-14,Irish Potatoes,Eldoret,35.23,45.02,506.6
+2021-03-14,Tomatoes,Nairobi,64.42,79.36,713.6
+2021-03-14,Tomatoes,Mombasa,77.92,96.43,647.4
+2021-03-14,Tomatoes,Kisumu,70.59,89.52,706.3
+2021-03-14,Tomatoes,Nakuru,58.84,74.58,738.6
+2021-03-14,Tomatoes,Eldoret,56.57,69.27,751.3
+2021-03-28,Dry White Maize,Nairobi,54.79,64.07,529.2
+2021-03-28,Dry White Maize,Mombasa,61.85,76.73,546.7
+2021-03-28,Dry White Maize,Kisumu,51.45,64.7,563.5
+2021-03-28,Dry White Maize,Nakuru,49.92,58.97,613.3
+2021-03-28,Dry White Maize,Eldoret,47.39,55.02,620.6
+2021-03-28,Rosecoco Beans,Nairobi,92.2,111.87,1102.1
+2021-03-28,Rosecoco Beans,Mombasa,105.07,125.43,1023.8
+2021-03-28,Rosecoco Beans,Kisumu,98.49,115.31,1104.3
+2021-03-28,Rosecoco Beans,Nakuru,87.17,108.63,1196.1
+2021-03-28,Rosecoco Beans,Eldoret,85.8,103.27,1301.5
+2021-03-28,Irish Potatoes,Nairobi,41.85,52.1,492.4
+2021-03-28,Irish Potatoes,Mombasa,46.2,58.14,421.0
+2021-03-28,Irish Potatoes,Kisumu,36.94,45.37,478.0
+2021-03-28,Irish Potatoes,Nakuru,35.24,43.67,480.2
+2021-03-28,Irish Potatoes,Eldoret,33.45,41.07,481.8
+2021-03-28,Tomatoes,Nairobi,69.89,81.62,692.0
+2021-03-28,Tomatoes,Mombasa,71.29,84.65,681.8
+2021-03-28,Tomatoes,Kisumu,58.28,68.95,698.3
+2021-03-28,Tomatoes,Nakuru,55.46,68.95,682.2
+2021-03-28,Tomatoes,Eldoret,55.97,68.69,795.3
+2021-04-11,Dry White Maize,Nairobi,48.39,59.85,591.6
+2021-04-11,Dry White Maize,Mombasa,58.08,73.92,532.3
+2021-04-11,Dry White Maize,Kisumu,45.2,53.92,628.5
+2021-04-11,Dry White Maize,Nakuru,47.7,57.4,607.8
+2021-04-11,Dry White Maize,Eldoret,47.32,56.17,604.5
+2021-04-11,Rosecoco Beans,Nairobi,98.45,119.5,1116.5
+2021-04-11,Rosecoco Beans,Mombasa,107.09,125.28,1018.5
+2021-04-11,Rosecoco Beans,Kisumu,95.72,119.51,1114.7
+2021-04-11,Rosecoco Beans,Nakuru,92.19,107.76,1208.4
+2021-04-11,Rosecoco Beans,Eldoret,85.65,102.55,1284.7
+2021-04-11,Irish Potatoes,Nairobi,42.21,51.39,418.9
+2021-04-11,Irish Potatoes,Mombasa,47.25,58.36,364.2
+2021-04-11,Irish Potatoes,Kisumu,40.94,48.02,460.8
+2021-04-11,Irish Potatoes,Nakuru,39.6,46.19,506.0
+2021-04-11,Irish Potatoes,Eldoret,35.08,44.66,546.1
+2021-04-11,Tomatoes,Nairobi,68.81,86.13,644.6
+2021-04-11,Tomatoes,Mombasa,67.56,79.06,614.9
+2021-04-11,Tomatoes,Kisumu,67.21,80.49,708.8
+2021-04-11,Tomatoes,Nakuru,62.58,73.55,757.0
+2021-04-11,Tomatoes,Eldoret,63.63,76.11,784.2
+2021-04-25,Dry White Maize,Nairobi,53.2,66.04,563.5
+2021-04-25,Dry White Maize,Mombasa,55.19,66.55,526.6
+2021-04-25,Dry White Maize,Kisumu,55.88,66.38,616.6
+2021-04-25,Dry White Maize,Nakuru,45.72,53.09,612.5
+2021-04-25,Dry White Maize,Eldoret,43.5,55.05,702.3
+2021-04-25,Rosecoco Beans,Nairobi,96.96,123.38,1067.1
+2021-04-25,Rosecoco Beans,Mombasa,105.77,126.86,985.6
+2021-04-25,Rosecoco Beans,Kisumu,96.67,119.04,1130.7
+2021-04-25,Rosecoco Beans,Nakuru,93.7,110.87,1234.6
+2021-04-25,Rosecoco Beans,Eldoret,81.84,97.45,1247.7
+2021-04-25,Irish Potatoes,Nairobi,38.32,46.5,451.5
+2021-04-25,Irish Potatoes,Mombasa,45.63,53.26,455.3
+2021-04-25,Irish Potatoes,Kisumu,40.54,51.7,470.9
+2021-04-25,Irish Potatoes,Nakuru,39.12,49.53,452.8
+2021-04-25,Irish Potatoes,Eldoret,37.93,45.4,483.3
+2021-04-25,Tomatoes,Nairobi,65.0,75.46,709.7
+2021-04-25,Tomatoes,Mombasa,65.52,76.45,619.5
+2021-04-25,Tomatoes,Kisumu,57.15,72.18,703.3
+2021-04-25,Tomatoes,Nakuru,58.57,69.35,775.3
+2021-04-25,Tomatoes,Eldoret,65.56,78.74,771.4
+2021-05-09,Dry White Maize,Nairobi,51.51,65.82,531.2
+2021-05-09,Dry White Maize,Mombasa,54.89,67.48,519.9
+2021-05-09,Dry White Maize,Kisumu,55.36,67.0,578.7
+2021-05-09,Dry White Maize,Nakuru,49.67,62.32,666.4
+2021-05-09,Dry White Maize,Eldoret,48.05,55.76,672.2
+2021-05-09,Rosecoco Beans,Nairobi,98.84,122.05,1107.1
+2021-05-09,Rosecoco Beans,Mombasa,105.07,133.89,1066.6
+2021-05-09,Rosecoco Beans,Kisumu,93.49,110.75,1160.6
+2021-05-09,Rosecoco Beans,Nakuru,92.15,110.91,1296.0
+2021-05-09,Rosecoco Beans,Eldoret,85.71,100.61,1270.0
+2021-05-09,Irish Potatoes,Nairobi,41.71,51.32,447.7
+2021-05-09,Irish Potatoes,Mombasa,44.81,52.14,392.8
+2021-05-09,Irish Potatoes,Kisumu,41.84,52.98,458.7
+2021-05-09,Irish Potatoes,Nakuru,37.79,46.35,451.9
+2021-05-09,Irish Potatoes,Eldoret,37.25,46.98,505.6
+2021-05-09,Tomatoes,Nairobi,67.27,83.5,682.4
+2021-05-09,Tomatoes,Mombasa,64.7,75.91,679.3
+2021-05-09,Tomatoes,Kisumu,68.32,81.22,695.9
+2021-05-09,Tomatoes,Nakuru,62.68,79.79,724.9
+2021-05-09,Tomatoes,Eldoret,73.53,93.07,785.0
+2021-05-23,Dry White Maize,Nairobi,53.41,62.88,563.8
+2021-05-23,Dry White Maize,Mombasa,60.0,70.98,511.2
+2021-05-23,Dry White Maize,Kisumu,49.58,61.08,608.4
+2021-05-23,Dry White Maize,Nakuru,49.4,57.58,635.1
+2021-05-23,Dry White Maize,Eldoret,44.45,54.42,653.7
+2021-05-23,Rosecoco Beans,Nairobi,98.48,114.87,1059.8
+2021-05-23,Rosecoco Beans,Mombasa,105.78,133.51,959.4
+2021-05-23,Rosecoco Beans,Kisumu,101.03,119.73,1105.3
+2021-05-23,Rosecoco Beans,Nakuru,90.81,112.57,1229.3
+2021-05-23,Rosecoco Beans,Eldoret,87.53,109.43,1280.8
+2021-05-23,Irish Potatoes,Nairobi,38.92,47.48,400.3
+2021-05-23,Irish Potatoes,Mombasa,40.98,49.38,407.7
+2021-05-23,Irish Potatoes,Kisumu,38.47,46.91,396.5
+2021-05-23,Irish Potatoes,Nakuru,37.02,47.04,508.9
+2021-05-23,Irish Potatoes,Eldoret,35.21,41.77,495.9
+2021-05-23,Tomatoes,Nairobi,67.79,81.86,743.0
+2021-05-23,Tomatoes,Mombasa,65.9,80.96,701.9
+2021-05-23,Tomatoes,Kisumu,67.49,82.75,694.4
+2021-05-23,Tomatoes,Nakuru,60.2,73.04,775.4
+2021-05-23,Tomatoes,Eldoret,53.13,64.6,831.9
+2021-06-06,Dry White Maize,Nairobi,50.0,60.81,549.6
+2021-06-06,Dry White Maize,Mombasa,51.43,61.62,565.1
+2021-06-06,Dry White Maize,Kisumu,49.32,58.59,600.9
+2021-06-06,Dry White Maize,Nakuru,45.25,52.94,615.9
+2021-06-06,Dry White Maize,Eldoret,46.44,57.46,636.6
+2021-06-06,Rosecoco Beans,Nairobi,98.49,115.41,1018.9
+2021-06-06,Rosecoco Beans,Mombasa,104.05,123.2,1021.5
+2021-06-06,Rosecoco Beans,Kisumu,95.17,113.85,1143.0
+2021-06-06,Rosecoco Beans,Nakuru,88.86,106.0,1171.1
+2021-06-06,Rosecoco Beans,Eldoret,80.73,103.32,1165.0
+2021-06-06,Irish Potatoes,Nairobi,40.18,51.01,379.3
+2021-06-06,Irish Potatoes,Mombasa,45.33,57.06,403.1
+2021-06-06,Irish Potatoes,Kisumu,39.72,48.01,411.3
+2021-06-06,Irish Potatoes,Nakuru,32.04,38.98,457.6
+2021-06-06,Irish Potatoes,Eldoret,29.29,34.5,496.0
+2021-06-06,Tomatoes,Nairobi,60.99,76.23,698.6
+2021-06-06,Tomatoes,Mombasa,62.2,78.02,648.6
+2021-06-06,Tomatoes,Kisumu,62.21,75.61,657.9
+2021-06-06,Tomatoes,Nakuru,58.33,68.98,740.9
+2021-06-06,Tomatoes,Eldoret,55.91,66.26,754.0
+2021-06-20,Dry White Maize,Nairobi,47.92,57.74,583.3
+2021-06-20,Dry White Maize,Mombasa,53.13,67.65,528.4
+2021-06-20,Dry White Maize,Kisumu,54.08,68.15,591.6
+2021-06-20,Dry White Maize,Nakuru,44.33,55.07,664.7
+2021-06-20,Dry White Maize,Eldoret,40.26,49.3,696.4
+2021-06-20,Rosecoco Beans,Nairobi,95.79,120.14,1091.5
+2021-06-20,Rosecoco Beans,Mombasa,103.87,132.36,1009.7
+2021-06-20,Rosecoco Beans,Kisumu,91.41,112.65,1154.7
+2021-06-20,Rosecoco Beans,Nakuru,81.63,104.29,1175.0
+2021-06-20,Rosecoco Beans,Eldoret,83.33,102.01,1295.3
+2021-06-20,Irish Potatoes,Nairobi,39.36,48.35,441.9
+2021-06-20,Irish Potatoes,Mombasa,34.69,40.63,420.9
+2021-06-20,Irish Potatoes,Kisumu,40.96,47.67,464.4
+2021-06-20,Irish Potatoes,Nakuru,33.43,39.53,446.5
+2021-06-20,Irish Potatoes,Eldoret,40.98,48.93,532.6
+2021-06-20,Tomatoes,Nairobi,62.45,72.97,729.5
+2021-06-20,Tomatoes,Mombasa,70.84,83.64,655.7
+2021-06-20,Tomatoes,Kisumu,62.98,74.24,682.1
+2021-06-20,Tomatoes,Nakuru,59.75,72.74,789.8
+2021-06-20,Tomatoes,Eldoret,63.36,80.08,831.3
+2021-07-04,Dry White Maize,Nairobi,51.13,61.96,586.3
+2021-07-04,Dry White Maize,Mombasa,52.6,64.83,502.8
+2021-07-04,Dry White Maize,Kisumu,51.62,62.99,573.3
+2021-07-04,Dry White Maize,Nakuru,43.91,50.97,616.2
+2021-07-04,Dry White Maize,Eldoret,43.37,52.39,675.2
+2021-07-04,Rosecoco Beans,Nairobi,96.34,122.28,1051.4
+2021-07-04,Rosecoco Beans,Mombasa,103.77,127.55,994.9
+2021-07-04,Rosecoco Beans,Kisumu,92.18,116.67,1093.0
+2021-07-04,Rosecoco Beans,Nakuru,80.81,100.64,1225.4
+2021-07-04,Rosecoco Beans,Eldoret,80.31,100.97,1306.2
+2021-07-04,Irish Potatoes,Nairobi,38.48,48.79,448.8
+2021-07-04,Irish Potatoes,Mombasa,39.5,50.14,368.8
+2021-07-04,Irish Potatoes,Kisumu,38.0,45.87,476.7
+2021-07-04,Irish Potatoes,Nakuru,35.69,45.13,471.3
+2021-07-04,Irish Potatoes,Eldoret,31.31,37.42,541.7
+2021-07-04,Tomatoes,Nairobi,65.86,82.11,662.4
+2021-07-04,Tomatoes,Mombasa,64.93,83.05,677.1
+2021-07-04,Tomatoes,Kisumu,44.19,51.67,673.9
+2021-07-04,Tomatoes,Nakuru,59.59,71.46,797.4
+2021-07-04,Tomatoes,Eldoret,47.97,58.56,806.9
+2021-07-18,Dry White Maize,Nairobi,48.06,59.75,574.2
+2021-07-18,Dry White Maize,Mombasa,52.36,65.42,506.3
+2021-07-18,Dry White Maize,Kisumu,49.12,57.04,564.5
+2021-07-18,Dry White Maize,Nakuru,47.92,57.47,682.5
+2021-07-18,Dry White Maize,Eldoret,41.78,48.81,632.1
+2021-07-18,Rosecoco Beans,Nairobi,92.11,117.35,1079.0
+2021-07-18,Rosecoco Beans,Mombasa,103.93,131.05,1060.8
+2021-07-18,Rosecoco Beans,Kisumu,91.68,107.45,1122.7
+2021-07-18,Rosecoco Beans,Nakuru,83.15,100.35,1248.5
+2021-07-18,Rosecoco Beans,Eldoret,84.79,105.25,1290.5
+2021-07-18,Irish Potatoes,Nairobi,37.73,44.75,451.8
+2021-07-18,Irish Potatoes,Mombasa,43.27,51.32,411.4
+2021-07-18,Irish Potatoes,Kisumu,32.88,41.34,387.2
+2021-07-18,Irish Potatoes,Nakuru,28.77,36.47,441.8
+2021-07-18,Irish Potatoes,Eldoret,28.43,33.16,516.3
+2021-07-18,Tomatoes,Nairobi,65.71,82.27,687.2
+2021-07-18,Tomatoes,Mombasa,65.94,78.38,630.3
+2021-07-18,Tomatoes,Kisumu,60.2,76.98,722.9
+2021-07-18,Tomatoes,Nakuru,50.11,62.15,782.7
+2021-07-18,Tomatoes,Eldoret,51.05,64.1,861.0
+2021-08-01,Dry White Maize,Nairobi,48.88,57.68,555.5
+2021-08-01,Dry White Maize,Mombasa,50.49,60.55,543.0
+2021-08-01,Dry White Maize,Kisumu,45.2,53.56,580.8
+2021-08-01,Dry White Maize,Nakuru,37.13,43.61,619.9
+2021-08-01,Dry White Maize,Eldoret,41.44,48.93,694.1
+2021-08-01,Rosecoco Beans,Nairobi,91.3,110.17,1100.8
+2021-08-01,Rosecoco Beans,Mombasa,98.73,124.18,1020.7
+2021-08-01,Rosecoco Beans,Kisumu,88.97,103.92,1094.4
+2021-08-01,Rosecoco Beans,Nakuru,83.74,103.16,1237.7
+2021-08-01,Rosecoco Beans,Eldoret,80.92,99.07,1265.2
+2021-08-01,Irish Potatoes,Nairobi,41.06,48.47,425.1
+2021-08-01,Irish Potatoes,Mombasa,41.52,53.05,391.4
+2021-08-01,Irish Potatoes,Kisumu,32.03,40.89,398.6
+2021-08-01,Irish Potatoes,Nakuru,29.75,36.78,453.4
+2021-08-01,Irish Potatoes,Eldoret,31.43,39.67,482.5
+2021-08-01,Tomatoes,Nairobi,52.23,64.4,688.8
+2021-08-01,Tomatoes,Mombasa,56.52,69.91,627.9
+2021-08-01,Tomatoes,Kisumu,55.2,70.58,745.6
+2021-08-01,Tomatoes,Nakuru,50.59,64.13,807.2
+2021-08-01,Tomatoes,Eldoret,44.93,56.2,845.8
+2021-08-15,Dry White Maize,Nairobi,46.8,56.39,564.2
+2021-08-15,Dry White Maize,Mombasa,50.42,59.72,552.2
+2021-08-15,Dry White Maize,Kisumu,51.5,63.44,604.3
+2021-08-15,Dry White Maize,Nakuru,45.98,55.15,621.9
+2021-08-15,Dry White Maize,Eldoret,39.54,49.47,709.1
+2021-08-15,Rosecoco Beans,Nairobi,84.88,105.06,1074.9
+2021-08-15,Rosecoco Beans,Mombasa,99.03,124.94,1024.2
+2021-08-15,Rosecoco Beans,Kisumu,88.93,108.91,1137.1
+2021-08-15,Rosecoco Beans,Nakuru,86.14,102.49,1188.2
+2021-08-15,Rosecoco Beans,Eldoret,77.16,95.14,1222.5
+2021-08-15,Irish Potatoes,Nairobi,31.58,38.31,446.5
+2021-08-15,Irish Potatoes,Mombasa,42.79,50.0,404.1
+2021-08-15,Irish Potatoes,Kisumu,34.22,40.28,481.0
+2021-08-15,Irish Potatoes,Nakuru,30.09,37.04,491.3
+2021-08-15,Irish Potatoes,Eldoret,31.91,37.92,439.3
+2021-08-15,Tomatoes,Nairobi,61.23,73.32,708.4
+2021-08-15,Tomatoes,Mombasa,58.33,68.9,620.7
+2021-08-15,Tomatoes,Kisumu,53.14,64.5,730.5
+2021-08-15,Tomatoes,Nakuru,46.1,57.8,748.0
+2021-08-15,Tomatoes,Eldoret,56.71,68.49,838.8
+2021-08-29,Dry White Maize,Nairobi,48.3,58.96,599.6
+2021-08-29,Dry White Maize,Mombasa,49.98,62.89,485.2
+2021-08-29,Dry White Maize,Kisumu,45.64,55.03,582.5
+2021-08-29,Dry White Maize,Nakuru,44.17,56.12,598.1
+2021-08-29,Dry White Maize,Eldoret,38.46,47.97,656.9
+2021-08-29,Rosecoco Beans,Nairobi,92.25,112.03,1119.2
+2021-08-29,Rosecoco Beans,Mombasa,96.11,112.32,1046.8
+2021-08-29,Rosecoco Beans,Kisumu,91.74,108.12,1143.2
+2021-08-29,Rosecoco Beans,Nakuru,82.38,100.51,1217.2
+2021-08-29,Rosecoco Beans,Eldoret,77.99,99.13,1232.2
+2021-08-29,Irish Potatoes,Nairobi,40.93,49.31,399.4
+2021-08-29,Irish Potatoes,Mombasa,30.82,37.93,404.6
+2021-08-29,Irish Potatoes,Kisumu,31.04,39.44,445.8
+2021-08-29,Irish Potatoes,Nakuru,25.74,30.46,504.4
+2021-08-29,Irish Potatoes,Eldoret,25.12,31.89,509.0
+2021-08-29,Tomatoes,Nairobi,52.9,64.47,650.4
+2021-08-29,Tomatoes,Mombasa,55.3,68.47,599.9
+2021-08-29,Tomatoes,Kisumu,58.65,69.74,684.1
+2021-08-29,Tomatoes,Nakuru,55.44,68.51,777.8
+2021-08-29,Tomatoes,Eldoret,41.95,51.91,758.5
+2021-09-12,Dry White Maize,Nairobi,46.56,57.81,604.4
+2021-09-12,Dry White Maize,Mombasa,50.1,63.84,576.4
+2021-09-12,Dry White Maize,Kisumu,45.5,56.99,584.3
+2021-09-12,Dry White Maize,Nakuru,37.93,45.81,585.6
+2021-09-12,Dry White Maize,Eldoret,34.79,42.52,633.4
+2021-09-12,Rosecoco Beans,Nairobi,93.52,117.79,1114.9
+2021-09-12,Rosecoco Beans,Mombasa,98.87,126.17,1043.3
+2021-09-12,Rosecoco Beans,Kisumu,88.06,105.4,1092.9
+2021-09-12,Rosecoco Beans,Nakuru,77.15,96.23,1245.1
+2021-09-12,Rosecoco Beans,Eldoret,81.88,102.61,1289.3
+2021-09-12,Irish Potatoes,Nairobi,31.46,39.32,442.4
+2021-09-12,Irish Potatoes,Mombasa,38.0,45.48,388.9
+2021-09-12,Irish Potatoes,Kisumu,37.32,43.3,436.7
+2021-09-12,Irish Potatoes,Nakuru,32.96,40.31,498.4
+2021-09-12,Irish Potatoes,Eldoret,23.96,28.28,459.8
+2021-09-12,Tomatoes,Nairobi,48.31,57.19,718.9
+2021-09-12,Tomatoes,Mombasa,61.93,75.19,709.4
+2021-09-12,Tomatoes,Kisumu,52.64,61.43,688.2
+2021-09-12,Tomatoes,Nakuru,49.91,59.45,812.1
+2021-09-12,Tomatoes,Eldoret,48.21,59.55,782.3
+2021-09-26,Dry White Maize,Nairobi,43.28,51.07,528.9
+2021-09-26,Dry White Maize,Mombasa,49.66,59.25,563.9
+2021-09-26,Dry White Maize,Kisumu,43.56,53.03,621.6
+2021-09-26,Dry White Maize,Nakuru,40.88,47.72,626.1
+2021-09-26,Dry White Maize,Eldoret,39.45,48.52,663.1
+2021-09-26,Rosecoco Beans,Nairobi,94.05,114.99,1084.7
+2021-09-26,Rosecoco Beans,Mombasa,103.23,131.97,1019.7
+2021-09-26,Rosecoco Beans,Kisumu,90.42,110.02,1048.2
+2021-09-26,Rosecoco Beans,Nakuru,80.85,97.38,1239.9
+2021-09-26,Rosecoco Beans,Eldoret,87.27,109.79,1192.7
+2021-09-26,Irish Potatoes,Nairobi,36.88,44.46,412.5
+2021-09-26,Irish Potatoes,Mombasa,37.84,45.39,411.7
+2021-09-26,Irish Potatoes,Kisumu,34.19,42.53,460.7
+2021-09-26,Irish Potatoes,Nakuru,27.27,32.09,416.7
+2021-09-26,Irish Potatoes,Eldoret,21.59,25.77,463.9
+2021-09-26,Tomatoes,Nairobi,50.64,60.98,633.4
+2021-09-26,Tomatoes,Mombasa,52.52,63.92,613.1
+2021-09-26,Tomatoes,Kisumu,48.97,62.6,715.9
+2021-09-26,Tomatoes,Nakuru,54.66,63.51,751.5
+2021-09-26,Tomatoes,Eldoret,43.47,54.64,807.1
+2021-10-10,Dry White Maize,Nairobi,46.03,56.75,600.4
+2021-10-10,Dry White Maize,Mombasa,47.96,56.1,560.0
+2021-10-10,Dry White Maize,Kisumu,40.57,51.59,618.6
+2021-10-10,Dry White Maize,Nakuru,46.71,59.26,633.4
+2021-10-10,Dry White Maize,Eldoret,39.6,46.86,641.8
+2021-10-10,Rosecoco Beans,Nairobi,95.67,117.54,1114.2
+2021-10-10,Rosecoco Beans,Mombasa,102.24,120.17,990.0
+2021-10-10,Rosecoco Beans,Kisumu,91.38,113.38,1093.3
+2021-10-10,Rosecoco Beans,Nakuru,77.53,91.5,1194.3
+2021-10-10,Rosecoco Beans,Eldoret,77.99,96.67,1271.6
+2021-10-10,Irish Potatoes,Nairobi,32.86,41.09,449.2
+2021-10-10,Irish Potatoes,Mombasa,34.59,41.93,390.8
+2021-10-10,Irish Potatoes,Kisumu,31.2,39.67,423.9
+2021-10-10,Irish Potatoes,Nakuru,33.17,39.35,449.3
+2021-10-10,Irish Potatoes,Eldoret,26.96,34.18,534.1
+2021-10-10,Tomatoes,Nairobi,55.49,67.93,697.0
+2021-10-10,Tomatoes,Mombasa,57.63,71.63,630.0
+2021-10-10,Tomatoes,Kisumu,59.19,74.1,655.8
+2021-10-10,Tomatoes,Nakuru,41.97,50.58,740.5
+2021-10-10,Tomatoes,Eldoret,43.31,52.22,752.1
+2021-10-24,Dry White Maize,Nairobi,45.98,58.06,541.4
+2021-10-24,Dry White Maize,Mombasa,52.14,61.21,515.8
+2021-10-24,Dry White Maize,Kisumu,47.41,59.21,595.0
+2021-10-24,Dry White Maize,Nakuru,46.3,54.35,619.2
+2021-10-24,Dry White Maize,Eldoret,37.18,47.39,710.1
+2021-10-24,Rosecoco Beans,Nairobi,94.5,110.32,1084.9
+2021-10-24,Rosecoco Beans,Mombasa,95.88,122.49,1005.0
+2021-10-24,Rosecoco Beans,Kisumu,90.63,112.52,1143.5
+2021-10-24,Rosecoco Beans,Nakuru,85.18,104.96,1178.0
+2021-10-24,Rosecoco Beans,Eldoret,80.87,99.03,1296.3
+2021-10-24,Irish Potatoes,Nairobi,31.7,40.36,432.7
+2021-10-24,Irish Potatoes,Mombasa,38.08,46.26,371.6
+2021-10-24,Irish Potatoes,Kisumu,30.87,38.27,431.1
+2021-10-24,Irish Potatoes,Nakuru,30.93,38.1,434.4
+2021-10-24,Irish Potatoes,Eldoret,24.24,28.48,585.2
+2021-10-24,Tomatoes,Nairobi,61.87,75.32,684.8
+2021-10-24,Tomatoes,Mombasa,61.53,76.57,612.0
+2021-10-24,Tomatoes,Kisumu,43.96,52.75,765.0
+2021-10-24,Tomatoes,Nakuru,49.67,61.98,747.7
+2021-10-24,Tomatoes,Eldoret,48.4,56.45,756.7
+2021-11-07,Dry White Maize,Nairobi,50.07,61.01,557.3
+2021-11-07,Dry White Maize,Mombasa,46.96,58.19,590.1
+2021-11-07,Dry White Maize,Kisumu,51.97,63.7,513.2
+2021-11-07,Dry White Maize,Nakuru,41.51,53.08,676.8
+2021-11-07,Dry White Maize,Eldoret,41.57,50.85,636.8
+2021-11-07,Rosecoco Beans,Nairobi,95.25,112.72,1131.0
+2021-11-07,Rosecoco Beans,Mombasa,104.67,123.06,994.3
+2021-11-07,Rosecoco Beans,Kisumu,93.34,117.29,1078.1
+2021-11-07,Rosecoco Beans,Nakuru,88.26,107.23,1174.6
+2021-11-07,Rosecoco Beans,Eldoret,82.58,102.69,1280.6
+2021-11-07,Irish Potatoes,Nairobi,34.1,40.45,444.8
+2021-11-07,Irish Potatoes,Mombasa,37.16,43.15,352.9
+2021-11-07,Irish Potatoes,Kisumu,32.78,40.69,402.3
+2021-11-07,Irish Potatoes,Nakuru,32.23,41.06,477.5
+2021-11-07,Irish Potatoes,Eldoret,23.28,29.59,525.5
+2021-11-07,Tomatoes,Nairobi,66.44,78.5,731.8
+2021-11-07,Tomatoes,Mombasa,72.6,89.88,670.1
+2021-11-07,Tomatoes,Kisumu,44.69,55.2,661.9
+2021-11-07,Tomatoes,Nakuru,48.78,57.99,770.4
+2021-11-07,Tomatoes,Eldoret,40.48,51.59,803.3
+2021-11-21,Dry White Maize,Nairobi,48.94,60.83,547.6
+2021-11-21,Dry White Maize,Mombasa,54.93,68.85,493.5
+2021-11-21,Dry White Maize,Kisumu,51.2,61.08,555.6
+2021-11-21,Dry White Maize,Nakuru,43.36,50.92,614.7
+2021-11-21,Dry White Maize,Eldoret,45.2,56.06,683.9
+2021-11-21,Rosecoco Beans,Nairobi,97.4,119.68,1085.3
+2021-11-21,Rosecoco Beans,Mombasa,102.74,128.37,1007.3
+2021-11-21,Rosecoco Beans,Kisumu,95.62,116.48,1099.4
+2021-11-21,Rosecoco Beans,Nakuru,85.48,105.02,1187.5
+2021-11-21,Rosecoco Beans,Eldoret,84.34,107.03,1273.0
+2021-11-21,Irish Potatoes,Nairobi,36.57,45.99,410.2
+2021-11-21,Irish Potatoes,Mombasa,42.78,52.38,406.5
+2021-11-21,Irish Potatoes,Kisumu,36.28,44.34,409.1
+2021-11-21,Irish Potatoes,Nakuru,27.36,34.33,454.6
+2021-11-21,Irish Potatoes,Eldoret,34.12,43.53,535.3
+2021-11-21,Tomatoes,Nairobi,60.75,74.84,674.4
+2021-11-21,Tomatoes,Mombasa,65.2,81.9,677.4
+2021-11-21,Tomatoes,Kisumu,58.34,69.12,716.9
+2021-11-21,Tomatoes,Nakuru,54.82,69.19,798.7
+2021-11-21,Tomatoes,Eldoret,61.58,75.17,818.3
+2021-12-05,Dry White Maize,Nairobi,49.8,60.3,599.9
+2021-12-05,Dry White Maize,Mombasa,55.49,66.37,535.6
+2021-12-05,Dry White Maize,Kisumu,53.17,66.67,576.2
+2021-12-05,Dry White Maize,Nakuru,44.73,54.98,610.9
+2021-12-05,Dry White Maize,Eldoret,43.11,55.11,632.3
+2021-12-05,Rosecoco Beans,Nairobi,98.02,116.17,1115.6
+2021-12-05,Rosecoco Beans,Mombasa,111.33,132.31,1050.2
+2021-12-05,Rosecoco Beans,Kisumu,98.15,123.66,1141.1
+2021-12-05,Rosecoco Beans,Nakuru,93.17,110.49,1202.0
+2021-12-05,Rosecoco Beans,Eldoret,84.54,104.38,1278.8
+2021-12-05,Irish Potatoes,Nairobi,39.92,48.14,438.9
+2021-12-05,Irish Potatoes,Mombasa,43.09,50.41,384.5
+2021-12-05,Irish Potatoes,Kisumu,36.44,45.31,472.7
+2021-12-05,Irish Potatoes,Nakuru,32.23,40.22,476.2
+2021-12-05,Irish Potatoes,Eldoret,36.92,43.68,498.6
+2021-12-05,Tomatoes,Nairobi,56.34,70.9,717.3
+2021-12-05,Tomatoes,Mombasa,61.53,72.51,623.7
+2021-12-05,Tomatoes,Kisumu,63.86,74.28,704.4
+2021-12-05,Tomatoes,Nakuru,52.69,61.91,758.7
+2021-12-05,Tomatoes,Eldoret,56.02,65.43,824.1
+2021-12-19,Dry White Maize,Nairobi,52.03,62.44,549.5
+2021-12-19,Dry White Maize,Mombasa,56.45,67.01,595.5
+2021-12-19,Dry White Maize,Kisumu,54.41,69.44,590.0
+2021-12-19,Dry White Maize,Nakuru,46.97,59.7,648.1
+2021-12-19,Dry White Maize,Eldoret,47.56,56.92,709.9
+2021-12-19,Rosecoco Beans,Nairobi,103.96,127.19,1054.4
+2021-12-19,Rosecoco Beans,Mombasa,107.67,132.02,960.7
+2021-12-19,Rosecoco Beans,Kisumu,94.77,111.88,1077.7
+2021-12-19,Rosecoco Beans,Nakuru,94.35,113.35,1202.9
+2021-12-19,Rosecoco Beans,Eldoret,87.29,106.83,1188.1
+2021-12-19,Irish Potatoes,Nairobi,34.34,41.8,395.9
+2021-12-19,Irish Potatoes,Mombasa,42.62,52.07,404.8
+2021-12-19,Irish Potatoes,Kisumu,39.36,47.45,454.1
+2021-12-19,Irish Potatoes,Nakuru,35.2,43.9,468.9
+2021-12-19,Irish Potatoes,Eldoret,38.76,46.12,492.5
+2021-12-19,Tomatoes,Nairobi,58.16,68.74,656.1
+2021-12-19,Tomatoes,Mombasa,76.02,92.76,638.2
+2021-12-19,Tomatoes,Kisumu,60.99,77.64,737.2
+2021-12-19,Tomatoes,Nakuru,62.83,75.18,728.6
+2021-12-19,Tomatoes,Eldoret,61.12,73.88,743.3
+2022-01-02,Dry White Maize,Nairobi,54.94,64.25,583.5
+2022-01-02,Dry White Maize,Mombasa,58.28,68.76,464.1
+2022-01-02,Dry White Maize,Kisumu,57.63,70.68,605.7
+2022-01-02,Dry White Maize,Nakuru,44.49,56.75,641.0
+2022-01-02,Dry White Maize,Eldoret,44.82,55.92,683.1
+2022-01-02,Rosecoco Beans,Nairobi,101.61,130.04,1090.3
+2022-01-02,Rosecoco Beans,Mombasa,115.42,139.5,987.8
+2022-01-02,Rosecoco Beans,Kisumu,97.34,121.63,1073.6
+2022-01-02,Rosecoco Beans,Nakuru,93.06,116.32,1167.2
+2022-01-02,Rosecoco Beans,Eldoret,90.23,114.96,1315.8
+2022-01-02,Irish Potatoes,Nairobi,44.59,54.55,373.2
+2022-01-02,Irish Potatoes,Mombasa,40.93,52.22,375.8
+2022-01-02,Irish Potatoes,Kisumu,37.36,45.68,386.0
+2022-01-02,Irish Potatoes,Nakuru,37.47,47.24,490.4
+2022-01-02,Irish Potatoes,Eldoret,27.7,33.54,493.6
+2022-01-02,Tomatoes,Nairobi,63.37,74.37,705.7
+2022-01-02,Tomatoes,Mombasa,73.87,90.47,631.2
+2022-01-02,Tomatoes,Kisumu,64.87,77.58,690.9
+2022-01-02,Tomatoes,Nakuru,58.75,73.35,786.0
+2022-01-02,Tomatoes,Eldoret,54.21,64.87,791.2
+2022-01-16,Dry White Maize,Nairobi,60.44,76.1,553.9
+2022-01-16,Dry White Maize,Mombasa,63.61,78.5,543.1
+2022-01-16,Dry White Maize,Kisumu,53.23,65.68,590.3
+2022-01-16,Dry White Maize,Nakuru,50.21,58.27,663.0
+2022-01-16,Dry White Maize,Eldoret,50.43,60.64,654.4
+2022-01-16,Rosecoco Beans,Nairobi,110.29,129.06,1106.5
+2022-01-16,Rosecoco Beans,Mombasa,113.01,132.77,1016.3
+2022-01-16,Rosecoco Beans,Kisumu,102.9,127.47,1119.0
+2022-01-16,Rosecoco Beans,Nakuru,96.92,115.91,1242.5
+2022-01-16,Rosecoco Beans,Eldoret,90.81,114.18,1274.9
+2022-01-16,Irish Potatoes,Nairobi,46.33,58.41,448.9
+2022-01-16,Irish Potatoes,Mombasa,48.01,58.19,425.6
+2022-01-16,Irish Potatoes,Kisumu,38.26,45.29,488.1
+2022-01-16,Irish Potatoes,Nakuru,39.58,47.79,486.7
+2022-01-16,Irish Potatoes,Eldoret,37.38,44.08,435.5
+2022-01-16,Tomatoes,Nairobi,71.04,88.08,718.2
+2022-01-16,Tomatoes,Mombasa,73.41,90.0,674.1
+2022-01-16,Tomatoes,Kisumu,69.7,83.57,660.7
+2022-01-16,Tomatoes,Nakuru,63.24,77.17,704.2
+2022-01-16,Tomatoes,Eldoret,67.53,81.49,773.3
+2022-01-30,Dry White Maize,Nairobi,59.86,69.59,580.5
+2022-01-30,Dry White Maize,Mombasa,64.35,80.57,565.0
+2022-01-30,Dry White Maize,Kisumu,57.64,69.23,633.3
+2022-01-30,Dry White Maize,Nakuru,57.06,69.16,631.1
+2022-01-30,Dry White Maize,Eldoret,50.16,62.77,700.2
+2022-01-30,Rosecoco Beans,Nairobi,110.15,134.53,1103.0
+2022-01-30,Rosecoco Beans,Mombasa,117.29,148.22,1069.0
+2022-01-30,Rosecoco Beans,Kisumu,109.23,137.46,1116.8
+2022-01-30,Rosecoco Beans,Nakuru,100.32,126.12,1257.3
+2022-01-30,Rosecoco Beans,Eldoret,93.77,110.81,1232.9
+2022-01-30,Irish Potatoes,Nairobi,49.9,61.68,426.7
+2022-01-30,Irish Potatoes,Mombasa,48.61,56.61,417.6
+2022-01-30,Irish Potatoes,Kisumu,51.81,62.75,437.0
+2022-01-30,Irish Potatoes,Nakuru,40.07,46.73,470.0
+2022-01-30,Irish Potatoes,Eldoret,37.19,45.97,514.1
+2022-01-30,Tomatoes,Nairobi,72.68,88.49,712.7
+2022-01-30,Tomatoes,Mombasa,70.27,84.08,640.2
+2022-01-30,Tomatoes,Kisumu,69.83,83.94,730.0
+2022-01-30,Tomatoes,Nakuru,61.66,71.88,778.9
+2022-01-30,Tomatoes,Eldoret,63.95,79.9,802.5
+2022-02-13,Dry White Maize,Nairobi,61.26,77.74,604.4
+2022-02-13,Dry White Maize,Mombasa,65.69,83.68,547.1
+2022-02-13,Dry White Maize,Kisumu,57.56,67.44,607.6
+2022-02-13,Dry White Maize,Nakuru,57.76,72.98,641.6
+2022-02-13,Dry White Maize,Eldoret,50.42,60.67,709.7
+2022-02-13,Rosecoco Beans,Nairobi,113.18,136.34,1049.5
+2022-02-13,Rosecoco Beans,Mombasa,118.63,143.08,1001.2
+2022-02-13,Rosecoco Beans,Kisumu,110.6,138.15,1107.3
+2022-02-13,Rosecoco Beans,Nakuru,103.95,131.96,1240.1
+2022-02-13,Rosecoco Beans,Eldoret,95.97,119.44,1250.6
+2022-02-13,Irish Potatoes,Nairobi,48.47,59.4,423.2
+2022-02-13,Irish Potatoes,Mombasa,47.31,60.5,442.0
+2022-02-13,Irish Potatoes,Kisumu,47.65,55.52,486.9
+2022-02-13,Irish Potatoes,Nakuru,44.31,52.74,514.1
+2022-02-13,Irish Potatoes,Eldoret,45.77,58.07,459.0
+2022-02-13,Tomatoes,Nairobi,84.2,102.2,675.8
+2022-02-13,Tomatoes,Mombasa,77.32,90.32,578.3
+2022-02-13,Tomatoes,Kisumu,63.71,77.76,739.7
+2022-02-13,Tomatoes,Nakuru,73.61,91.54,771.5
+2022-02-13,Tomatoes,Eldoret,65.91,80.93,806.6
+2022-02-27,Dry White Maize,Nairobi,63.13,78.84,527.1
+2022-02-27,Dry White Maize,Mombasa,62.89,79.52,563.1
+2022-02-27,Dry White Maize,Kisumu,61.89,77.37,585.0
+2022-02-27,Dry White Maize,Nakuru,52.76,63.74,673.0
+2022-02-27,Dry White Maize,Eldoret,53.59,63.19,685.6
+2022-02-27,Rosecoco Beans,Nairobi,115.67,146.38,1131.1
+2022-02-27,Rosecoco Beans,Mombasa,122.91,153.01,985.9
+2022-02-27,Rosecoco Beans,Kisumu,109.22,129.58,1113.6
+2022-02-27,Rosecoco Beans,Nakuru,102.31,120.78,1176.0
+2022-02-27,Rosecoco Beans,Eldoret,101.1,117.75,1272.9
+2022-02-27,Irish Potatoes,Nairobi,52.89,67.24,478.5
+2022-02-27,Irish Potatoes,Mombasa,51.02,63.12,454.4
+2022-02-27,Irish Potatoes,Kisumu,47.66,58.34,497.0
+2022-02-27,Irish Potatoes,Nakuru,47.32,58.33,479.0
+2022-02-27,Irish Potatoes,Eldoret,41.74,51.95,509.2
+2022-02-27,Tomatoes,Nairobi,70.14,84.8,671.1
+2022-02-27,Tomatoes,Mombasa,78.58,91.69,625.7
+2022-02-27,Tomatoes,Kisumu,78.39,93.0,654.7
+2022-02-27,Tomatoes,Nakuru,72.47,92.51,761.9
+2022-02-27,Tomatoes,Eldoret,54.93,68.85,780.6
+2022-03-13,Dry White Maize,Nairobi,63.54,79.39,557.5
+2022-03-13,Dry White Maize,Mombasa,64.54,81.6,565.2
+2022-03-13,Dry White Maize,Kisumu,59.54,74.9,559.9
+2022-03-13,Dry White Maize,Nakuru,57.54,70.76,661.6
+2022-03-13,Dry White Maize,Eldoret,56.43,66.51,619.8
+2022-03-13,Rosecoco Beans,Nairobi,117.29,141.24,1133.7
+2022-03-13,Rosecoco Beans,Mombasa,125.22,147.98,1010.2
+2022-03-13,Rosecoco Beans,Kisumu,115.85,137.01,1172.5
+2022-03-13,Rosecoco Beans,Nakuru,100.46,124.34,1215.7
+2022-03-13,Rosecoco Beans,Eldoret,102.56,121.16,1269.0
+2022-03-13,Irish Potatoes,Nairobi,46.59,54.43,453.9
+2022-03-13,Irish Potatoes,Mombasa,55.21,70.07,411.6
+2022-03-13,Irish Potatoes,Kisumu,50.3,61.53,438.6
+2022-03-13,Irish Potatoes,Nakuru,44.63,55.0,424.8
+2022-03-13,Irish Potatoes,Eldoret,43.33,54.56,504.3
+2022-03-13,Tomatoes,Nairobi,79.36,92.47,642.7
+2022-03-13,Tomatoes,Mombasa,83.52,98.31,655.4
+2022-03-13,Tomatoes,Kisumu,76.29,97.34,702.3
+2022-03-13,Tomatoes,Nakuru,73.51,91.77,762.2
+2022-03-13,Tomatoes,Eldoret,65.05,77.04,840.0
+2022-03-27,Dry White Maize,Nairobi,61.11,74.15,576.2
+2022-03-27,Dry White Maize,Mombasa,69.42,81.81,558.7
+2022-03-27,Dry White Maize,Kisumu,66.21,81.79,604.1
+2022-03-27,Dry White Maize,Nakuru,61.43,72.02,677.4
+2022-03-27,Dry White Maize,Eldoret,54.96,69.27,701.0
+2022-03-27,Rosecoco Beans,Nairobi,122.43,142.37,1137.2
+2022-03-27,Rosecoco Beans,Mombasa,124.5,154.21,1025.3
+2022-03-27,Rosecoco Beans,Kisumu,116.11,140.05,1178.6
+2022-03-27,Rosecoco Beans,Nakuru,110.63,129.82,1175.7
+2022-03-27,Rosecoco Beans,Eldoret,103.01,120.75,1279.3
+2022-03-27,Irish Potatoes,Nairobi,53.91,66.52,420.8
+2022-03-27,Irish Potatoes,Mombasa,59.35,75.4,447.8
+2022-03-27,Irish Potatoes,Kisumu,53.2,62.85,416.3
+2022-03-27,Irish Potatoes,Nakuru,41.99,52.13,471.0
+2022-03-27,Irish Potatoes,Eldoret,47.44,56.75,536.0
+2022-03-27,Tomatoes,Nairobi,81.87,95.99,660.4
+2022-03-27,Tomatoes,Mombasa,90.63,115.28,620.7
+2022-03-27,Tomatoes,Kisumu,80.76,94.42,662.0
+2022-03-27,Tomatoes,Nakuru,83.16,97.95,766.9
+2022-03-27,Tomatoes,Eldoret,67.78,81.8,778.1
+2022-04-10,Dry White Maize,Nairobi,64.22,78.18,519.6
+2022-04-10,Dry White Maize,Mombasa,72.0,91.81,551.9
+2022-04-10,Dry White Maize,Kisumu,63.09,80.72,601.1
+2022-04-10,Dry White Maize,Nakuru,59.73,71.58,665.2
+2022-04-10,Dry White Maize,Eldoret,53.01,64.12,687.9
+2022-04-10,Rosecoco Beans,Nairobi,120.5,151.38,1059.7
+2022-04-10,Rosecoco Beans,Mombasa,126.18,152.71,999.3
+2022-04-10,Rosecoco Beans,Kisumu,112.99,138.29,1118.3
+2022-04-10,Rosecoco Beans,Nakuru,109.07,134.13,1186.1
+2022-04-10,Rosecoco Beans,Eldoret,100.17,124.53,1285.2
+2022-04-10,Irish Potatoes,Nairobi,51.42,61.1,381.8
+2022-04-10,Irish Potatoes,Mombasa,64.85,75.36,403.5
+2022-04-10,Irish Potatoes,Kisumu,42.56,54.07,414.1
+2022-04-10,Irish Potatoes,Nakuru,49.56,62.54,488.9
+2022-04-10,Irish Potatoes,Eldoret,49.06,58.64,458.8
+2022-04-10,Tomatoes,Nairobi,86.41,110.31,732.0
+2022-04-10,Tomatoes,Mombasa,88.64,111.63,631.2
+2022-04-10,Tomatoes,Kisumu,81.21,103.58,711.5
+2022-04-10,Tomatoes,Nakuru,72.17,83.95,738.0
+2022-04-10,Tomatoes,Eldoret,74.91,93.2,793.7
+2022-04-24,Dry White Maize,Nairobi,64.9,81.81,561.4
+2022-04-24,Dry White Maize,Mombasa,69.89,84.14,530.3
+2022-04-24,Dry White Maize,Kisumu,64.55,79.29,594.0
+2022-04-24,Dry White Maize,Nakuru,59.6,70.44,622.6
+2022-04-24,Dry White Maize,Eldoret,56.56,70.35,616.9
+2022-04-24,Rosecoco Beans,Nairobi,119.9,143.94,1115.1
+2022-04-24,Rosecoco Beans,Mombasa,129.38,154.53,972.5
+2022-04-24,Rosecoco Beans,Kisumu,120.82,140.62,1169.1
+2022-04-24,Rosecoco Beans,Nakuru,108.73,126.27,1177.3
+2022-04-24,Rosecoco Beans,Eldoret,106.46,134.68,1227.4
+2022-04-24,Irish Potatoes,Nairobi,45.84,58.23,409.7
+2022-04-24,Irish Potatoes,Mombasa,49.53,59.97,401.2
+2022-04-24,Irish Potatoes,Kisumu,55.13,67.4,508.4
+2022-04-24,Irish Potatoes,Nakuru,48.49,57.48,476.6
+2022-04-24,Irish Potatoes,Eldoret,43.41,51.31,485.7
+2022-04-24,Tomatoes,Nairobi,81.12,102.29,647.3
+2022-04-24,Tomatoes,Mombasa,88.18,105.6,612.0
+2022-04-24,Tomatoes,Kisumu,73.88,87.16,662.1
+2022-04-24,Tomatoes,Nakuru,75.76,89.65,725.1
+2022-04-24,Tomatoes,Eldoret,72.25,89.04,807.6
+2022-05-08,Dry White Maize,Nairobi,65.87,78.64,565.6
+2022-05-08,Dry White Maize,Mombasa,68.74,84.66,532.9
+2022-05-08,Dry White Maize,Kisumu,63.86,78.31,562.5
+2022-05-08,Dry White Maize,Nakuru,58.68,69.96,632.4
+2022-05-08,Dry White Maize,Eldoret,59.94,73.59,661.0
+2022-05-08,Rosecoco Beans,Nairobi,121.7,145.77,1076.8
+2022-05-08,Rosecoco Beans,Mombasa,129.62,155.91,1016.5
+2022-05-08,Rosecoco Beans,Kisumu,117.56,139.12,1147.3
+2022-05-08,Rosecoco Beans,Nakuru,109.3,139.56,1164.5
+2022-05-08,Rosecoco Beans,Eldoret,104.41,126.22,1253.7
+2022-05-08,Irish Potatoes,Nairobi,51.29,64.47,414.7
+2022-05-08,Irish Potatoes,Mombasa,56.98,68.71,434.1
+2022-05-08,Irish Potatoes,Kisumu,44.61,53.3,410.9
+2022-05-08,Irish Potatoes,Nakuru,48.64,61.59,506.0
+2022-05-08,Irish Potatoes,Eldoret,49.09,62.15,526.4
+2022-05-08,Tomatoes,Nairobi,83.38,104.41,644.8
+2022-05-08,Tomatoes,Mombasa,92.12,112.57,708.3
+2022-05-08,Tomatoes,Kisumu,78.08,99.29,662.7
+2022-05-08,Tomatoes,Nakuru,69.04,82.9,810.1
+2022-05-08,Tomatoes,Eldoret,64.86,78.59,845.4
+2022-05-22,Dry White Maize,Nairobi,68.73,82.92,538.6
+2022-05-22,Dry White Maize,Mombasa,70.42,82.32,575.5
+2022-05-22,Dry White Maize,Kisumu,65.65,80.07,622.7
+2022-05-22,Dry White Maize,Nakuru,59.35,75.05,622.6
+2022-05-22,Dry White Maize,Eldoret,50.21,62.95,643.6
+2022-05-22,Rosecoco Beans,Nairobi,122.94,147.24,1092.7
+2022-05-22,Rosecoco Beans,Mombasa,131.28,156.7,1010.7
+2022-05-22,Rosecoco Beans,Kisumu,117.66,139.02,1127.5
+2022-05-22,Rosecoco Beans,Nakuru,109.77,133.57,1189.8
+2022-05-22,Rosecoco Beans,Eldoret,104.74,129.67,1328.0
+2022-05-22,Irish Potatoes,Nairobi,51.88,63.72,440.5
+2022-05-22,Irish Potatoes,Mombasa,60.16,72.68,416.4
+2022-05-22,Irish Potatoes,Kisumu,54.0,63.48,388.8
+2022-05-22,Irish Potatoes,Nakuru,41.73,53.17,521.7
+2022-05-22,Irish Potatoes,Eldoret,40.71,49.7,532.4
+2022-05-22,Tomatoes,Nairobi,79.67,98.94,746.8
+2022-05-22,Tomatoes,Mombasa,80.69,100.78,613.2
+2022-05-22,Tomatoes,Kisumu,78.55,91.19,761.5
+2022-05-22,Tomatoes,Nakuru,74.84,88.24,746.1
+2022-05-22,Tomatoes,Eldoret,68.34,82.46,806.9
+2022-06-05,Dry White Maize,Nairobi,63.98,77.79,574.5
+2022-06-05,Dry White Maize,Mombasa,65.89,80.11,485.5
+2022-06-05,Dry White Maize,Kisumu,66.74,84.77,613.2
+2022-06-05,Dry White Maize,Nakuru,62.25,73.7,614.3
+2022-06-05,Dry White Maize,Eldoret,55.04,70.43,689.7
+2022-06-05,Rosecoco Beans,Nairobi,117.48,142.99,1089.7
+2022-06-05,Rosecoco Beans,Mombasa,129.76,152.95,1026.1
+2022-06-05,Rosecoco Beans,Kisumu,114.49,137.21,1125.7
+2022-06-05,Rosecoco Beans,Nakuru,113.26,136.55,1220.7
+2022-06-05,Rosecoco Beans,Eldoret,107.39,130.12,1255.6
+2022-06-05,Irish Potatoes,Nairobi,48.94,61.87,430.2
+2022-06-05,Irish Potatoes,Mombasa,57.86,68.99,388.4
+2022-06-05,Irish Potatoes,Kisumu,47.77,55.81,431.7
+2022-06-05,Irish Potatoes,Nakuru,42.8,53.31,492.9
+2022-06-05,Irish Potatoes,Eldoret,46.01,57.07,473.5
+2022-06-05,Tomatoes,Nairobi,78.89,92.39,742.1
+2022-06-05,Tomatoes,Mombasa,87.77,109.75,627.0
+2022-06-05,Tomatoes,Kisumu,79.37,96.06,729.8
+2022-06-05,Tomatoes,Nakuru,64.7,76.3,773.0
+2022-06-05,Tomatoes,Eldoret,67.23,83.58,773.5
+2022-06-19,Dry White Maize,Nairobi,64.28,80.61,574.1
+2022-06-19,Dry White Maize,Mombasa,67.95,84.27,528.8
+2022-06-19,Dry White Maize,Kisumu,61.09,78.1,570.5
+2022-06-19,Dry White Maize,Nakuru,61.72,77.05,619.8
+2022-06-19,Dry White Maize,Eldoret,54.9,66.71,682.3
+2022-06-19,Rosecoco Beans,Nairobi,125.28,147.03,1133.7
+2022-06-19,Rosecoco Beans,Mombasa,132.75,162.28,1012.1
+2022-06-19,Rosecoco Beans,Kisumu,121.53,153.12,1118.4
+2022-06-19,Rosecoco Beans,Nakuru,111.41,142.2,1236.0
+2022-06-19,Rosecoco Beans,Eldoret,106.26,135.75,1278.8
+2022-06-19,Irish Potatoes,Nairobi,45.42,53.59,446.7
+2022-06-19,Irish Potatoes,Mombasa,50.02,63.74,421.1
+2022-06-19,Irish Potatoes,Kisumu,51.84,60.22,434.2
+2022-06-19,Irish Potatoes,Nakuru,44.24,56.08,473.7
+2022-06-19,Irish Potatoes,Eldoret,35.67,44.37,499.2
+2022-06-19,Tomatoes,Nairobi,75.16,90.89,659.1
+2022-06-19,Tomatoes,Mombasa,79.81,97.59,672.9
+2022-06-19,Tomatoes,Kisumu,76.14,89.93,691.2
+2022-06-19,Tomatoes,Nakuru,67.59,83.23,774.1
+2022-06-19,Tomatoes,Eldoret,62.97,79.43,792.2
+2022-07-03,Dry White Maize,Nairobi,62.93,75.14,541.6
+2022-07-03,Dry White Maize,Mombasa,64.07,80.91,488.8
+2022-07-03,Dry White Maize,Kisumu,66.64,78.13,586.7
+2022-07-03,Dry White Maize,Nakuru,55.19,66.74,604.8
+2022-07-03,Dry White Maize,Eldoret,50.62,64.35,667.8
+2022-07-03,Rosecoco Beans,Nairobi,124.1,152.61,1104.8
+2022-07-03,Rosecoco Beans,Mombasa,132.02,159.81,1022.9
+2022-07-03,Rosecoco Beans,Kisumu,118.64,143.05,1150.2
+2022-07-03,Rosecoco Beans,Nakuru,109.91,129.14,1244.6
+2022-07-03,Rosecoco Beans,Eldoret,110.43,133.57,1253.2
+2022-07-03,Irish Potatoes,Nairobi,50.06,62.52,386.3
+2022-07-03,Irish Potatoes,Mombasa,54.24,64.38,403.2
+2022-07-03,Irish Potatoes,Kisumu,45.12,53.77,501.5
+2022-07-03,Irish Potatoes,Nakuru,45.91,55.54,433.3
+2022-07-03,Irish Potatoes,Eldoret,41.4,50.08,564.3
+2022-07-03,Tomatoes,Nairobi,79.24,95.48,687.4
+2022-07-03,Tomatoes,Mombasa,85.18,104.94,592.1
+2022-07-03,Tomatoes,Kisumu,68.66,87.83,771.2
+2022-07-03,Tomatoes,Nakuru,69.23,81.91,846.7
+2022-07-03,Tomatoes,Eldoret,60.47,75.96,755.6
+2022-07-17,Dry White Maize,Nairobi,62.15,76.84,564.0
+2022-07-17,Dry White Maize,Mombasa,69.14,87.7,533.1
+2022-07-17,Dry White Maize,Kisumu,58.79,68.9,584.7
+2022-07-17,Dry White Maize,Nakuru,57.47,71.02,604.6
+2022-07-17,Dry White Maize,Eldoret,55.1,68.06,610.3
+2022-07-17,Rosecoco Beans,Nairobi,121.03,154.17,1123.7
+2022-07-17,Rosecoco Beans,Mombasa,129.81,157.39,1030.6
+2022-07-17,Rosecoco Beans,Kisumu,115.1,133.9,1088.5
+2022-07-17,Rosecoco Beans,Nakuru,106.7,124.78,1147.6
+2022-07-17,Rosecoco Beans,Eldoret,100.22,117.83,1299.9
+2022-07-17,Irish Potatoes,Nairobi,42.36,50.96,440.7
+2022-07-17,Irish Potatoes,Mombasa,50.44,60.31,465.7
+2022-07-17,Irish Potatoes,Kisumu,43.0,53.9,436.2
+2022-07-17,Irish Potatoes,Nakuru,42.94,53.21,428.6
+2022-07-17,Irish Potatoes,Eldoret,38.65,47.74,569.3
+2022-07-17,Tomatoes,Nairobi,71.36,83.66,655.6
+2022-07-17,Tomatoes,Mombasa,74.49,87.37,653.1
+2022-07-17,Tomatoes,Kisumu,71.03,83.19,768.2
+2022-07-17,Tomatoes,Nakuru,62.8,79.17,767.0
+2022-07-17,Tomatoes,Eldoret,60.06,69.83,822.1
+2022-07-31,Dry White Maize,Nairobi,68.37,79.94,605.3
+2022-07-31,Dry White Maize,Mombasa,66.12,79.19,508.8
+2022-07-31,Dry White Maize,Kisumu,64.66,76.4,558.5
+2022-07-31,Dry White Maize,Nakuru,57.45,70.55,639.5
+2022-07-31,Dry White Maize,Eldoret,52.91,67.57,662.0
+2022-07-31,Rosecoco Beans,Nairobi,124.26,153.3,1084.4
+2022-07-31,Rosecoco Beans,Mombasa,127.59,159.36,1012.8
+2022-07-31,Rosecoco Beans,Kisumu,119.11,138.59,1108.9
+2022-07-31,Rosecoco Beans,Nakuru,111.4,131.26,1217.9
+2022-07-31,Rosecoco Beans,Eldoret,104.23,123.62,1255.7
+2022-07-31,Irish Potatoes,Nairobi,44.63,55.67,447.2
+2022-07-31,Irish Potatoes,Mombasa,51.34,62.52,393.0
+2022-07-31,Irish Potatoes,Kisumu,47.18,57.85,433.1
+2022-07-31,Irish Potatoes,Nakuru,39.1,47.68,526.4
+2022-07-31,Irish Potatoes,Eldoret,35.45,41.94,497.6
+2022-07-31,Tomatoes,Nairobi,76.99,97.51,726.2
+2022-07-31,Tomatoes,Mombasa,78.13,96.1,672.3
+2022-07-31,Tomatoes,Kisumu,71.97,90.34,680.1
+2022-07-31,Tomatoes,Nakuru,70.6,89.38,756.0
+2022-07-31,Tomatoes,Eldoret,56.01,70.46,822.9
+2022-08-14,Dry White Maize,Nairobi,59.76,72.4,542.8
+2022-08-14,Dry White Maize,Mombasa,64.38,79.57,523.8
+2022-08-14,Dry White Maize,Kisumu,61.73,71.86,595.4
+2022-08-14,Dry White Maize,Nakuru,52.02,62.18,635.5
+2022-08-14,Dry White Maize,Eldoret,54.51,69.54,628.4
+2022-08-14,Rosecoco Beans,Nairobi,120.32,142.17,1091.6
+2022-08-14,Rosecoco Beans,Mombasa,126.81,152.54,1065.5
+2022-08-14,Rosecoco Beans,Kisumu,120.96,145.71,1137.0
+2022-08-14,Rosecoco Beans,Nakuru,107.96,129.36,1197.7
+2022-08-14,Rosecoco Beans,Eldoret,105.5,128.27,1268.5
+2022-08-14,Irish Potatoes,Nairobi,46.74,57.37,366.9
+2022-08-14,Irish Potatoes,Mombasa,44.75,54.74,428.6
+2022-08-14,Irish Potatoes,Kisumu,45.48,56.07,455.8
+2022-08-14,Irish Potatoes,Nakuru,44.43,51.94,438.9
+2022-08-14,Irish Potatoes,Eldoret,40.42,50.56,480.4
+2022-08-14,Tomatoes,Nairobi,70.98,84.02,709.7
+2022-08-14,Tomatoes,Mombasa,79.58,101.77,609.5
+2022-08-14,Tomatoes,Kisumu,68.33,80.67,713.2
+2022-08-14,Tomatoes,Nakuru,62.31,76.59,792.1
+2022-08-14,Tomatoes,Eldoret,59.96,75.71,842.1
+2022-08-28,Dry White Maize,Nairobi,67.36,80.44,566.4
+2022-08-28,Dry White Maize,Mombasa,67.66,85.76,510.2
+2022-08-28,Dry White Maize,Kisumu,60.6,74.98,584.1
+2022-08-28,Dry White Maize,Nakuru,55.97,70.32,644.0
+2022-08-28,Dry White Maize,Eldoret,52.1,65.15,643.0
+2022-08-28,Rosecoco Beans,Nairobi,117.71,140.97,1108.1
+2022-08-28,Rosecoco Beans,Mombasa,126.86,157.76,998.4
+2022-08-28,Rosecoco Beans,Kisumu,111.74,142.59,1134.1
+2022-08-28,Rosecoco Beans,Nakuru,109.55,135.2,1232.8
+2022-08-28,Rosecoco Beans,Eldoret,103.64,120.35,1268.4
+2022-08-28,Irish Potatoes,Nairobi,46.38,57.63,444.8
+2022-08-28,Irish Potatoes,Mombasa,45.59,53.93,409.0
+2022-08-28,Irish Potatoes,Kisumu,45.24,57.38,424.6
+2022-08-28,Irish Potatoes,Nakuru,46.48,58.76,474.1
+2022-08-28,Irish Potatoes,Eldoret,36.69,43.05,552.5
+2022-08-28,Tomatoes,Nairobi,73.42,88.07,681.9
+2022-08-28,Tomatoes,Mombasa,70.77,84.39,607.1
+2022-08-28,Tomatoes,Kisumu,70.65,85.86,720.2
+2022-08-28,Tomatoes,Nakuru,69.72,87.18,808.5
+2022-08-28,Tomatoes,Eldoret,69.33,83.86,749.5
+2022-09-11,Dry White Maize,Nairobi,60.53,74.05,576.5
+2022-09-11,Dry White Maize,Mombasa,62.92,80.36,515.0
+2022-09-11,Dry White Maize,Kisumu,58.07,68.93,632.0
+2022-09-11,Dry White Maize,Nakuru,54.59,63.87,663.3
+2022-09-11,Dry White Maize,Eldoret,47.51,58.87,644.8
+2022-09-11,Rosecoco Beans,Nairobi,120.65,141.08,1065.4
+2022-09-11,Rosecoco Beans,Mombasa,130.25,151.3,1016.0
+2022-09-11,Rosecoco Beans,Kisumu,118.35,139.95,1171.8
+2022-09-11,Rosecoco Beans,Nakuru,109.16,134.36,1225.3
+2022-09-11,Rosecoco Beans,Eldoret,97.2,121.62,1256.4
+2022-09-11,Irish Potatoes,Nairobi,42.36,49.92,459.1
+2022-09-11,Irish Potatoes,Mombasa,39.84,47.26,399.9
+2022-09-11,Irish Potatoes,Kisumu,36.51,46.15,502.8
+2022-09-11,Irish Potatoes,Nakuru,32.86,38.86,474.3
+2022-09-11,Irish Potatoes,Eldoret,36.26,43.4,517.7
+2022-09-11,Tomatoes,Nairobi,75.71,89.16,654.1
+2022-09-11,Tomatoes,Mombasa,81.88,97.34,608.1
+2022-09-11,Tomatoes,Kisumu,71.26,82.91,694.0
+2022-09-11,Tomatoes,Nakuru,60.31,71.88,737.9
+2022-09-11,Tomatoes,Eldoret,61.56,74.6,794.4
+2022-09-25,Dry White Maize,Nairobi,63.57,77.62,600.2
+2022-09-25,Dry White Maize,Mombasa,68.18,79.89,543.6
+2022-09-25,Dry White Maize,Kisumu,57.52,69.64,549.1
+2022-09-25,Dry White Maize,Nakuru,54.15,66.67,667.6
+2022-09-25,Dry White Maize,Eldoret,49.43,59.91,660.2
+2022-09-25,Rosecoco Beans,Nairobi,119.49,152.36,1046.4
+2022-09-25,Rosecoco Beans,Mombasa,129.87,151.21,1027.6
+2022-09-25,Rosecoco Beans,Kisumu,117.5,137.72,1128.7
+2022-09-25,Rosecoco Beans,Nakuru,108.52,135.2,1254.1
+2022-09-25,Rosecoco Beans,Eldoret,102.06,127.38,1275.4
+2022-09-25,Irish Potatoes,Nairobi,45.51,53.91,412.3
+2022-09-25,Irish Potatoes,Mombasa,47.66,56.93,374.8
+2022-09-25,Irish Potatoes,Kisumu,37.86,44.35,413.4
+2022-09-25,Irish Potatoes,Nakuru,33.35,40.59,477.8
+2022-09-25,Irish Potatoes,Eldoret,34.08,40.51,561.4
+2022-09-25,Tomatoes,Nairobi,70.55,83.42,696.2
+2022-09-25,Tomatoes,Mombasa,78.58,91.27,633.1
+2022-09-25,Tomatoes,Kisumu,64.93,76.7,710.2
+2022-09-25,Tomatoes,Nakuru,62.67,77.81,777.9
+2022-09-25,Tomatoes,Eldoret,63.42,80.95,767.9
+2022-10-09,Dry White Maize,Nairobi,59.69,71.01,554.1
+2022-10-09,Dry White Maize,Mombasa,70.25,86.27,570.9
+2022-10-09,Dry White Maize,Kisumu,65.02,79.52,584.8
+2022-10-09,Dry White Maize,Nakuru,55.87,65.44,653.0
+2022-10-09,Dry White Maize,Eldoret,51.24,62.22,712.8
+2022-10-09,Rosecoco Beans,Nairobi,121.07,144.18,995.3
+2022-10-09,Rosecoco Beans,Mombasa,127.68,148.32,1020.3
+2022-10-09,Rosecoco Beans,Kisumu,115.53,146.37,1155.4
+2022-10-09,Rosecoco Beans,Nakuru,109.4,138.75,1154.3
+2022-10-09,Rosecoco Beans,Eldoret,102.51,127.35,1258.4
+2022-10-09,Irish Potatoes,Nairobi,43.84,56.0,422.5
+2022-10-09,Irish Potatoes,Mombasa,50.24,59.13,367.2
+2022-10-09,Irish Potatoes,Kisumu,40.06,50.03,441.5
+2022-10-09,Irish Potatoes,Nakuru,41.68,52.07,474.0
+2022-10-09,Irish Potatoes,Eldoret,39.53,48.88,570.1
+2022-10-09,Tomatoes,Nairobi,80.67,100.15,672.5
+2022-10-09,Tomatoes,Mombasa,81.01,103.29,623.5
+2022-10-09,Tomatoes,Kisumu,65.89,81.8,701.9
+2022-10-09,Tomatoes,Nakuru,66.65,80.65,746.6
+2022-10-09,Tomatoes,Eldoret,64.03,74.59,799.0
+2022-10-23,Dry White Maize,Nairobi,60.55,74.69,568.0
+2022-10-23,Dry White Maize,Mombasa,64.8,82.7,549.1
+2022-10-23,Dry White Maize,Kisumu,61.44,78.42,564.4
+2022-10-23,Dry White Maize,Nakuru,51.95,63.17,638.6
+2022-10-23,Dry White Maize,Eldoret,57.01,70.4,730.0
+2022-10-23,Rosecoco Beans,Nairobi,121.59,145.25,1063.8
+2022-10-23,Rosecoco Beans,Mombasa,131.55,153.24,1012.8
+2022-10-23,Rosecoco Beans,Kisumu,118.39,138.09,1157.0
+2022-10-23,Rosecoco Beans,Nakuru,108.37,134.3,1242.7
+2022-10-23,Rosecoco Beans,Eldoret,106.72,128.28,1266.8
+2022-10-23,Irish Potatoes,Nairobi,43.23,53.6,486.7
+2022-10-23,Irish Potatoes,Mombasa,48.16,56.36,384.5
+2022-10-23,Irish Potatoes,Kisumu,41.72,49.38,539.8
+2022-10-23,Irish Potatoes,Nakuru,38.11,45.21,472.4
+2022-10-23,Irish Potatoes,Eldoret,34.33,43.17,504.7
+2022-10-23,Tomatoes,Nairobi,69.53,88.72,661.9
+2022-10-23,Tomatoes,Mombasa,80.85,96.72,656.4
+2022-10-23,Tomatoes,Kisumu,68.13,84.58,741.8
+2022-10-23,Tomatoes,Nakuru,61.52,76.41,801.4
+2022-10-23,Tomatoes,Eldoret,61.79,75.79,815.4
+2022-11-06,Dry White Maize,Nairobi,63.35,77.79,583.5
+2022-11-06,Dry White Maize,Mombasa,66.02,79.56,508.5
+2022-11-06,Dry White Maize,Kisumu,63.65,74.89,565.6
+2022-11-06,Dry White Maize,Nakuru,54.56,69.41,647.6
+2022-11-06,Dry White Maize,Eldoret,53.35,64.62,633.9
+2022-11-06,Rosecoco Beans,Nairobi,121.45,141.29,1100.5
+2022-11-06,Rosecoco Beans,Mombasa,125.89,152.39,990.6
+2022-11-06,Rosecoco Beans,Kisumu,120.51,144.16,1076.2
+2022-11-06,Rosecoco Beans,Nakuru,110.72,130.13,1248.7
+2022-11-06,Rosecoco Beans,Eldoret,102.08,122.01,1256.3
+2022-11-06,Irish Potatoes,Nairobi,45.63,55.14,398.6
+2022-11-06,Irish Potatoes,Mombasa,54.81,69.33,403.8
+2022-11-06,Irish Potatoes,Kisumu,43.02,50.19,443.7
+2022-11-06,Irish Potatoes,Nakuru,42.47,50.96,440.6
+2022-11-06,Irish Potatoes,Eldoret,40.47,49.28,514.3
+2022-11-06,Tomatoes,Nairobi,73.2,91.42,695.0
+2022-11-06,Tomatoes,Mombasa,76.02,88.67,599.1
+2022-11-06,Tomatoes,Kisumu,72.35,90.35,722.0
+2022-11-06,Tomatoes,Nakuru,62.26,77.27,766.6
+2022-11-06,Tomatoes,Eldoret,64.64,77.39,779.7
+2022-11-20,Dry White Maize,Nairobi,65.04,79.23,571.2
+2022-11-20,Dry White Maize,Mombasa,68.82,79.83,522.0
+2022-11-20,Dry White Maize,Kisumu,61.8,72.41,579.0
+2022-11-20,Dry White Maize,Nakuru,58.43,73.62,670.9
+2022-11-20,Dry White Maize,Eldoret,54.24,63.71,670.2
+2022-11-20,Rosecoco Beans,Nairobi,118.72,149.4,1133.9
+2022-11-20,Rosecoco Beans,Mombasa,136.06,171.25,986.2
+2022-11-20,Rosecoco Beans,Kisumu,119.4,147.35,1063.7
+2022-11-20,Rosecoco Beans,Nakuru,108.21,127.92,1230.4
+2022-11-20,Rosecoco Beans,Eldoret,108.77,128.4,1226.8
+2022-11-20,Irish Potatoes,Nairobi,46.56,56.67,390.9
+2022-11-20,Irish Potatoes,Mombasa,48.97,62.44,444.9
+2022-11-20,Irish Potatoes,Kisumu,40.5,48.88,443.1
+2022-11-20,Irish Potatoes,Nakuru,40.93,49.53,465.2
+2022-11-20,Irish Potatoes,Eldoret,38.8,47.14,503.3
+2022-11-20,Tomatoes,Nairobi,75.13,89.88,684.0
+2022-11-20,Tomatoes,Mombasa,75.36,93.02,592.7
+2022-11-20,Tomatoes,Kisumu,82.88,105.72,723.2
+2022-11-20,Tomatoes,Nakuru,60.14,71.76,775.6
+2022-11-20,Tomatoes,Eldoret,68.3,86.24,796.8
+2022-12-04,Dry White Maize,Nairobi,63.68,79.27,570.9
+2022-12-04,Dry White Maize,Mombasa,69.85,86.52,542.6
+2022-12-04,Dry White Maize,Kisumu,61.66,74.04,626.6
+2022-12-04,Dry White Maize,Nakuru,57.89,69.09,586.8
+2022-12-04,Dry White Maize,Eldoret,56.41,68.1,641.3
+2022-12-04,Rosecoco Beans,Nairobi,130.66,157.47,1064.0
+2022-12-04,Rosecoco Beans,Mombasa,131.58,161.73,1025.6
+2022-12-04,Rosecoco Beans,Kisumu,127.84,156.35,1094.8
+2022-12-04,Rosecoco Beans,Nakuru,115.25,146.9,1232.1
+2022-12-04,Rosecoco Beans,Eldoret,106.25,128.4,1300.6
+2022-12-04,Irish Potatoes,Nairobi,54.35,64.08,444.9
+2022-12-04,Irish Potatoes,Mombasa,52.93,67.33,409.9
+2022-12-04,Irish Potatoes,Kisumu,41.36,52.85,448.7
+2022-12-04,Irish Potatoes,Nakuru,44.79,53.23,433.3
+2022-12-04,Irish Potatoes,Eldoret,42.56,53.93,489.1
+2022-12-04,Tomatoes,Nairobi,78.01,91.09,654.4
+2022-12-04,Tomatoes,Mombasa,81.6,102.95,633.3
+2022-12-04,Tomatoes,Kisumu,82.35,101.52,728.4
+2022-12-04,Tomatoes,Nakuru,74.76,89.6,708.7
+2022-12-04,Tomatoes,Eldoret,64.75,82.79,772.3
+2022-12-18,Dry White Maize,Nairobi,65.85,78.38,562.5
+2022-12-18,Dry White Maize,Mombasa,70.01,82.9,545.1
+2022-12-18,Dry White Maize,Kisumu,67.79,85.21,635.1
+2022-12-18,Dry White Maize,Nakuru,61.34,75.79,675.4
+2022-12-18,Dry White Maize,Eldoret,56.74,71.33,649.0
+2022-12-18,Rosecoco Beans,Nairobi,130.93,158.29,1068.1
+2022-12-18,Rosecoco Beans,Mombasa,136.41,161.27,1014.5
+2022-12-18,Rosecoco Beans,Kisumu,124.29,153.76,1052.2
+2022-12-18,Rosecoco Beans,Nakuru,109.74,134.81,1214.1
+2022-12-18,Rosecoco Beans,Eldoret,107.58,132.78,1271.3
+2022-12-18,Irish Potatoes,Nairobi,48.24,56.35,422.7
+2022-12-18,Irish Potatoes,Mombasa,50.48,58.99,414.6
+2022-12-18,Irish Potatoes,Kisumu,53.43,63.89,465.9
+2022-12-18,Irish Potatoes,Nakuru,46.24,56.98,493.4
+2022-12-18,Irish Potatoes,Eldoret,41.42,52.72,518.7
+2022-12-18,Tomatoes,Nairobi,83.16,103.48,675.0
+2022-12-18,Tomatoes,Mombasa,93.91,119.85,668.0
+2022-12-18,Tomatoes,Kisumu,83.04,104.83,723.7
+2022-12-18,Tomatoes,Nakuru,76.35,92.22,751.3
+2022-12-18,Tomatoes,Eldoret,74.92,87.9,816.2
+2023-01-01,Dry White Maize,Nairobi,63.28,75.4,583.6
+2023-01-01,Dry White Maize,Mombasa,75.58,90.04,540.8
+2023-01-01,Dry White Maize,Kisumu,64.65,76.07,632.2
+2023-01-01,Dry White Maize,Nakuru,57.68,73.31,624.1
+2023-01-01,Dry White Maize,Eldoret,56.3,66.9,614.0
+2023-01-01,Rosecoco Beans,Nairobi,136.87,173.62,1118.0
+2023-01-01,Rosecoco Beans,Mombasa,137.87,160.51,969.0
+2023-01-01,Rosecoco Beans,Kisumu,133.85,164.87,1108.9
+2023-01-01,Rosecoco Beans,Nakuru,116.03,142.27,1204.8
+2023-01-01,Rosecoco Beans,Eldoret,114.11,132.94,1258.8
+2023-01-01,Irish Potatoes,Nairobi,55.4,68.59,436.5
+2023-01-01,Irish Potatoes,Mombasa,52.55,66.32,412.4
+2023-01-01,Irish Potatoes,Kisumu,50.82,59.29,440.1
+2023-01-01,Irish Potatoes,Nakuru,47.11,57.67,424.5
+2023-01-01,Irish Potatoes,Eldoret,47.41,59.19,465.1
+2023-01-01,Tomatoes,Nairobi,81.18,101.63,682.5
+2023-01-01,Tomatoes,Mombasa,86.47,104.73,612.9
+2023-01-01,Tomatoes,Kisumu,83.35,105.66,730.4
+2023-01-01,Tomatoes,Nakuru,78.22,92.55,762.8
+2023-01-01,Tomatoes,Eldoret,69.37,82.4,804.0
+2023-01-15,Dry White Maize,Nairobi,68.63,85.77,560.0
+2023-01-15,Dry White Maize,Mombasa,78.13,95.96,501.3
+2023-01-15,Dry White Maize,Kisumu,68.62,85.53,587.9
+2023-01-15,Dry White Maize,Nakuru,63.32,74.41,627.2
+2023-01-15,Dry White Maize,Eldoret,60.63,72.87,674.8
+2023-01-15,Rosecoco Beans,Nairobi,131.13,156.71,1067.1
+2023-01-15,Rosecoco Beans,Mombasa,138.48,162.67,996.7
+2023-01-15,Rosecoco Beans,Kisumu,130.53,159.93,1128.2
+2023-01-15,Rosecoco Beans,Nakuru,113.94,137.05,1214.3
+2023-01-15,Rosecoco Beans,Eldoret,115.38,143.71,1255.9
+2023-01-15,Irish Potatoes,Nairobi,58.59,70.02,409.8
+2023-01-15,Irish Potatoes,Mombasa,54.5,64.97,371.6
+2023-01-15,Irish Potatoes,Kisumu,50.6,59.02,407.6
+2023-01-15,Irish Potatoes,Nakuru,52.02,64.23,451.3
+2023-01-15,Irish Potatoes,Eldoret,45.53,53.56,519.9
+2023-01-15,Tomatoes,Nairobi,88.17,110.13,682.4
+2023-01-15,Tomatoes,Mombasa,91.52,115.13,670.9
+2023-01-15,Tomatoes,Kisumu,90.39,112.43,770.4
+2023-01-15,Tomatoes,Nakuru,73.38,86.13,739.3
+2023-01-15,Tomatoes,Eldoret,71.96,85.87,800.1
+2023-01-29,Dry White Maize,Nairobi,67.95,79.51,608.8
+2023-01-29,Dry White Maize,Mombasa,75.43,91.98,576.2
+2023-01-29,Dry White Maize,Kisumu,71.08,82.83,565.8
+2023-01-29,Dry White Maize,Nakuru,64.65,78.34,656.7
+2023-01-29,Dry White Maize,Eldoret,63.6,77.91,674.9
+2023-01-29,Rosecoco Beans,Nairobi,133.58,164.71,1091.3
+2023-01-29,Rosecoco Beans,Mombasa,147.8,187.54,975.6
+2023-01-29,Rosecoco Beans,Kisumu,131.63,164.65,1080.4
+2023-01-29,Rosecoco Beans,Nakuru,117.29,142.17,1260.2
+2023-01-29,Rosecoco Beans,Eldoret,111.04,138.61,1288.0
+2023-01-29,Irish Potatoes,Nairobi,56.37,68.01,433.6
+2023-01-29,Irish Potatoes,Mombasa,57.48,72.6,357.4
+2023-01-29,Irish Potatoes,Kisumu,56.78,69.77,428.5
+2023-01-29,Irish Potatoes,Nakuru,45.9,54.14,463.6
+2023-01-29,Irish Potatoes,Eldoret,43.55,55.35,533.7
+2023-01-29,Tomatoes,Nairobi,87.71,110.16,689.6
+2023-01-29,Tomatoes,Mombasa,94.51,112.47,639.0
+2023-01-29,Tomatoes,Kisumu,80.87,97.64,698.6
+2023-01-29,Tomatoes,Nakuru,75.3,93.3,747.1
+2023-01-29,Tomatoes,Eldoret,77.0,94.94,746.4
+2023-02-12,Dry White Maize,Nairobi,74.9,89.77,598.8
+2023-02-12,Dry White Maize,Mombasa,77.07,93.68,554.5
+2023-02-12,Dry White Maize,Kisumu,68.02,86.79,600.6
+2023-02-12,Dry White Maize,Nakuru,60.56,71.83,645.5
+2023-02-12,Dry White Maize,Eldoret,68.22,81.4,692.2
+2023-02-12,Rosecoco Beans,Nairobi,133.49,155.87,1069.1
+2023-02-12,Rosecoco Beans,Mombasa,146.27,174.52,1064.1
+2023-02-12,Rosecoco Beans,Kisumu,132.67,163.93,1106.2
+2023-02-12,Rosecoco Beans,Nakuru,124.04,144.62,1246.0
+2023-02-12,Rosecoco Beans,Eldoret,117.22,145.6,1272.2
+2023-02-12,Irish Potatoes,Nairobi,59.04,68.78,398.2
+2023-02-12,Irish Potatoes,Mombasa,59.53,74.16,391.4
+2023-02-12,Irish Potatoes,Kisumu,54.68,67.88,464.3
+2023-02-12,Irish Potatoes,Nakuru,52.76,65.75,456.9
+2023-02-12,Irish Potatoes,Eldoret,46.45,54.31,483.6
+2023-02-12,Tomatoes,Nairobi,84.09,99.94,698.1
+2023-02-12,Tomatoes,Mombasa,92.69,116.67,668.5
+2023-02-12,Tomatoes,Kisumu,81.2,102.73,727.5
+2023-02-12,Tomatoes,Nakuru,82.93,104.04,786.8
+2023-02-12,Tomatoes,Eldoret,74.93,92.78,826.4
+2023-02-26,Dry White Maize,Nairobi,66.92,82.62,586.2
+2023-02-26,Dry White Maize,Mombasa,78.57,99.91,543.4
+2023-02-26,Dry White Maize,Kisumu,72.04,88.83,584.6
+2023-02-26,Dry White Maize,Nakuru,67.34,84.42,604.8
+2023-02-26,Dry White Maize,Eldoret,60.33,72.47,664.6
+2023-02-26,Rosecoco Beans,Nairobi,137.8,160.39,1140.9
+2023-02-26,Rosecoco Beans,Mombasa,144.99,185.55,988.8
+2023-02-26,Rosecoco Beans,Kisumu,133.86,170.31,1123.3
+2023-02-26,Rosecoco Beans,Nakuru,123.34,151.58,1247.8
+2023-02-26,Rosecoco Beans,Eldoret,114.93,143.43,1257.4
+2023-02-26,Irish Potatoes,Nairobi,59.73,69.66,398.5
+2023-02-26,Irish Potatoes,Mombasa,57.01,69.15,408.1
+2023-02-26,Irish Potatoes,Kisumu,55.21,65.99,497.8
+2023-02-26,Irish Potatoes,Nakuru,52.08,65.21,501.1
+2023-02-26,Irish Potatoes,Eldoret,47.69,59.6,525.2
+2023-02-26,Tomatoes,Nairobi,93.24,116.36,700.5
+2023-02-26,Tomatoes,Mombasa,99.41,119.51,623.4
+2023-02-26,Tomatoes,Kisumu,78.39,97.08,703.5
+2023-02-26,Tomatoes,Nakuru,78.14,94.57,745.8
+2023-02-26,Tomatoes,Eldoret,71.21,83.67,776.3
+2023-03-12,Dry White Maize,Nairobi,70.03,84.66,559.3
+2023-03-12,Dry White Maize,Mombasa,77.7,92.56,527.4
+2023-03-12,Dry White Maize,Kisumu,71.75,83.93,613.6
+2023-03-12,Dry White Maize,Nakuru,60.67,74.57,679.1
+2023-03-12,Dry White Maize,Eldoret,61.41,77.87,628.4
+2023-03-12,Rosecoco Beans,Nairobi,137.89,161.95,1082.0
+2023-03-12,Rosecoco Beans,Mombasa,146.03,185.69,1055.9
+2023-03-12,Rosecoco Beans,Kisumu,133.69,155.63,1102.1
+2023-03-12,Rosecoco Beans,Nakuru,119.69,153.06,1231.9
+2023-03-12,Rosecoco Beans,Eldoret,122.55,155.67,1311.2
+2023-03-12,Irish Potatoes,Nairobi,60.77,73.43,412.7
+2023-03-12,Irish Potatoes,Mombasa,56.94,66.86,385.2
+2023-03-12,Irish Potatoes,Kisumu,62.33,76.73,402.6
+2023-03-12,Irish Potatoes,Nakuru,45.06,52.51,414.4
+2023-03-12,Irish Potatoes,Eldoret,50.6,61.42,472.0
+2023-03-12,Tomatoes,Nairobi,87.77,110.61,703.5
+2023-03-12,Tomatoes,Mombasa,96.22,113.17,676.0
+2023-03-12,Tomatoes,Kisumu,92.64,117.65,752.6
+2023-03-12,Tomatoes,Nakuru,84.9,107.61,761.1
+2023-03-12,Tomatoes,Eldoret,76.39,94.57,784.0
+2023-03-26,Dry White Maize,Nairobi,72.71,88.78,593.6
+2023-03-26,Dry White Maize,Mombasa,74.19,86.92,497.8
+2023-03-26,Dry White Maize,Kisumu,72.0,88.39,614.4
+2023-03-26,Dry White Maize,Nakuru,69.99,88.28,614.5
+2023-03-26,Dry White Maize,Eldoret,62.73,75.16,678.4
+2023-03-26,Rosecoco Beans,Nairobi,138.82,174.59,1100.7
+2023-03-26,Rosecoco Beans,Mombasa,146.12,173.19,928.0
+2023-03-26,Rosecoco Beans,Kisumu,130.61,161.15,1112.9
+2023-03-26,Rosecoco Beans,Nakuru,126.16,148.14,1227.1
+2023-03-26,Rosecoco Beans,Eldoret,118.75,150.37,1298.6
+2023-03-26,Irish Potatoes,Nairobi,56.99,72.87,493.7
+2023-03-26,Irish Potatoes,Mombasa,62.37,77.34,333.6
+2023-03-26,Irish Potatoes,Kisumu,58.63,73.91,457.0
+2023-03-26,Irish Potatoes,Nakuru,53.28,67.58,471.7
+2023-03-26,Irish Potatoes,Eldoret,55.18,69.3,490.7
+2023-03-26,Tomatoes,Nairobi,101.07,117.55,688.1
+2023-03-26,Tomatoes,Mombasa,101.26,124.4,711.3
+2023-03-26,Tomatoes,Kisumu,89.57,112.83,669.7
+2023-03-26,Tomatoes,Nakuru,83.21,103.58,779.8
+2023-03-26,Tomatoes,Eldoret,83.36,101.02,773.1
+2023-04-09,Dry White Maize,Nairobi,74.38,95.14,631.2
+2023-04-09,Dry White Maize,Mombasa,79.3,95.35,520.9
+2023-04-09,Dry White Maize,Kisumu,76.69,95.65,613.6
+2023-04-09,Dry White Maize,Nakuru,66.08,78.84,669.9
+2023-04-09,Dry White Maize,Eldoret,62.77,78.67,640.3
+2023-04-09,Rosecoco Beans,Nairobi,137.7,175.01,1060.6
+2023-04-09,Rosecoco Beans,Mombasa,141.12,177.15,1046.2
+2023-04-09,Rosecoco Beans,Kisumu,132.31,163.98,1170.1
+2023-04-09,Rosecoco Beans,Nakuru,125.03,154.55,1207.1
+2023-04-09,Rosecoco Beans,Eldoret,120.98,145.8,1267.5
+2023-04-09,Irish Potatoes,Nairobi,63.37,75.53,412.9
+2023-04-09,Irish Potatoes,Mombasa,65.77,82.08,446.6
+2023-04-09,Irish Potatoes,Kisumu,56.88,71.96,460.7
+2023-04-09,Irish Potatoes,Nakuru,59.44,74.3,460.7
+2023-04-09,Irish Potatoes,Eldoret,52.55,64.48,500.2
+2023-04-09,Tomatoes,Nairobi,93.44,113.08,703.9
+2023-04-09,Tomatoes,Mombasa,97.94,120.47,672.1
+2023-04-09,Tomatoes,Kisumu,86.96,107.73,679.6
+2023-04-09,Tomatoes,Nakuru,85.55,101.62,788.9
+2023-04-09,Tomatoes,Eldoret,79.39,99.68,833.4
+2023-04-23,Dry White Maize,Nairobi,72.79,88.64,589.1
+2023-04-23,Dry White Maize,Mombasa,80.29,101.62,544.1
+2023-04-23,Dry White Maize,Kisumu,72.68,92.76,563.6
+2023-04-23,Dry White Maize,Nakuru,65.61,77.02,677.6
+2023-04-23,Dry White Maize,Eldoret,62.49,73.34,672.4
+2023-04-23,Rosecoco Beans,Nairobi,136.82,171.41,1041.4
+2023-04-23,Rosecoco Beans,Mombasa,141.98,173.03,1023.4
+2023-04-23,Rosecoco Beans,Kisumu,132.7,158.56,1129.2
+2023-04-23,Rosecoco Beans,Nakuru,118.33,148.38,1209.8
+2023-04-23,Rosecoco Beans,Eldoret,123.88,147.59,1285.9
+2023-04-23,Irish Potatoes,Nairobi,57.19,69.37,455.8
+2023-04-23,Irish Potatoes,Mombasa,56.26,67.07,441.1
+2023-04-23,Irish Potatoes,Kisumu,56.62,71.24,414.1
+2023-04-23,Irish Potatoes,Nakuru,51.83,63.68,507.5
+2023-04-23,Irish Potatoes,Eldoret,52.14,64.39,517.6
+2023-04-23,Tomatoes,Nairobi,98.21,117.81,672.4
+2023-04-23,Tomatoes,Mombasa,97.22,121.2,639.2
+2023-04-23,Tomatoes,Kisumu,90.57,112.72,693.5
+2023-04-23,Tomatoes,Nakuru,90.08,110.47,739.1
+2023-04-23,Tomatoes,Eldoret,77.28,93.0,770.0
+2023-05-07,Dry White Maize,Nairobi,74.65,91.39,588.0
+2023-05-07,Dry White Maize,Mombasa,80.0,100.49,519.0
+2023-05-07,Dry White Maize,Kisumu,74.08,87.85,573.9
+2023-05-07,Dry White Maize,Nakuru,66.22,77.1,567.5
+2023-05-07,Dry White Maize,Eldoret,70.06,82.13,675.6
+2023-05-07,Rosecoco Beans,Nairobi,135.23,159.41,1106.4
+2023-05-07,Rosecoco Beans,Mombasa,146.1,183.02,1038.4
+2023-05-07,Rosecoco Beans,Kisumu,134.11,157.56,1141.6
+2023-05-07,Rosecoco Beans,Nakuru,124.82,146.76,1170.0
+2023-05-07,Rosecoco Beans,Eldoret,118.72,138.92,1242.9
+2023-05-07,Irish Potatoes,Nairobi,62.53,78.26,450.1
+2023-05-07,Irish Potatoes,Mombasa,60.91,76.72,404.4
+2023-05-07,Irish Potatoes,Kisumu,54.91,68.54,430.6
+2023-05-07,Irish Potatoes,Nakuru,52.94,65.26,459.7
+2023-05-07,Irish Potatoes,Eldoret,49.28,60.19,524.5
+2023-05-07,Tomatoes,Nairobi,95.03,112.55,689.2
+2023-05-07,Tomatoes,Mombasa,96.49,117.39,686.5
+2023-05-07,Tomatoes,Kisumu,88.56,113.0,718.7
+2023-05-07,Tomatoes,Nakuru,77.86,98.8,753.1
+2023-05-07,Tomatoes,Eldoret,76.16,88.5,795.3
+2023-05-21,Dry White Maize,Nairobi,71.0,85.54,572.0
+2023-05-21,Dry White Maize,Mombasa,77.04,91.44,531.6
+2023-05-21,Dry White Maize,Kisumu,73.98,87.88,583.5
+2023-05-21,Dry White Maize,Nakuru,63.95,79.11,666.5
+2023-05-21,Dry White Maize,Eldoret,61.22,78.18,714.1
+2023-05-21,Rosecoco Beans,Nairobi,138.64,175.21,1096.0
+2023-05-21,Rosecoco Beans,Mombasa,143.91,169.38,1019.3
+2023-05-21,Rosecoco Beans,Kisumu,130.96,163.28,1094.9
+2023-05-21,Rosecoco Beans,Nakuru,121.31,151.89,1203.9
+2023-05-21,Rosecoco Beans,Eldoret,118.1,141.78,1292.6
+2023-05-21,Irish Potatoes,Nairobi,58.61,71.96,450.0
+2023-05-21,Irish Potatoes,Mombasa,60.16,74.77,403.5
+2023-05-21,Irish Potatoes,Kisumu,55.61,68.15,387.8
+2023-05-21,Irish Potatoes,Nakuru,49.59,59.44,518.9
+2023-05-21,Irish Potatoes,Eldoret,48.41,61.14,465.1
+2023-05-21,Tomatoes,Nairobi,92.03,107.91,685.2
+2023-05-21,Tomatoes,Mombasa,94.42,118.1,615.2
+2023-05-21,Tomatoes,Kisumu,91.69,108.19,748.3
+2023-05-21,Tomatoes,Nakuru,70.23,81.8,796.6
+2023-05-21,Tomatoes,Eldoret,75.69,95.1,808.4
+2023-06-04,Dry White Maize,Nairobi,68.49,83.94,575.4
+2023-06-04,Dry White Maize,Mombasa,75.63,91.68,550.6
+2023-06-04,Dry White Maize,Kisumu,69.07,85.73,653.4
+2023-06-04,Dry White Maize,Nakuru,61.84,74.49,632.5
+2023-06-04,Dry White Maize,Eldoret,61.77,75.53,653.2
+2023-06-04,Rosecoco Beans,Nairobi,137.41,171.18,1125.4
+2023-06-04,Rosecoco Beans,Mombasa,143.03,173.86,1015.1
+2023-06-04,Rosecoco Beans,Kisumu,138.53,172.67,1090.9
+2023-06-04,Rosecoco Beans,Nakuru,123.21,150.68,1199.8
+2023-06-04,Rosecoco Beans,Eldoret,117.39,142.04,1263.0
+2023-06-04,Irish Potatoes,Nairobi,56.44,72.09,437.6
+2023-06-04,Irish Potatoes,Mombasa,58.46,72.68,419.7
+2023-06-04,Irish Potatoes,Kisumu,51.39,59.99,434.9
+2023-06-04,Irish Potatoes,Nakuru,48.35,58.12,482.1
+2023-06-04,Irish Potatoes,Eldoret,46.03,56.87,492.2
+2023-06-04,Tomatoes,Nairobi,91.77,115.49,675.2
+2023-06-04,Tomatoes,Mombasa,98.19,117.5,613.6
+2023-06-04,Tomatoes,Kisumu,82.88,98.67,684.4
+2023-06-04,Tomatoes,Nakuru,73.3,85.71,754.7
+2023-06-04,Tomatoes,Eldoret,80.67,96.29,839.7
+2023-06-18,Dry White Maize,Nairobi,71.53,89.81,585.3
+2023-06-18,Dry White Maize,Mombasa,72.69,87.2,509.0
+2023-06-18,Dry White Maize,Kisumu,70.08,83.62,548.4
+2023-06-18,Dry White Maize,Nakuru,66.03,81.89,581.4
+2023-06-18,Dry White Maize,Eldoret,60.07,75.33,669.7
+2023-06-18,Rosecoco Beans,Nairobi,136.48,171.47,1084.8
+2023-06-18,Rosecoco Beans,Mombasa,145.19,183.66,1032.2
+2023-06-18,Rosecoco Beans,Kisumu,128.68,150.07,1174.8
+2023-06-18,Rosecoco Beans,Nakuru,118.11,146.43,1210.4
+2023-06-18,Rosecoco Beans,Eldoret,114.52,134.46,1297.9
+2023-06-18,Irish Potatoes,Nairobi,51.42,62.03,417.8
+2023-06-18,Irish Potatoes,Mombasa,55.11,67.38,405.9
+2023-06-18,Irish Potatoes,Kisumu,46.24,58.31,429.3
+2023-06-18,Irish Potatoes,Nakuru,56.36,71.02,458.7
+2023-06-18,Irish Potatoes,Eldoret,45.31,55.61,444.3
+2023-06-18,Tomatoes,Nairobi,78.73,97.8,689.0
+2023-06-18,Tomatoes,Mombasa,87.79,105.5,631.4
+2023-06-18,Tomatoes,Kisumu,88.47,107.57,710.4
+2023-06-18,Tomatoes,Nakuru,74.29,88.08,723.5
+2023-06-18,Tomatoes,Eldoret,59.87,76.2,761.3
+2023-07-02,Dry White Maize,Nairobi,69.39,86.72,584.1
+2023-07-02,Dry White Maize,Mombasa,77.95,95.34,537.9
+2023-07-02,Dry White Maize,Kisumu,70.69,82.8,589.1
+2023-07-02,Dry White Maize,Nakuru,61.86,78.6,655.1
+2023-07-02,Dry White Maize,Eldoret,59.96,71.53,661.8
+2023-07-02,Rosecoco Beans,Nairobi,133.22,165.65,1086.9
+2023-07-02,Rosecoco Beans,Mombasa,142.94,182.47,1059.9
+2023-07-02,Rosecoco Beans,Kisumu,132.79,168.82,1064.0
+2023-07-02,Rosecoco Beans,Nakuru,124.09,151.25,1212.0
+2023-07-02,Rosecoco Beans,Eldoret,109.13,136.42,1276.8
+2023-07-02,Irish Potatoes,Nairobi,53.22,61.92,420.7
+2023-07-02,Irish Potatoes,Mombasa,57.9,72.28,391.1
+2023-07-02,Irish Potatoes,Kisumu,52.57,63.63,429.6
+2023-07-02,Irish Potatoes,Nakuru,47.98,59.33,470.3
+2023-07-02,Irish Potatoes,Eldoret,46.69,57.21,505.2
+2023-07-02,Tomatoes,Nairobi,87.59,108.06,683.7
+2023-07-02,Tomatoes,Mombasa,98.82,124.69,648.8
+2023-07-02,Tomatoes,Kisumu,79.35,100.67,749.0
+2023-07-02,Tomatoes,Nakuru,66.53,81.3,728.5
+2023-07-02,Tomatoes,Eldoret,76.8,96.81,788.9
+2023-07-16,Dry White Maize,Nairobi,69.03,86.91,561.8
+2023-07-16,Dry White Maize,Mombasa,70.15,82.08,535.2
+2023-07-16,Dry White Maize,Kisumu,65.58,77.64,596.6
+2023-07-16,Dry White Maize,Nakuru,60.53,75.64,637.7
+2023-07-16,Dry White Maize,Eldoret,59.48,70.95,664.6
+2023-07-16,Rosecoco Beans,Nairobi,131.37,161.35,1107.8
+2023-07-16,Rosecoco Beans,Mombasa,140.65,170.97,981.3
+2023-07-16,Rosecoco Beans,Kisumu,130.02,162.21,1126.4
+2023-07-16,Rosecoco Beans,Nakuru,120.37,153.58,1249.7
+2023-07-16,Rosecoco Beans,Eldoret,114.27,135.54,1214.1
+2023-07-16,Irish Potatoes,Nairobi,50.49,62.96,437.3
+2023-07-16,Irish Potatoes,Mombasa,55.1,68.16,458.9
+2023-07-16,Irish Potatoes,Kisumu,51.64,64.59,429.8
+2023-07-16,Irish Potatoes,Nakuru,46.6,58.0,486.1
+2023-07-16,Irish Potatoes,Eldoret,44.64,53.47,514.8
+2023-07-16,Tomatoes,Nairobi,83.08,105.18,704.9
+2023-07-16,Tomatoes,Mombasa,89.96,111.88,665.4
+2023-07-16,Tomatoes,Kisumu,79.74,98.04,740.5
+2023-07-16,Tomatoes,Nakuru,70.0,84.98,800.9
+2023-07-16,Tomatoes,Eldoret,64.74,75.38,758.5
+2023-07-30,Dry White Maize,Nairobi,69.72,85.38,545.9
+2023-07-30,Dry White Maize,Mombasa,74.15,89.1,581.0
+2023-07-30,Dry White Maize,Kisumu,68.11,80.7,538.6
+2023-07-30,Dry White Maize,Nakuru,60.13,75.74,604.5
+2023-07-30,Dry White Maize,Eldoret,58.66,73.49,654.1
+2023-07-30,Rosecoco Beans,Nairobi,131.69,153.26,1119.4
+2023-07-30,Rosecoco Beans,Mombasa,143.98,170.24,1047.0
+2023-07-30,Rosecoco Beans,Kisumu,130.45,157.15,1148.4
+2023-07-30,Rosecoco Beans,Nakuru,115.0,133.87,1240.5
+2023-07-30,Rosecoco Beans,Eldoret,111.41,140.86,1226.4
+2023-07-30,Irish Potatoes,Nairobi,53.46,64.16,430.1
+2023-07-30,Irish Potatoes,Mombasa,52.71,66.92,390.7
+2023-07-30,Irish Potatoes,Kisumu,47.28,55.9,472.7
+2023-07-30,Irish Potatoes,Nakuru,50.36,61.18,486.2
+2023-07-30,Irish Potatoes,Eldoret,39.39,47.58,485.3
+2023-07-30,Tomatoes,Nairobi,82.49,99.38,665.9
+2023-07-30,Tomatoes,Mombasa,82.87,99.11,681.3
+2023-07-30,Tomatoes,Kisumu,87.4,109.39,694.7
+2023-07-30,Tomatoes,Nakuru,76.2,92.24,745.1
+2023-07-30,Tomatoes,Eldoret,70.3,84.93,726.4
+2023-08-13,Dry White Maize,Nairobi,70.55,89.65,577.8
+2023-08-13,Dry White Maize,Mombasa,77.23,98.32,484.9
+2023-08-13,Dry White Maize,Kisumu,67.71,84.65,664.5
+2023-08-13,Dry White Maize,Nakuru,61.71,78.69,658.0
+2023-08-13,Dry White Maize,Eldoret,59.58,74.59,661.9
+2023-08-13,Rosecoco Beans,Nairobi,131.95,155.68,1054.2
+2023-08-13,Rosecoco Beans,Mombasa,141.55,179.2,1017.9
+2023-08-13,Rosecoco Beans,Kisumu,126.71,150.57,1129.3
+2023-08-13,Rosecoco Beans,Nakuru,117.18,139.37,1225.3
+2023-08-13,Rosecoco Beans,Eldoret,109.47,131.9,1213.5
+2023-08-13,Irish Potatoes,Nairobi,45.91,55.85,432.5
+2023-08-13,Irish Potatoes,Mombasa,50.47,64.07,358.9
+2023-08-13,Irish Potatoes,Kisumu,44.34,55.19,391.8
+2023-08-13,Irish Potatoes,Nakuru,43.41,51.02,465.3
+2023-08-13,Irish Potatoes,Eldoret,41.41,51.88,484.0
+2023-08-13,Tomatoes,Nairobi,85.8,107.05,652.5
+2023-08-13,Tomatoes,Mombasa,80.79,94.41,656.6
+2023-08-13,Tomatoes,Kisumu,69.32,85.29,709.5
+2023-08-13,Tomatoes,Nakuru,71.3,89.28,806.4
+2023-08-13,Tomatoes,Eldoret,64.17,80.78,820.0
+2023-08-27,Dry White Maize,Nairobi,63.71,80.9,539.4
+2023-08-27,Dry White Maize,Mombasa,70.82,83.75,522.8
+2023-08-27,Dry White Maize,Kisumu,65.53,78.69,619.4
+2023-08-27,Dry White Maize,Nakuru,57.98,69.24,612.3
+2023-08-27,Dry White Maize,Eldoret,53.26,62.0,703.0
+2023-08-27,Rosecoco Beans,Nairobi,133.15,157.07,1077.6
+2023-08-27,Rosecoco Beans,Mombasa,136.99,166.55,966.0
+2023-08-27,Rosecoco Beans,Kisumu,130.18,152.59,1140.3
+2023-08-27,Rosecoco Beans,Nakuru,119.47,138.76,1171.6
+2023-08-27,Rosecoco Beans,Eldoret,109.38,131.92,1302.3
+2023-08-27,Irish Potatoes,Nairobi,44.32,56.52,438.3
+2023-08-27,Irish Potatoes,Mombasa,46.92,56.13,431.6
+2023-08-27,Irish Potatoes,Kisumu,46.15,56.88,483.7
+2023-08-27,Irish Potatoes,Nakuru,43.49,52.39,447.7
+2023-08-27,Irish Potatoes,Eldoret,37.41,45.8,504.5
+2023-08-27,Tomatoes,Nairobi,72.61,92.77,725.2
+2023-08-27,Tomatoes,Mombasa,79.17,98.25,637.0
+2023-08-27,Tomatoes,Kisumu,77.78,98.94,727.9
+2023-08-27,Tomatoes,Nakuru,66.38,83.48,755.3
+2023-08-27,Tomatoes,Eldoret,64.96,75.73,767.3
+2023-09-10,Dry White Maize,Nairobi,66.22,80.71,586.4
+2023-09-10,Dry White Maize,Mombasa,67.7,84.11,582.4
+2023-09-10,Dry White Maize,Kisumu,64.41,77.0,615.5
+2023-09-10,Dry White Maize,Nakuru,60.34,71.29,604.3
+2023-09-10,Dry White Maize,Eldoret,56.02,67.17,671.1
+2023-09-10,Rosecoco Beans,Nairobi,127.27,153.09,1055.3
+2023-09-10,Rosecoco Beans,Mombasa,143.41,170.63,1029.1
+2023-09-10,Rosecoco Beans,Kisumu,127.06,158.47,1124.4
+2023-09-10,Rosecoco Beans,Nakuru,113.6,135.52,1189.1
+2023-09-10,Rosecoco Beans,Eldoret,114.82,136.55,1258.6
+2023-09-10,Irish Potatoes,Nairobi,50.1,62.52,377.9
+2023-09-10,Irish Potatoes,Mombasa,47.28,55.28,396.9
+2023-09-10,Irish Potatoes,Kisumu,44.48,56.81,453.3
+2023-09-10,Irish Potatoes,Nakuru,37.34,45.03,431.5
+2023-09-10,Irish Potatoes,Eldoret,40.97,52.08,498.5
+2023-09-10,Tomatoes,Nairobi,76.94,89.46,654.3
+2023-09-10,Tomatoes,Mombasa,85.95,106.44,635.8
+2023-09-10,Tomatoes,Kisumu,80.88,98.03,667.5
+2023-09-10,Tomatoes,Nakuru,70.2,83.63,779.0
+2023-09-10,Tomatoes,Eldoret,62.99,79.53,834.0
+2023-09-24,Dry White Maize,Nairobi,66.48,80.1,625.1
+2023-09-24,Dry White Maize,Mombasa,66.88,81.09,544.3
+2023-09-24,Dry White Maize,Kisumu,64.18,76.58,536.2
+2023-09-24,Dry White Maize,Nakuru,57.22,72.62,602.3
+2023-09-24,Dry White Maize,Eldoret,55.25,66.79,645.1
+2023-09-24,Rosecoco Beans,Nairobi,132.65,155.94,1089.4
+2023-09-24,Rosecoco Beans,Mombasa,138.3,176.62,1058.2
+2023-09-24,Rosecoco Beans,Kisumu,124.98,145.25,1137.0
+2023-09-24,Rosecoco Beans,Nakuru,115.04,137.42,1222.5
+2023-09-24,Rosecoco Beans,Eldoret,109.08,134.23,1212.1
+2023-09-24,Irish Potatoes,Nairobi,45.07,54.39,408.5
+2023-09-24,Irish Potatoes,Mombasa,51.03,61.28,399.8
+2023-09-24,Irish Potatoes,Kisumu,43.46,52.82,467.9
+2023-09-24,Irish Potatoes,Nakuru,41.29,51.35,458.1
+2023-09-24,Irish Potatoes,Eldoret,38.2,44.46,479.6
+2023-09-24,Tomatoes,Nairobi,83.65,103.37,622.8
+2023-09-24,Tomatoes,Mombasa,78.44,92.94,632.5
+2023-09-24,Tomatoes,Kisumu,78.44,93.74,703.1
+2023-09-24,Tomatoes,Nakuru,64.93,75.55,807.2
+2023-09-24,Tomatoes,Eldoret,62.44,75.07,787.2
+2023-10-08,Dry White Maize,Nairobi,58.89,68.48,612.8
+2023-10-08,Dry White Maize,Mombasa,74.31,90.58,529.3
+2023-10-08,Dry White Maize,Kisumu,64.91,76.32,655.5
+2023-10-08,Dry White Maize,Nakuru,55.13,64.59,601.9
+2023-10-08,Dry White Maize,Eldoret,57.75,70.95,758.2
+2023-10-08,Rosecoco Beans,Nairobi,130.64,163.73,1101.6
+2023-10-08,Rosecoco Beans,Mombasa,138.66,167.64,987.6
+2023-10-08,Rosecoco Beans,Kisumu,126.05,155.28,1086.4
+2023-10-08,Rosecoco Beans,Nakuru,114.54,134.32,1238.6
+2023-10-08,Rosecoco Beans,Eldoret,116.0,145.16,1216.2
+2023-10-08,Irish Potatoes,Nairobi,45.42,54.82,462.4
+2023-10-08,Irish Potatoes,Mombasa,53.05,64.49,374.6
+2023-10-08,Irish Potatoes,Kisumu,47.18,59.96,412.1
+2023-10-08,Irish Potatoes,Nakuru,42.65,52.2,501.0
+2023-10-08,Irish Potatoes,Eldoret,37.6,44.39,528.9
+2023-10-08,Tomatoes,Nairobi,80.41,99.58,669.5
+2023-10-08,Tomatoes,Mombasa,86.99,107.55,637.9
+2023-10-08,Tomatoes,Kisumu,72.46,89.44,694.8
+2023-10-08,Tomatoes,Nakuru,73.83,92.13,765.7
+2023-10-08,Tomatoes,Eldoret,68.24,81.21,791.1
+2023-10-22,Dry White Maize,Nairobi,64.25,75.23,557.1
+2023-10-22,Dry White Maize,Mombasa,68.75,87.04,571.7
+2023-10-22,Dry White Maize,Kisumu,62.97,79.57,556.9
+2023-10-22,Dry White Maize,Nakuru,60.19,72.49,623.9
+2023-10-22,Dry White Maize,Eldoret,57.69,73.41,653.5
+2023-10-22,Rosecoco Beans,Nairobi,132.68,158.57,1073.2
+2023-10-22,Rosecoco Beans,Mombasa,141.04,171.41,1005.3
+2023-10-22,Rosecoco Beans,Kisumu,126.68,161.99,1158.4
+2023-10-22,Rosecoco Beans,Nakuru,118.45,144.51,1135.7
+2023-10-22,Rosecoco Beans,Eldoret,114.04,136.82,1292.9
+2023-10-22,Irish Potatoes,Nairobi,49.21,59.81,420.1
+2023-10-22,Irish Potatoes,Mombasa,51.48,59.92,401.0
+2023-10-22,Irish Potatoes,Kisumu,43.11,55.16,387.2
+2023-10-22,Irish Potatoes,Nakuru,42.72,51.69,470.0
+2023-10-22,Irish Potatoes,Eldoret,39.55,46.45,547.5
+2023-10-22,Tomatoes,Nairobi,78.44,96.02,643.0
+2023-10-22,Tomatoes,Mombasa,88.18,109.97,648.0
+2023-10-22,Tomatoes,Kisumu,73.7,92.76,735.0
+2023-10-22,Tomatoes,Nakuru,68.88,85.82,737.6
+2023-10-22,Tomatoes,Eldoret,58.61,71.0,796.8
+2023-11-05,Dry White Maize,Nairobi,68.47,81.58,583.3
+2023-11-05,Dry White Maize,Mombasa,74.15,87.01,491.0
+2023-11-05,Dry White Maize,Kisumu,66.69,80.08,615.3
+2023-11-05,Dry White Maize,Nakuru,63.78,75.59,610.5
+2023-11-05,Dry White Maize,Eldoret,60.18,70.34,691.3
+2023-11-05,Rosecoco Beans,Nairobi,133.98,159.35,1065.1
+2023-11-05,Rosecoco Beans,Mombasa,140.2,170.11,1042.9
+2023-11-05,Rosecoco Beans,Kisumu,128.44,157.75,1072.4
+2023-11-05,Rosecoco Beans,Nakuru,113.0,133.09,1184.4
+2023-11-05,Rosecoco Beans,Eldoret,111.37,134.15,1287.3
+2023-11-05,Irish Potatoes,Nairobi,46.59,59.33,447.5
+2023-11-05,Irish Potatoes,Mombasa,54.43,66.24,437.4
+2023-11-05,Irish Potatoes,Kisumu,44.28,55.32,450.4
+2023-11-05,Irish Potatoes,Nakuru,42.1,50.31,462.8
+2023-11-05,Irish Potatoes,Eldoret,37.22,43.3,528.4
+2023-11-05,Tomatoes,Nairobi,79.41,97.68,710.5
+2023-11-05,Tomatoes,Mombasa,83.8,104.7,690.7
+2023-11-05,Tomatoes,Kisumu,80.63,99.51,705.1
+2023-11-05,Tomatoes,Nakuru,71.48,84.25,790.1
+2023-11-05,Tomatoes,Eldoret,68.57,82.62,779.2
+2023-11-19,Dry White Maize,Nairobi,70.29,82.96,545.6
+2023-11-19,Dry White Maize,Mombasa,71.62,90.79,532.8
+2023-11-19,Dry White Maize,Kisumu,72.36,86.91,594.7
+2023-11-19,Dry White Maize,Nakuru,60.22,71.87,658.2
+2023-11-19,Dry White Maize,Eldoret,58.91,72.93,614.5
+2023-11-19,Rosecoco Beans,Nairobi,130.43,165.58,1111.8
+2023-11-19,Rosecoco Beans,Mombasa,146.07,184.27,986.0
+2023-11-19,Rosecoco Beans,Kisumu,129.24,153.46,1081.9
+2023-11-19,Rosecoco Beans,Nakuru,119.38,144.19,1255.1
+2023-11-19,Rosecoco Beans,Eldoret,115.04,134.37,1282.3
+2023-11-19,Irish Potatoes,Nairobi,45.66,57.03,416.4
+2023-11-19,Irish Potatoes,Mombasa,59.05,68.89,344.7
+2023-11-19,Irish Potatoes,Kisumu,45.68,54.39,432.0
+2023-11-19,Irish Potatoes,Nakuru,43.49,53.84,432.9
+2023-11-19,Irish Potatoes,Eldoret,41.93,50.93,545.9
+2023-11-19,Tomatoes,Nairobi,86.03,105.49,696.0
+2023-11-19,Tomatoes,Mombasa,88.25,111.17,653.4
+2023-11-19,Tomatoes,Kisumu,86.56,105.84,731.1
+2023-11-19,Tomatoes,Nakuru,74.05,91.1,774.0
+2023-11-19,Tomatoes,Eldoret,63.38,77.6,783.6
+2023-12-03,Dry White Maize,Nairobi,69.9,86.4,545.6
+2023-12-03,Dry White Maize,Mombasa,74.67,87.36,549.8
+2023-12-03,Dry White Maize,Kisumu,68.43,81.14,623.7
+2023-12-03,Dry White Maize,Nakuru,58.71,72.2,641.4
+2023-12-03,Dry White Maize,Eldoret,59.99,75.97,655.5
+2023-12-03,Rosecoco Beans,Nairobi,134.07,168.48,1066.3
+2023-12-03,Rosecoco Beans,Mombasa,140.45,162.93,996.0
+2023-12-03,Rosecoco Beans,Kisumu,129.96,158.44,1077.0
+2023-12-03,Rosecoco Beans,Nakuru,120.98,147.8,1244.7
+2023-12-03,Rosecoco Beans,Eldoret,116.57,147.35,1259.1
+2023-12-03,Irish Potatoes,Nairobi,50.83,62.39,452.6
+2023-12-03,Irish Potatoes,Mombasa,53.15,67.89,431.9
+2023-12-03,Irish Potatoes,Kisumu,52.82,63.29,429.6
+2023-12-03,Irish Potatoes,Nakuru,48.79,57.55,473.3
+2023-12-03,Irish Potatoes,Eldoret,46.29,55.39,512.8
+2023-12-03,Tomatoes,Nairobi,86.31,106.73,671.0
+2023-12-03,Tomatoes,Mombasa,84.93,106.46,638.3
+2023-12-03,Tomatoes,Kisumu,79.75,97.31,685.2
+2023-12-03,Tomatoes,Nakuru,70.58,82.74,799.3
+2023-12-03,Tomatoes,Eldoret,67.74,83.22,839.1
+2023-12-17,Dry White Maize,Nairobi,71.52,89.54,585.9
+2023-12-17,Dry White Maize,Mombasa,76.59,94.45,478.5
+2023-12-17,Dry White Maize,Kisumu,72.1,92.12,651.0
+2023-12-17,Dry White Maize,Nakuru,60.65,76.03,594.8
+2023-12-17,Dry White Maize,Eldoret,59.72,72.66,735.9
+2023-12-17,Rosecoco Beans,Nairobi,136.75,161.01,1065.7
+2023-12-17,Rosecoco Beans,Mombasa,143.0,178.67,1042.1
+2023-12-17,Rosecoco Beans,Kisumu,128.46,155.08,1127.5
+2023-12-17,Rosecoco Beans,Nakuru,116.7,141.03,1238.1
+2023-12-17,Rosecoco Beans,Eldoret,118.35,148.72,1261.2
+2023-12-17,Irish Potatoes,Nairobi,57.84,67.23,420.6
+2023-12-17,Irish Potatoes,Mombasa,55.32,68.93,382.1
+2023-12-17,Irish Potatoes,Kisumu,49.94,59.86,469.0
+2023-12-17,Irish Potatoes,Nakuru,47.44,58.22,453.0
+2023-12-17,Irish Potatoes,Eldoret,45.36,55.36,519.8
+2023-12-17,Tomatoes,Nairobi,85.44,101.6,674.5
+2023-12-17,Tomatoes,Mombasa,87.52,109.1,673.4
+2023-12-17,Tomatoes,Kisumu,69.88,81.45,720.9
+2023-12-17,Tomatoes,Nakuru,71.37,90.57,727.4
+2023-12-17,Tomatoes,Eldoret,68.15,84.02,802.0
+2023-12-31,Dry White Maize,Nairobi,71.18,88.03,581.2
+2023-12-31,Dry White Maize,Mombasa,76.41,97.1,564.1
+2023-12-31,Dry White Maize,Kisumu,70.97,88.71,598.6
+2023-12-31,Dry White Maize,Nakuru,62.5,75.6,684.6
+2023-12-31,Dry White Maize,Eldoret,62.54,74.79,680.6
+2023-12-31,Rosecoco Beans,Nairobi,137.19,163.18,1098.0
+2023-12-31,Rosecoco Beans,Mombasa,141.56,168.64,995.4
+2023-12-31,Rosecoco Beans,Kisumu,130.56,151.79,1112.8
+2023-12-31,Rosecoco Beans,Nakuru,122.63,153.82,1201.6
+2023-12-31,Rosecoco Beans,Eldoret,116.67,147.29,1241.4
+2023-12-31,Irish Potatoes,Nairobi,56.91,72.06,410.3
+2023-12-31,Irish Potatoes,Mombasa,59.06,71.78,432.7
+2023-12-31,Irish Potatoes,Kisumu,50.01,62.24,480.3
+2023-12-31,Irish Potatoes,Nakuru,48.15,55.99,528.5
+2023-12-31,Irish Potatoes,Eldoret,48.72,58.83,521.0
+2023-12-31,Tomatoes,Nairobi,84.98,103.97,686.5
+2023-12-31,Tomatoes,Mombasa,96.75,112.42,624.2
+2023-12-31,Tomatoes,Kisumu,82.86,101.13,708.8
+2023-12-31,Tomatoes,Nakuru,79.71,97.17,715.4
+2023-12-31,Tomatoes,Eldoret,68.35,85.31,780.7
+2024-01-14,Dry White Maize,Nairobi,67.12,84.15,539.1
+2024-01-14,Dry White Maize,Mombasa,73.74,93.03,525.1
+2024-01-14,Dry White Maize,Kisumu,76.07,93.81,623.8
+2024-01-14,Dry White Maize,Nakuru,69.93,87.56,636.1
+2024-01-14,Dry White Maize,Eldoret,61.19,74.29,676.8
+2024-01-14,Rosecoco Beans,Nairobi,141.86,175.63,1052.2
+2024-01-14,Rosecoco Beans,Mombasa,151.27,181.64,1037.1
+2024-01-14,Rosecoco Beans,Kisumu,130.15,163.78,1109.7
+2024-01-14,Rosecoco Beans,Nakuru,123.51,151.79,1215.3
+2024-01-14,Rosecoco Beans,Eldoret,124.23,144.39,1268.9
+2024-01-14,Irish Potatoes,Nairobi,56.18,66.91,459.9
+2024-01-14,Irish Potatoes,Mombasa,60.08,72.05,446.1
+2024-01-14,Irish Potatoes,Kisumu,49.46,61.94,452.8
+2024-01-14,Irish Potatoes,Nakuru,47.26,59.81,466.1
+2024-01-14,Irish Potatoes,Eldoret,49.17,61.6,487.2
+2024-01-14,Tomatoes,Nairobi,89.47,104.07,704.0
+2024-01-14,Tomatoes,Mombasa,87.5,109.68,608.3
+2024-01-14,Tomatoes,Kisumu,75.39,90.41,687.3
+2024-01-14,Tomatoes,Nakuru,78.33,92.83,785.9
+2024-01-14,Tomatoes,Eldoret,74.79,89.19,829.8
+2024-01-28,Dry White Maize,Nairobi,76.16,91.59,563.2
+2024-01-28,Dry White Maize,Mombasa,82.85,100.48,584.5
+2024-01-28,Dry White Maize,Kisumu,73.71,89.43,563.1
+2024-01-28,Dry White Maize,Nakuru,66.83,80.57,589.1
+2024-01-28,Dry White Maize,Eldoret,61.85,73.27,676.6
+2024-01-28,Rosecoco Beans,Nairobi,136.05,159.33,1123.3
+2024-01-28,Rosecoco Beans,Mombasa,151.94,189.46,1077.0
+2024-01-28,Rosecoco Beans,Kisumu,139.47,163.8,1152.6
+2024-01-28,Rosecoco Beans,Nakuru,121.62,152.02,1215.6
+2024-01-28,Rosecoco Beans,Eldoret,119.54,152.8,1284.5
+2024-01-28,Irish Potatoes,Nairobi,58.13,69.21,401.6
+2024-01-28,Irish Potatoes,Mombasa,63.54,73.76,423.2
+2024-01-28,Irish Potatoes,Kisumu,56.72,71.63,412.5
+2024-01-28,Irish Potatoes,Nakuru,46.71,58.87,536.0
+2024-01-28,Irish Potatoes,Eldoret,43.67,52.23,523.4
+2024-01-28,Tomatoes,Nairobi,92.74,114.74,685.7
+2024-01-28,Tomatoes,Mombasa,92.72,118.14,664.5
+2024-01-28,Tomatoes,Kisumu,87.37,104.74,748.7
+2024-01-28,Tomatoes,Nakuru,83.93,103.05,783.5
+2024-01-28,Tomatoes,Eldoret,80.28,99.82,812.6
+2024-02-11,Dry White Maize,Nairobi,75.71,95.11,560.8
+2024-02-11,Dry White Maize,Mombasa,82.92,99.89,502.9
+2024-02-11,Dry White Maize,Kisumu,72.32,85.39,597.2
+2024-02-11,Dry White Maize,Nakuru,74.04,92.48,608.0
+2024-02-11,Dry White Maize,Eldoret,65.9,83.4,649.0
+2024-02-11,Rosecoco Beans,Nairobi,142.57,173.89,1097.0
+2024-02-11,Rosecoco Beans,Mombasa,149.02,189.12,1057.3
+2024-02-11,Rosecoco Beans,Kisumu,137.08,171.9,1143.9
+2024-02-11,Rosecoco Beans,Nakuru,123.89,144.22,1267.6
+2024-02-11,Rosecoco Beans,Eldoret,126.03,146.9,1218.9
+2024-02-11,Irish Potatoes,Nairobi,55.41,67.77,456.9
+2024-02-11,Irish Potatoes,Mombasa,62.48,79.2,406.1
+2024-02-11,Irish Potatoes,Kisumu,65.11,76.41,490.1
+2024-02-11,Irish Potatoes,Nakuru,43.67,55.14,491.8
+2024-02-11,Irish Potatoes,Eldoret,49.1,60.51,496.3
+2024-02-11,Tomatoes,Nairobi,90.22,109.74,666.1
+2024-02-11,Tomatoes,Mombasa,100.48,124.47,633.9
+2024-02-11,Tomatoes,Kisumu,86.16,107.35,736.8
+2024-02-11,Tomatoes,Nakuru,76.26,96.26,772.9
+2024-02-11,Tomatoes,Eldoret,81.41,95.7,819.9
+2024-02-25,Dry White Maize,Nairobi,78.22,91.51,563.8
+2024-02-25,Dry White Maize,Mombasa,83.48,105.72,552.8
+2024-02-25,Dry White Maize,Kisumu,75.89,89.71,601.4
+2024-02-25,Dry White Maize,Nakuru,67.76,86.52,615.7
+2024-02-25,Dry White Maize,Eldoret,64.71,79.55,635.0
+2024-02-25,Rosecoco Beans,Nairobi,145.98,171.64,1051.9
+2024-02-25,Rosecoco Beans,Mombasa,147.81,181.74,1038.6
+2024-02-25,Rosecoco Beans,Kisumu,139.13,176.52,1114.5
+2024-02-25,Rosecoco Beans,Nakuru,127.27,150.66,1219.0
+2024-02-25,Rosecoco Beans,Eldoret,123.36,143.6,1281.8
+2024-02-25,Irish Potatoes,Nairobi,60.21,72.17,411.4
+2024-02-25,Irish Potatoes,Mombasa,59.93,71.99,386.7
+2024-02-25,Irish Potatoes,Kisumu,53.98,66.36,401.2
+2024-02-25,Irish Potatoes,Nakuru,51.82,63.97,484.9
+2024-02-25,Irish Potatoes,Eldoret,50.35,60.09,495.7
+2024-02-25,Tomatoes,Nairobi,95.51,114.66,618.1
+2024-02-25,Tomatoes,Mombasa,102.82,129.23,628.5
+2024-02-25,Tomatoes,Kisumu,86.18,106.83,708.9
+2024-02-25,Tomatoes,Nakuru,83.19,101.68,742.1
+2024-02-25,Tomatoes,Eldoret,85.86,106.22,811.1
+2024-03-10,Dry White Maize,Nairobi,78.49,93.19,568.0
+2024-03-10,Dry White Maize,Mombasa,80.88,99.16,539.6
+2024-03-10,Dry White Maize,Kisumu,73.71,88.22,646.7
+2024-03-10,Dry White Maize,Nakuru,62.98,73.68,672.1
+2024-03-10,Dry White Maize,Eldoret,68.84,83.14,640.3
+2024-03-10,Rosecoco Beans,Nairobi,152.91,180.95,1046.6
+2024-03-10,Rosecoco Beans,Mombasa,153.49,178.36,999.9
+2024-03-10,Rosecoco Beans,Kisumu,139.0,171.26,1089.8
+2024-03-10,Rosecoco Beans,Nakuru,132.07,161.52,1261.3
+2024-03-10,Rosecoco Beans,Eldoret,124.37,147.71,1239.6
+2024-03-10,Irish Potatoes,Nairobi,64.26,77.43,416.5
+2024-03-10,Irish Potatoes,Mombasa,65.69,81.2,412.4
+2024-03-10,Irish Potatoes,Kisumu,54.32,67.91,402.1
+2024-03-10,Irish Potatoes,Nakuru,59.26,73.08,537.2
+2024-03-10,Irish Potatoes,Eldoret,54.36,69.31,481.2
+2024-03-10,Tomatoes,Nairobi,99.04,125.59,677.8
+2024-03-10,Tomatoes,Mombasa,110.65,134.57,631.7
+2024-03-10,Tomatoes,Kisumu,99.94,115.93,759.3
+2024-03-10,Tomatoes,Nakuru,86.29,103.32,804.2
+2024-03-10,Tomatoes,Eldoret,88.52,112.87,780.8
+2024-03-24,Dry White Maize,Nairobi,80.01,94.19,582.6
+2024-03-24,Dry White Maize,Mombasa,84.33,105.99,489.9
+2024-03-24,Dry White Maize,Kisumu,77.32,96.99,581.4
+2024-03-24,Dry White Maize,Nakuru,68.49,81.04,614.6
+2024-03-24,Dry White Maize,Eldoret,67.72,86.38,656.8
+2024-03-24,Rosecoco Beans,Nairobi,142.76,167.72,1148.2
+2024-03-24,Rosecoco Beans,Mombasa,152.51,179.69,945.9
+2024-03-24,Rosecoco Beans,Kisumu,135.78,169.9,1133.3
+2024-03-24,Rosecoco Beans,Nakuru,130.72,156.52,1213.8
+2024-03-24,Rosecoco Beans,Eldoret,127.26,154.82,1292.0
+2024-03-24,Irish Potatoes,Nairobi,59.48,69.89,407.2
+2024-03-24,Irish Potatoes,Mombasa,64.41,75.26,368.8
+2024-03-24,Irish Potatoes,Kisumu,66.46,79.82,432.5
+2024-03-24,Irish Potatoes,Nakuru,53.89,64.98,567.1
+2024-03-24,Irish Potatoes,Eldoret,54.39,66.14,490.7
+2024-03-24,Tomatoes,Nairobi,88.2,109.63,654.5
+2024-03-24,Tomatoes,Mombasa,104.02,123.47,594.2
+2024-03-24,Tomatoes,Kisumu,106.09,130.75,768.7
+2024-03-24,Tomatoes,Nakuru,83.51,105.58,749.4
+2024-03-24,Tomatoes,Eldoret,79.3,101.15,750.9
+2024-04-07,Dry White Maize,Nairobi,74.59,94.27,591.6
+2024-04-07,Dry White Maize,Mombasa,81.82,97.62,583.0
+2024-04-07,Dry White Maize,Kisumu,75.62,91.53,624.0
+2024-04-07,Dry White Maize,Nakuru,73.79,86.33,564.9
+2024-04-07,Dry White Maize,Eldoret,70.98,84.4,698.9
+2024-04-07,Rosecoco Beans,Nairobi,140.12,173.73,1087.0
+2024-04-07,Rosecoco Beans,Mombasa,157.15,195.66,1049.6
+2024-04-07,Rosecoco Beans,Kisumu,134.92,162.59,1096.4
+2024-04-07,Rosecoco Beans,Nakuru,122.97,148.29,1204.6
+2024-04-07,Rosecoco Beans,Eldoret,121.13,152.05,1242.8
+2024-04-07,Irish Potatoes,Nairobi,65.11,76.45,417.4
+2024-04-07,Irish Potatoes,Mombasa,64.94,80.57,373.5
+2024-04-07,Irish Potatoes,Kisumu,62.27,75.18,423.3
+2024-04-07,Irish Potatoes,Nakuru,55.2,69.25,451.0
+2024-04-07,Irish Potatoes,Eldoret,55.77,68.19,468.6
+2024-04-07,Tomatoes,Nairobi,103.92,128.38,665.5
+2024-04-07,Tomatoes,Mombasa,103.23,120.06,598.9
+2024-04-07,Tomatoes,Kisumu,92.85,118.25,703.2
+2024-04-07,Tomatoes,Nakuru,95.35,119.78,805.2
+2024-04-07,Tomatoes,Eldoret,82.63,98.36,742.1
+2024-04-21,Dry White Maize,Nairobi,78.51,100.24,546.4
+2024-04-21,Dry White Maize,Mombasa,82.43,96.09,568.3
+2024-04-21,Dry White Maize,Kisumu,68.06,81.1,612.1
+2024-04-21,Dry White Maize,Nakuru,70.38,88.15,618.5
+2024-04-21,Dry White Maize,Eldoret,65.04,78.58,658.9
+2024-04-21,Rosecoco Beans,Nairobi,140.77,177.56,1130.6
+2024-04-21,Rosecoco Beans,Mombasa,154.68,190.87,996.7
+2024-04-21,Rosecoco Beans,Kisumu,139.53,165.67,1060.7
+2024-04-21,Rosecoco Beans,Nakuru,129.96,162.01,1200.6
+2024-04-21,Rosecoco Beans,Eldoret,122.46,149.36,1246.7
+2024-04-21,Irish Potatoes,Nairobi,61.99,73.88,455.7
+2024-04-21,Irish Potatoes,Mombasa,63.59,79.91,374.9
+2024-04-21,Irish Potatoes,Kisumu,63.5,80.97,410.5
+2024-04-21,Irish Potatoes,Nakuru,54.32,66.8,491.8
+2024-04-21,Irish Potatoes,Eldoret,57.18,70.17,474.8
+2024-04-21,Tomatoes,Nairobi,96.11,116.08,648.5
+2024-04-21,Tomatoes,Mombasa,100.7,117.91,624.0
+2024-04-21,Tomatoes,Kisumu,85.86,103.77,670.4
+2024-04-21,Tomatoes,Nakuru,86.12,105.41,813.4
+2024-04-21,Tomatoes,Eldoret,75.3,88.28,840.9
+2024-05-05,Dry White Maize,Nairobi,81.52,103.24,556.4
+2024-05-05,Dry White Maize,Mombasa,81.09,94.86,573.2
+2024-05-05,Dry White Maize,Kisumu,77.73,90.55,588.1
+2024-05-05,Dry White Maize,Nakuru,65.92,78.63,625.1
+2024-05-05,Dry White Maize,Eldoret,61.95,79.17,668.6
+2024-05-05,Rosecoco Beans,Nairobi,143.46,177.57,1107.2
+2024-05-05,Rosecoco Beans,Mombasa,152.74,181.64,1022.5
+2024-05-05,Rosecoco Beans,Kisumu,143.37,180.73,1123.0
+2024-05-05,Rosecoco Beans,Nakuru,125.75,154.44,1232.2
+2024-05-05,Rosecoco Beans,Eldoret,118.84,146.14,1297.1
+2024-05-05,Irish Potatoes,Nairobi,55.36,70.72,383.5
+2024-05-05,Irish Potatoes,Mombasa,63.65,81.33,354.8
+2024-05-05,Irish Potatoes,Kisumu,59.38,71.52,419.0
+2024-05-05,Irish Potatoes,Nakuru,60.56,72.58,437.3
+2024-05-05,Irish Potatoes,Eldoret,47.19,55.5,559.1
+2024-05-05,Tomatoes,Nairobi,103.41,123.02,618.0
+2024-05-05,Tomatoes,Mombasa,98.55,125.92,639.1
+2024-05-05,Tomatoes,Kisumu,93.65,113.98,671.0
+2024-05-05,Tomatoes,Nakuru,82.67,101.89,816.1
+2024-05-05,Tomatoes,Eldoret,81.17,100.44,753.1
+2024-05-19,Dry White Maize,Nairobi,69.59,84.61,542.4
+2024-05-19,Dry White Maize,Mombasa,80.56,99.43,531.3
+2024-05-19,Dry White Maize,Kisumu,71.66,91.32,588.8
+2024-05-19,Dry White Maize,Nakuru,70.29,86.25,672.1
+2024-05-19,Dry White Maize,Eldoret,68.15,86.15,676.5
+2024-05-19,Rosecoco Beans,Nairobi,145.3,169.69,1122.1
+2024-05-19,Rosecoco Beans,Mombasa,151.23,192.62,979.6
+2024-05-19,Rosecoco Beans,Kisumu,138.1,168.33,1070.7
+2024-05-19,Rosecoco Beans,Nakuru,126.2,161.33,1144.0
+2024-05-19,Rosecoco Beans,Eldoret,123.55,151.3,1298.8
+2024-05-19,Irish Potatoes,Nairobi,57.83,71.04,404.7
+2024-05-19,Irish Potatoes,Mombasa,68.4,80.53,350.8
+2024-05-19,Irish Potatoes,Kisumu,52.83,63.28,430.0
+2024-05-19,Irish Potatoes,Nakuru,57.87,72.07,480.5
+2024-05-19,Irish Potatoes,Eldoret,50.3,64.25,511.8
+2024-05-19,Tomatoes,Nairobi,89.54,111.71,661.5
+2024-05-19,Tomatoes,Mombasa,99.19,122.22,620.3
+2024-05-19,Tomatoes,Kisumu,91.37,107.98,687.0
+2024-05-19,Tomatoes,Nakuru,81.42,95.61,737.7
+2024-05-19,Tomatoes,Eldoret,90.41,111.1,838.5
+2024-06-02,Dry White Maize,Nairobi,77.9,94.17,562.1
+2024-06-02,Dry White Maize,Mombasa,79.97,96.06,520.3
+2024-06-02,Dry White Maize,Kisumu,75.39,93.85,604.2
+2024-06-02,Dry White Maize,Nakuru,70.01,82.76,614.0
+2024-06-02,Dry White Maize,Eldoret,63.63,81.34,679.2
+2024-06-02,Rosecoco Beans,Nairobi,140.01,175.04,1065.4
+2024-06-02,Rosecoco Beans,Mombasa,150.46,185.48,1016.9
+2024-06-02,Rosecoco Beans,Kisumu,138.79,167.21,1116.5
+2024-06-02,Rosecoco Beans,Nakuru,130.83,160.07,1280.1
+2024-06-02,Rosecoco Beans,Eldoret,124.74,145.11,1267.5
+2024-06-02,Irish Potatoes,Nairobi,61.42,77.58,406.9
+2024-06-02,Irish Potatoes,Mombasa,63.64,78.56,396.5
+2024-06-02,Irish Potatoes,Kisumu,57.34,68.89,460.3
+2024-06-02,Irish Potatoes,Nakuru,57.19,70.46,431.0
+2024-06-02,Irish Potatoes,Eldoret,44.0,54.77,471.7
+2024-06-02,Tomatoes,Nairobi,94.12,110.86,672.8
+2024-06-02,Tomatoes,Mombasa,98.4,114.6,636.1
+2024-06-02,Tomatoes,Kisumu,78.55,99.99,688.2
+2024-06-02,Tomatoes,Nakuru,84.24,100.66,741.7
+2024-06-02,Tomatoes,Eldoret,77.87,95.17,815.4
+2024-06-16,Dry White Maize,Nairobi,76.91,94.79,550.8
+2024-06-16,Dry White Maize,Mombasa,85.04,108.22,534.6
+2024-06-16,Dry White Maize,Kisumu,75.28,90.84,571.8
+2024-06-16,Dry White Maize,Nakuru,65.68,80.56,643.1
+2024-06-16,Dry White Maize,Eldoret,62.81,74.66,691.0
+2024-06-16,Rosecoco Beans,Nairobi,141.44,170.93,1068.1
+2024-06-16,Rosecoco Beans,Mombasa,145.93,185.41,1069.8
+2024-06-16,Rosecoco Beans,Kisumu,139.06,173.12,1056.6
+2024-06-16,Rosecoco Beans,Nakuru,126.79,154.99,1201.2
+2024-06-16,Rosecoco Beans,Eldoret,119.48,146.16,1244.1
+2024-06-16,Irish Potatoes,Nairobi,53.02,64.01,411.8
+2024-06-16,Irish Potatoes,Mombasa,58.16,69.7,396.0
+2024-06-16,Irish Potatoes,Kisumu,52.97,67.45,447.6
+2024-06-16,Irish Potatoes,Nakuru,47.72,55.83,493.0
+2024-06-16,Irish Potatoes,Eldoret,50.24,61.66,502.1
+2024-06-16,Tomatoes,Nairobi,87.22,111.56,669.4
+2024-06-16,Tomatoes,Mombasa,97.05,120.72,591.8
+2024-06-16,Tomatoes,Kisumu,86.38,110.01,704.4
+2024-06-16,Tomatoes,Nakuru,78.87,100.01,803.3
+2024-06-16,Tomatoes,Eldoret,71.41,89.17,788.6
+2024-06-30,Dry White Maize,Nairobi,72.69,86.96,569.4
+2024-06-30,Dry White Maize,Mombasa,80.78,94.21,607.4
+2024-06-30,Dry White Maize,Kisumu,73.67,91.99,533.9
+2024-06-30,Dry White Maize,Nakuru,64.21,77.34,635.5
+2024-06-30,Dry White Maize,Eldoret,61.24,71.76,604.1
+2024-06-30,Rosecoco Beans,Nairobi,145.28,180.94,1066.1
+2024-06-30,Rosecoco Beans,Mombasa,150.55,178.37,1026.8
+2024-06-30,Rosecoco Beans,Kisumu,135.2,171.79,1113.5
+2024-06-30,Rosecoco Beans,Nakuru,126.1,160.26,1256.9
+2024-06-30,Rosecoco Beans,Eldoret,121.72,153.08,1267.3
+2024-06-30,Irish Potatoes,Nairobi,59.7,76.32,353.1
+2024-06-30,Irish Potatoes,Mombasa,60.24,75.93,376.1
+2024-06-30,Irish Potatoes,Kisumu,55.27,65.75,445.8
+2024-06-30,Irish Potatoes,Nakuru,46.06,55.77,424.7
+2024-06-30,Irish Potatoes,Eldoret,41.39,51.12,474.3
+2024-06-30,Tomatoes,Nairobi,90.75,113.29,744.9
+2024-06-30,Tomatoes,Mombasa,93.07,112.61,688.3
+2024-06-30,Tomatoes,Kisumu,82.54,104.67,718.4
+2024-06-30,Tomatoes,Nakuru,81.06,99.87,734.2
+2024-06-30,Tomatoes,Eldoret,72.43,90.07,778.5
+2024-07-14,Dry White Maize,Nairobi,68.86,81.72,585.3
+2024-07-14,Dry White Maize,Mombasa,76.46,96.97,524.4
+2024-07-14,Dry White Maize,Kisumu,68.67,82.35,589.6
+2024-07-14,Dry White Maize,Nakuru,66.46,82.52,630.3
+2024-07-14,Dry White Maize,Eldoret,64.14,78.53,653.9
+2024-07-14,Rosecoco Beans,Nairobi,137.53,161.33,1123.8
+2024-07-14,Rosecoco Beans,Mombasa,151.56,191.89,1055.9
+2024-07-14,Rosecoco Beans,Kisumu,137.83,168.12,1105.9
+2024-07-14,Rosecoco Beans,Nakuru,130.31,158.49,1283.5
+2024-07-14,Rosecoco Beans,Eldoret,119.99,151.18,1280.4
+2024-07-14,Irish Potatoes,Nairobi,55.85,70.19,475.2
+2024-07-14,Irish Potatoes,Mombasa,57.55,69.78,443.2
+2024-07-14,Irish Potatoes,Kisumu,54.8,63.84,472.8
+2024-07-14,Irish Potatoes,Nakuru,52.94,62.61,458.0
+2024-07-14,Irish Potatoes,Eldoret,46.47,57.08,525.4
+2024-07-14,Tomatoes,Nairobi,90.05,114.73,677.0
+2024-07-14,Tomatoes,Mombasa,95.71,113.33,629.7
+2024-07-14,Tomatoes,Kisumu,80.86,95.28,682.4
+2024-07-14,Tomatoes,Nakuru,76.48,90.41,776.5
+2024-07-14,Tomatoes,Eldoret,75.81,91.93,841.3
+2024-07-28,Dry White Maize,Nairobi,71.99,85.63,563.2
+2024-07-28,Dry White Maize,Mombasa,73.1,86.05,528.9
+2024-07-28,Dry White Maize,Kisumu,70.07,87.04,585.9
+2024-07-28,Dry White Maize,Nakuru,61.02,75.31,658.2
+2024-07-28,Dry White Maize,Eldoret,63.62,76.63,727.7
+2024-07-28,Rosecoco Beans,Nairobi,138.07,164.03,1096.7
+2024-07-28,Rosecoco Beans,Mombasa,143.85,180.91,1044.1
+2024-07-28,Rosecoco Beans,Kisumu,133.41,158.35,1102.6
+2024-07-28,Rosecoco Beans,Nakuru,120.02,140.29,1184.9
+2024-07-28,Rosecoco Beans,Eldoret,113.51,144.44,1213.6
+2024-07-28,Irish Potatoes,Nairobi,50.63,62.47,409.3
+2024-07-28,Irish Potatoes,Mombasa,50.81,63.1,417.3
+2024-07-28,Irish Potatoes,Kisumu,48.4,61.88,423.2
+2024-07-28,Irish Potatoes,Nakuru,39.47,46.51,497.5
+2024-07-28,Irish Potatoes,Eldoret,41.38,48.72,493.6
+2024-07-28,Tomatoes,Nairobi,82.43,105.19,671.6
+2024-07-28,Tomatoes,Mombasa,99.43,119.73,642.5
+2024-07-28,Tomatoes,Kisumu,89.79,105.71,713.0
+2024-07-28,Tomatoes,Nakuru,68.12,83.45,777.7
+2024-07-28,Tomatoes,Eldoret,72.28,91.13,830.1
+2024-08-11,Dry White Maize,Nairobi,66.85,80.92,628.5
+2024-08-11,Dry White Maize,Mombasa,71.82,87.14,559.8
+2024-08-11,Dry White Maize,Kisumu,66.52,79.77,606.6
+2024-08-11,Dry White Maize,Nakuru,59.5,70.49,666.8
+2024-08-11,Dry White Maize,Eldoret,60.25,71.3,685.8
+2024-08-11,Rosecoco Beans,Nairobi,139.25,171.87,1054.3
+2024-08-11,Rosecoco Beans,Mombasa,148.57,185.96,995.7
+2024-08-11,Rosecoco Beans,Kisumu,128.83,152.74,1141.2
+2024-08-11,Rosecoco Beans,Nakuru,122.49,151.68,1223.9
+2024-08-11,Rosecoco Beans,Eldoret,114.59,143.58,1320.6
+2024-08-11,Irish Potatoes,Nairobi,50.29,59.65,421.8
+2024-08-11,Irish Potatoes,Mombasa,52.92,63.83,396.2
+2024-08-11,Irish Potatoes,Kisumu,47.42,57.53,439.1
+2024-08-11,Irish Potatoes,Nakuru,44.14,54.74,450.9
+2024-08-11,Irish Potatoes,Eldoret,42.35,51.99,549.1
+2024-08-11,Tomatoes,Nairobi,85.12,106.73,711.0
+2024-08-11,Tomatoes,Mombasa,89.96,109.41,672.1
+2024-08-11,Tomatoes,Kisumu,81.65,103.84,694.2
+2024-08-11,Tomatoes,Nakuru,69.08,85.21,829.8
+2024-08-11,Tomatoes,Eldoret,69.09,85.75,739.0
+2024-08-25,Dry White Maize,Nairobi,69.98,81.25,559.1
+2024-08-25,Dry White Maize,Mombasa,75.19,94.91,528.2
+2024-08-25,Dry White Maize,Kisumu,65.54,77.62,647.8
+2024-08-25,Dry White Maize,Nakuru,63.02,79.46,655.1
+2024-08-25,Dry White Maize,Eldoret,55.63,68.43,716.5
+2024-08-25,Rosecoco Beans,Nairobi,137.1,170.61,1055.7
+2024-08-25,Rosecoco Beans,Mombasa,144.58,177.46,1031.3
+2024-08-25,Rosecoco Beans,Kisumu,132.9,160.79,1107.6
+2024-08-25,Rosecoco Beans,Nakuru,116.96,137.9,1204.4
+2024-08-25,Rosecoco Beans,Eldoret,112.46,143.72,1255.8
+2024-08-25,Irish Potatoes,Nairobi,47.47,60.63,368.2
+2024-08-25,Irish Potatoes,Mombasa,52.81,64.08,387.3
+2024-08-25,Irish Potatoes,Kisumu,48.54,58.53,425.0
+2024-08-25,Irish Potatoes,Nakuru,42.82,49.77,491.3
+2024-08-25,Irish Potatoes,Eldoret,39.88,50.72,448.8
+2024-08-25,Tomatoes,Nairobi,78.79,99.85,676.1
+2024-08-25,Tomatoes,Mombasa,97.85,120.16,629.4
+2024-08-25,Tomatoes,Kisumu,88.77,112.42,647.2
+2024-08-25,Tomatoes,Nakuru,74.16,88.7,772.7
+2024-08-25,Tomatoes,Eldoret,66.58,85.17,810.6
+2024-09-08,Dry White Maize,Nairobi,70.22,89.56,528.3
+2024-09-08,Dry White Maize,Mombasa,72.51,92.37,578.4
+2024-09-08,Dry White Maize,Kisumu,70.1,88.04,608.6
+2024-09-08,Dry White Maize,Nakuru,66.76,80.79,644.6
+2024-09-08,Dry White Maize,Eldoret,61.09,72.27,717.8
+2024-09-08,Rosecoco Beans,Nairobi,134.44,170.73,1121.4
+2024-09-08,Rosecoco Beans,Mombasa,138.23,161.21,1022.1
+2024-09-08,Rosecoco Beans,Kisumu,131.26,159.33,1143.3
+2024-09-08,Rosecoco Beans,Nakuru,119.63,149.54,1216.3
+2024-09-08,Rosecoco Beans,Eldoret,115.23,134.78,1233.5
+2024-09-08,Irish Potatoes,Nairobi,47.77,61.02,423.5
+2024-09-08,Irish Potatoes,Mombasa,49.33,57.34,367.4
+2024-09-08,Irish Potatoes,Kisumu,42.66,51.43,485.5
+2024-09-08,Irish Potatoes,Nakuru,48.32,60.09,488.8
+2024-09-08,Irish Potatoes,Eldoret,38.47,48.57,546.4
+2024-09-08,Tomatoes,Nairobi,81.32,97.67,655.7
+2024-09-08,Tomatoes,Mombasa,92.96,114.0,626.1
+2024-09-08,Tomatoes,Kisumu,74.27,94.29,707.5
+2024-09-08,Tomatoes,Nakuru,72.7,90.14,759.8
+2024-09-08,Tomatoes,Eldoret,65.42,76.78,832.5
+2024-09-22,Dry White Maize,Nairobi,70.76,82.99,521.0
+2024-09-22,Dry White Maize,Mombasa,76.16,89.75,548.8
+2024-09-22,Dry White Maize,Kisumu,68.34,86.36,538.8
+2024-09-22,Dry White Maize,Nakuru,61.73,77.58,638.6
+2024-09-22,Dry White Maize,Eldoret,60.87,71.75,636.4
+2024-09-22,Rosecoco Beans,Nairobi,130.86,159.03,1042.5
+2024-09-22,Rosecoco Beans,Mombasa,147.86,173.4,980.2
+2024-09-22,Rosecoco Beans,Kisumu,134.16,158.84,1150.1
+2024-09-22,Rosecoco Beans,Nakuru,120.19,140.74,1200.4
+2024-09-22,Rosecoco Beans,Eldoret,115.1,144.45,1265.9
+2024-09-22,Irish Potatoes,Nairobi,49.19,57.53,438.1
+2024-09-22,Irish Potatoes,Mombasa,51.07,62.16,435.1
+2024-09-22,Irish Potatoes,Kisumu,50.63,62.41,525.5
+2024-09-22,Irish Potatoes,Nakuru,44.31,54.99,501.5
+2024-09-22,Irish Potatoes,Eldoret,41.91,49.55,492.0
+2024-09-22,Tomatoes,Nairobi,82.71,97.91,686.5
+2024-09-22,Tomatoes,Mombasa,89.31,114.02,672.3
+2024-09-22,Tomatoes,Kisumu,75.21,87.93,661.4
+2024-09-22,Tomatoes,Nakuru,72.13,92.26,790.3
+2024-09-22,Tomatoes,Eldoret,70.57,86.88,836.3
+2024-10-06,Dry White Maize,Nairobi,66.77,79.74,550.2
+2024-10-06,Dry White Maize,Mombasa,69.92,87.28,560.6
+2024-10-06,Dry White Maize,Kisumu,63.46,80.99,579.9
+2024-10-06,Dry White Maize,Nakuru,61.35,71.64,688.6
+2024-10-06,Dry White Maize,Eldoret,60.69,75.74,677.3
+2024-10-06,Rosecoco Beans,Nairobi,131.26,153.52,1047.9
+2024-10-06,Rosecoco Beans,Mombasa,144.93,168.33,970.4
+2024-10-06,Rosecoco Beans,Kisumu,131.06,161.28,1104.8
+2024-10-06,Rosecoco Beans,Nakuru,122.73,152.4,1198.5
+2024-10-06,Rosecoco Beans,Eldoret,114.54,136.47,1256.7
+2024-10-06,Irish Potatoes,Nairobi,51.03,63.74,400.8
+2024-10-06,Irish Potatoes,Mombasa,49.04,61.38,406.1
+2024-10-06,Irish Potatoes,Kisumu,42.82,50.65,544.7
+2024-10-06,Irish Potatoes,Nakuru,42.49,51.09,474.1
+2024-10-06,Irish Potatoes,Eldoret,37.66,47.86,507.3
+2024-10-06,Tomatoes,Nairobi,86.87,105.6,619.7
+2024-10-06,Tomatoes,Mombasa,89.91,105.83,623.4
+2024-10-06,Tomatoes,Kisumu,77.48,90.1,674.6
+2024-10-06,Tomatoes,Nakuru,73.2,93.61,786.1
+2024-10-06,Tomatoes,Eldoret,64.23,74.61,777.6
+2024-10-20,Dry White Maize,Nairobi,70.48,83.22,528.7
+2024-10-20,Dry White Maize,Mombasa,73.15,85.69,525.2
+2024-10-20,Dry White Maize,Kisumu,66.3,79.59,599.0
+2024-10-20,Dry White Maize,Nakuru,64.22,76.83,642.4
+2024-10-20,Dry White Maize,Eldoret,61.96,73.57,656.1
+2024-10-20,Rosecoco Beans,Nairobi,131.04,158.81,1089.8
+2024-10-20,Rosecoco Beans,Mombasa,146.64,187.16,1012.1
+2024-10-20,Rosecoco Beans,Kisumu,138.43,161.69,1145.7
+2024-10-20,Rosecoco Beans,Nakuru,119.4,142.65,1243.4
+2024-10-20,Rosecoco Beans,Eldoret,116.13,145.91,1338.2
+2024-10-20,Irish Potatoes,Nairobi,49.11,58.78,431.0
+2024-10-20,Irish Potatoes,Mombasa,55.76,69.26,437.3
+2024-10-20,Irish Potatoes,Kisumu,46.47,54.63,447.8
+2024-10-20,Irish Potatoes,Nakuru,42.69,53.66,525.9
+2024-10-20,Irish Potatoes,Eldoret,43.66,55.73,478.3
+2024-10-20,Tomatoes,Nairobi,85.13,103.01,698.3
+2024-10-20,Tomatoes,Mombasa,87.56,104.02,668.7
+2024-10-20,Tomatoes,Kisumu,80.77,102.57,687.2
+2024-10-20,Tomatoes,Nakuru,79.07,96.99,756.9
+2024-10-20,Tomatoes,Eldoret,64.32,76.11,787.5
+2024-11-03,Dry White Maize,Nairobi,71.71,88.63,590.4
+2024-11-03,Dry White Maize,Mombasa,76.9,94.67,531.8
+2024-11-03,Dry White Maize,Kisumu,68.43,83.39,643.6
+2024-11-03,Dry White Maize,Nakuru,61.9,75.6,639.4
+2024-11-03,Dry White Maize,Eldoret,62.99,77.78,694.9
+2024-11-03,Rosecoco Beans,Nairobi,139.37,171.75,1102.8
+2024-11-03,Rosecoco Beans,Mombasa,151.48,180.55,970.0
+2024-11-03,Rosecoco Beans,Kisumu,127.68,160.23,1133.9
+2024-11-03,Rosecoco Beans,Nakuru,121.4,153.17,1229.2
+2024-11-03,Rosecoco Beans,Eldoret,118.29,146.2,1274.8
+2024-11-03,Irish Potatoes,Nairobi,47.51,57.86,478.1
+2024-11-03,Irish Potatoes,Mombasa,55.63,66.67,420.8
+2024-11-03,Irish Potatoes,Kisumu,53.16,65.09,437.4
+2024-11-03,Irish Potatoes,Nakuru,46.6,59.41,440.1
+2024-11-03,Irish Potatoes,Eldoret,41.03,51.21,491.3
+2024-11-03,Tomatoes,Nairobi,81.44,102.28,666.0
+2024-11-03,Tomatoes,Mombasa,86.04,104.17,694.8
+2024-11-03,Tomatoes,Kisumu,79.44,94.64,701.8
+2024-11-03,Tomatoes,Nakuru,72.99,90.38,771.3
+2024-11-03,Tomatoes,Eldoret,69.11,84.02,787.9
+2024-11-17,Dry White Maize,Nairobi,72.25,89.24,562.3
+2024-11-17,Dry White Maize,Mombasa,72.87,91.16,522.0
+2024-11-17,Dry White Maize,Kisumu,70.49,84.1,603.3
+2024-11-17,Dry White Maize,Nakuru,62.51,73.73,606.6
+2024-11-17,Dry White Maize,Eldoret,64.74,76.06,720.9
+2024-11-17,Rosecoco Beans,Nairobi,140.01,168.61,1057.6
+2024-11-17,Rosecoco Beans,Mombasa,145.15,177.96,1061.8
+2024-11-17,Rosecoco Beans,Kisumu,130.65,157.76,1086.3
+2024-11-17,Rosecoco Beans,Nakuru,120.2,139.93,1263.3
+2024-11-17,Rosecoco Beans,Eldoret,116.58,143.19,1304.6
+2024-11-17,Irish Potatoes,Nairobi,52.25,65.11,421.8
+2024-11-17,Irish Potatoes,Mombasa,55.95,65.36,409.8
+2024-11-17,Irish Potatoes,Kisumu,52.13,66.35,470.9
+2024-11-17,Irish Potatoes,Nakuru,46.09,58.84,528.8
+2024-11-17,Irish Potatoes,Eldoret,41.69,52.12,526.3
+2024-11-17,Tomatoes,Nairobi,77.6,94.9,687.5
+2024-11-17,Tomatoes,Mombasa,86.35,101.77,619.4
+2024-11-17,Tomatoes,Kisumu,84.34,102.37,656.5
+2024-11-17,Tomatoes,Nakuru,81.3,96.85,809.7
+2024-11-17,Tomatoes,Eldoret,70.91,87.0,843.1
+2024-12-01,Dry White Maize,Nairobi,76.69,91.04,590.1
+2024-12-01,Dry White Maize,Mombasa,78.8,93.61,541.3
+2024-12-01,Dry White Maize,Kisumu,72.91,88.96,637.9
+2024-12-01,Dry White Maize,Nakuru,62.47,77.49,683.5
+2024-12-01,Dry White Maize,Eldoret,65.72,80.12,672.8
+2024-12-01,Rosecoco Beans,Nairobi,136.72,167.62,1045.1
+2024-12-01,Rosecoco Beans,Mombasa,152.03,180.16,1027.8
+2024-12-01,Rosecoco Beans,Kisumu,134.53,167.38,1115.9
+2024-12-01,Rosecoco Beans,Nakuru,121.63,154.21,1198.7
+2024-12-01,Rosecoco Beans,Eldoret,119.66,146.51,1284.5
+2024-12-01,Irish Potatoes,Nairobi,57.4,68.52,403.4
+2024-12-01,Irish Potatoes,Mombasa,52.86,62.33,389.4
+2024-12-01,Irish Potatoes,Kisumu,52.51,63.02,480.3
+2024-12-01,Irish Potatoes,Nakuru,45.75,53.72,499.3
+2024-12-01,Irish Potatoes,Eldoret,44.62,54.99,507.1
+2024-12-01,Tomatoes,Nairobi,81.99,99.1,656.5
+2024-12-01,Tomatoes,Mombasa,91.61,115.11,650.9
+2024-12-01,Tomatoes,Kisumu,82.15,97.27,644.9
+2024-12-01,Tomatoes,Nakuru,69.0,86.94,744.7
+2024-12-01,Tomatoes,Eldoret,68.04,85.6,744.4
+2024-12-15,Dry White Maize,Nairobi,72.82,89.94,579.1
+2024-12-15,Dry White Maize,Mombasa,73.59,87.59,510.3
+2024-12-15,Dry White Maize,Kisumu,69.08,81.93,586.4
+2024-12-15,Dry White Maize,Nakuru,66.48,81.1,662.8
+2024-12-15,Dry White Maize,Eldoret,61.94,75.25,619.7
+2024-12-15,Rosecoco Beans,Nairobi,136.63,173.59,1117.6
+2024-12-15,Rosecoco Beans,Mombasa,145.96,183.24,1022.9
+2024-12-15,Rosecoco Beans,Kisumu,132.93,155.44,1056.3
+2024-12-15,Rosecoco Beans,Nakuru,125.55,146.11,1213.2
+2024-12-15,Rosecoco Beans,Eldoret,120.5,143.75,1268.1
+2024-12-15,Irish Potatoes,Nairobi,57.83,72.14,428.6
+2024-12-15,Irish Potatoes,Mombasa,59.46,71.6,398.5
+2024-12-15,Irish Potatoes,Kisumu,47.44,59.25,377.9
+2024-12-15,Irish Potatoes,Nakuru,46.6,57.71,496.2
+2024-12-15,Irish Potatoes,Eldoret,46.05,54.08,507.7
+2024-12-15,Tomatoes,Nairobi,90.38,114.95,711.5
+2024-12-15,Tomatoes,Mombasa,103.15,121.14,635.9
+2024-12-15,Tomatoes,Kisumu,77.44,97.2,649.8
+2024-12-15,Tomatoes,Nakuru,85.49,100.96,718.4
+2024-12-15,Tomatoes,Eldoret,79.95,97.11,831.3
