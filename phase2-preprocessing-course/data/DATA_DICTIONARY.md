@@ -1,4 +1,4 @@
-# 📖 Data Dictionary
+# Data Dictionary
 
 All three datasets are **simulated** (see `generate_datasets.py`, fixed random seed) to behave like East-African smallholder data. Regenerate them any time with `python generate_datasets.py`.
 

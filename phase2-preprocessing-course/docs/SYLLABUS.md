@@ -1,4 +1,4 @@
-# 📚 Syllabus: Phase 2: Data Preprocessing & Feature Engineering
+# Syllabus: Phase 2: Data Preprocessing & Feature Engineering
 
 ## Course description
 Raw data is never ready for machine learning. This two-week course teaches the professional workflow for turning raw, messy tabular data into trustworthy numeric inputs (cleaning, transforming, engineering and selecting features) and, above all, doing it **without data leakage**, using scikit-learn pipelines. Everything is practised on an agricultural yield dataset.

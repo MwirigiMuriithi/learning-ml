@@ -1,4 +1,4 @@
-# 🎓 Instructor Notes
+# Instructor Notes
 
 For teachers, TAs and self-learners who want to check their work.
 

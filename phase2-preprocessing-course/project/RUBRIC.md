@@ -1,4 +1,4 @@
-# 📏 Capstone Rubric (100 points)
+# Capstone Rubric (100 points)
 
 | Criterion | Excellent (full) | Adequate (half) | Missing / wrong (0) | Pts |
 |---|---|---|---|---|

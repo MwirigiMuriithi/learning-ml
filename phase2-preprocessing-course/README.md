@@ -1,4 +1,4 @@
-# 🌱 Phase 2: Data Preprocessing & Feature Engineering
+# Phase 2: Data Preprocessing & Feature Engineering
 ### *From raw, messy data to machine-learning-ready data: a hands-on course*
 
 **Duration:** Weeks 3–4 (≈ 25–35 hours) · **Prerequisite:** Phase 1 (Python, pandas basics, exploratory analysis)
@@ -8,7 +8,7 @@
 
 ---
 
-## 🚀 Quick start
+## Quick start
 
 ```bash
 # 1. (optional) create an environment
@@ -25,7 +25,7 @@ Prefer Google Colab? Upload the whole folder to Drive, open a notebook and run `
 
 ---
 
-## 🗺️ Course map
+## Course map
 
 | # | Notebook | Topic | Time |
 |---|---|---|---|
@@ -46,7 +46,7 @@ Each lesson has: plain-English concepts with analogies → worked examples on ti
 
 ---
 
-## 📁 What's inside
+## What's inside
 
 ```
 phase2-preprocessing-course/
@@ -78,13 +78,13 @@ phase2-preprocessing-course/
 
 ---
 
-## ❗ Notes & honesty box
+## Notes & honesty box
 * **The data are simulated.** The Phase 1 agricultural dataset was not available when this course was built, so `farm_records_raw.csv` stands in for it: same flavour (Kenyan counties, crops, rainfall, soil tests, yield) with realistic mess deliberately injected. **Use your real Phase 1 dataset for the capstone if you can**: the techniques transfer directly; adapt the column names and validity rules.
 * Because the data are simulated, some real-world effects are absent (e.g. unmeasured farm effects), and the course says so where it matters (Lesson 6, group leakage).
 * **Environment:** developed and every notebook executed with Python 3.12, pandas 3.0, NumPy 2.5, scikit-learn 1.9. Minimum versions in `requirements.txt` should work but were not all tested. Shipped `.joblib` files are version-specific: re-run the notebooks instead of loading them across major versions.
 * **Run order:** notebook `02` creates `data/farm_clean_lesson.csv` (a copy is already included). Solutions for Lesson 2 and later read that file.
 
-## 🧭 Troubleshooting
+## Troubleshooting
 | Symptom | Fix |
 |---|---|
 | `ModuleNotFoundError: course_utils` | Start Jupyter so the notebook's folder is `notebooks/` (or `solutions/`, `project/`); the first cell adds `../utils` to the path |

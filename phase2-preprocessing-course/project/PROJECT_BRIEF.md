@@ -1,4 +1,4 @@
-# 🏆 Capstone Project: AgriReady
+# Capstone Project: AgriReady
 
 **Weeks 3–4 · Phase 2; Data Preprocessing and Feature Engineering**
 **Estimated time:** 8–12 hours · **Work alone or in pairs** · **Template:** `project_template.ipynb`

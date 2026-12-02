@@ -1,4 +1,4 @@
-# 🧾 Cheat sheet: Phase 2 on one page
+# Cheat sheet: Phase 2 on one page
 
 ## The golden rules
 1. **Look first** (`info`, `describe`, `profile`, `value_counts`). 2. **Split first, then `fit` on train only.** 3. **Everything learned from data lives inside a Pipeline.** 4. **Document each step: what, why, learns from data?**
