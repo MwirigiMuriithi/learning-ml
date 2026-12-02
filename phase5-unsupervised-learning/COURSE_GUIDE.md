@@ -1,4 +1,4 @@
-# 📘 Course Guide: Phase 5: Unsupervised Learning
+# Course Guide: Phase 5: Unsupervised Learning
 
 ## 1. Objective
 > Understand how machine learning can discover patterns **without labelled training data**.

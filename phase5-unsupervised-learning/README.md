@@ -1,4 +1,4 @@
-# 🌍 Phase 5 · Unsupervised Learning
+# Phase 5 · Unsupervised Learning
 
 ### *Discover patterns, groups, and relationships in data with no labels.*
 
@@ -8,7 +8,7 @@
 
 ---
 
-## 🎯 What you will be able to do
+## What you will be able to do
 
 By the end of this course you can take a table of customers, farmers, markets or crops, or a pile of shop receipts, and:
 
@@ -18,7 +18,7 @@ By the end of this course you can take a table of customers, farmers, markets or
 - **Judge** whether the patterns are *real* (stability, null tests, internal metrics) when there is no answer key;
 - **Profile, name and explain** the groups, and **persuade a decision-maker** to act on them.
 
-## 🚀 Quick start (5 minutes)
+## Quick start (5 minutes)
 
 ```bash
 # 1. (optional but recommended) create an isolated environment
@@ -36,7 +36,7 @@ jupyter lab notebooks/00_welcome_and_setup.ipynb
 
 No installation? Upload the whole folder to **Google Colab** or **JupyterHub**, then run `!pip install mlxtend` in the first cell. (Keep the folder structure so `notebooks/` can find `data/`.)
 
-## 🗺️ The learning path
+## The learning path
 
 | # | Notebook | Topic | Time |
 |---|---|---|---|
@@ -69,7 +69,7 @@ No installation? Upload the whole folder to **Google Colab** or **JupyterHub**, 
 | **Practical project 3:** Agricultural market clustering | P3 |
 | **Practical project 4:** Grouping agricultural products | P4 |
 
-## 📁 What's in the box
+## What's in the box
 
 ```
 phase5-unsupervised-learning/
@@ -91,7 +91,7 @@ phase5-unsupervised-learning/
     └── INSTRUCTOR_GUIDE.md    ← teaching notes, pacing, misconceptions, grading
 ```
 
-## 🧭 How every lesson is built
+## How every lesson is built
 
 1. **A story** that gives the intuition (cooling plants, family trees, the night sky from space, the photographer's problem…).
 2. **The idea, then the math, gently.**
@@ -108,11 +108,11 @@ phase5-unsupervised-learning/
 - **Never open `data/*_truth.csv` early.** Those are the "answer keys" used only in the 🔓 *Reveal* sections.
 - **Do the memos.** Explaining results to a non-technical reader is half of the job.
 
-## 🔒 About the data
+## About the data
 
 All datasets are **synthetic** (computer-generated with a fixed seed), modelled on Kenyan retail and agriculture. They contain *planted* structure so you can learn the methods and later check what you found. No real person, farm or market is described, and numbers should not be used for real policy. See `data/README.md`.
 
-## 🐞 Troubleshooting
+## Troubleshooting
 
 | Problem | Fix |
 |---|---|

@@ -1,4 +1,4 @@
-# 🎓 Instructor Guide: Phase 5: Unsupervised Learning
+# Instructor Guide: Phase 5: Unsupervised Learning
 
 *For teachers, tutors, and self-study leaders. Students should not need this file.*
 

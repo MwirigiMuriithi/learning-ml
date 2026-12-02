@@ -1,4 +1,4 @@
-# 📖 Glossary (plain English)
+# Glossary (plain English)
 
 | Term | Meaning |
 |---|---|

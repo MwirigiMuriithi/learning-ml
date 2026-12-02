@@ -1,4 +1,4 @@
-# 🧾 Phase 5 Cheat Sheet: Unsupervised Learning
+# Phase 5 Cheat Sheet: Unsupervised Learning
 
 ## 0 · Golden pipeline for tabular clustering
 ```
