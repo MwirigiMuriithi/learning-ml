@@ -1,0 +1,42 @@
+frequency_settings:
+  M:
+    horizons: [1, 2, 3, 6]
+    main_horizon: 3
+    season_period: 12
+    lags: [0, 1, 2, 3, 6, 12]
+    rolls: [3, 6, 12]
+    mom_period: 3
+    min_train_periods: 36
+    step: 3
+    test_periods: 3
+    locked_test_periods: 12
+    min_series_periods: 60
+    max_ffill: 1
+    max_trailing_gap: 3
+  W:
+    horizons: [1, 2, 4, 8]
+    main_horizon: 4
+    season_period: 52
+    lags: [0, 1, 2, 3, 4, 8, 12, 26, 52]
+    rolls: [4, 8, 13]
+    mom_period: 4
+    min_train_periods: 104
+    step: 4
+    test_periods: 4
+    locked_test_periods: 26
+    min_series_periods: 156
+    max_ffill: 2
+    max_trailing_gap: 6
+
+min_completeness: 0.8        # share of periods present between a series' first and last observation
+seed: 42
+
+models:
+  ridge: {alpha: 10.0}
+  hgb:   {max_iter: 200, learning_rate: 0.05, max_depth: 4, min_samples_leaf: 20}
+
+# Pre-declared champion selection rule (write it into an ADR before you look at results).
+selection:
+  min_improvement: 0.03      # candidate must beat the best baseline rMAE by at least 3% at the main horizon
+  baselines: [naive, seasonal_naive]
+  interval_levels: [0.8, 0.95]

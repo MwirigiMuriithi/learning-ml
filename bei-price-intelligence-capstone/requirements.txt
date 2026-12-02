@@ -1,0 +1,19 @@
+# Runtime + dev dependencies (lower bounds). Run `make lock` to produce a fully pinned requirements.lock
+# on your machine, then build Docker from that lock for reproducible images.
+pandas>=2.1
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+statsmodels>=0.14
+pyarrow>=14
+pyyaml>=6
+joblib>=1.3
+fastapi>=0.110
+uvicorn>=0.27
+pydantic>=2.5
+pydantic-settings>=2.1
+# dev
+pytest>=8
+httpx>=0.26
+ruff>=0.4
+# optional experiment tracking: pip install mlflow

@@ -1,0 +1,10 @@
+psi_warn: 0.10
+psi_alert: 0.25
+recent_periods: 12            # window compared against the reference history
+perf_min_pairs: 20            # do not report rolling error with fewer joined prediction/actual pairs
+rmae_alert: 1.0               # alert if rolling rMAE is above this (worse than naive)
+coverage_low: 0.65
+coverage_high: 0.95
+retrain_gate:
+  min_improvement: 0.02       # challenger must improve pooled rMAE at the main horizon by 2%
+  max_group_regression: 0.05  # no commodity may get more than 5% worse

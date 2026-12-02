@@ -1,0 +1,30 @@
+# What is forecast. Edit after reading data/data_gate_report.md and the series report.
+frequency: M          # M = monthly (WFP/World Bank data), W = weekly (KAMIS export / Zindi maize)
+currency: KES
+price_types: [wholesale, retail]
+
+# Canonical commodity -> keyword rules applied to the raw commodity name (lower-case substring match).
+# These are STARTING GUESSES. Print the distinct commodity names in your file and adjust.
+commodities:
+  maize_white:    {include: ["maize"], exclude: ["flour", "meal", "seed", "yellow"]}
+  beans:          {include: ["beans"], exclude: ["green", "canned"]}
+  potatoes_irish: {include: ["potato"], exclude: ["sweet", "crisps", "flour"]}
+  tomatoes:       {include: ["tomato"], exclude: ["paste", "sauce"]}
+  kale:           {include: ["kale", "sukuma"], exclude: []}
+  onions:         {include: ["onion"], exclude: ["spring"]}
+  cabbage:        {include: ["cabbage"], exclude: []}
+
+# Raw market name (lower-case, stripped) -> canonical market name. Add aliases as you meet them.
+market_aliases:
+  "nairobi (wakulima)": "Nairobi"
+  "wakulima": "Nairobi"
+  "kongowea": "Mombasa"
+  "kongowea (mombasa)": "Mombasa"
+  "eldoret town": "Eldoret"
+  "kisumu (kibuye)": "Kisumu"
+
+# Restrict to these markets (canonical names). Empty list = keep every market that passes the selection rule.
+markets: []
+
+# Outlier handling: a price whose log distance from the local rolling median exceeds this is blanked and flagged.
+outlier_log_threshold: 0.7

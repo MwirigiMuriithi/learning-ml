@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.env
+mlruns/
+*.egg-info/
+# data and artifacts are reproduced from scripts, not committed
+data/raw/*
+data/interim/*
+data/processed/*
+models/*
+logs/*
+reports/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!models/.gitkeep
+!logs/.gitkeep
+!reports/.gitkeep
